@@ -1,0 +1,218 @@
+{
+  "scope": "Evidence only. Coordinates in metres east and south. Decimal places support repeatability, not survey accuracy.",
+  "plan": {
+    "url": "https://www.amherstma.gov/DocumentCenter/View/4985#page=12",
+    "sha256": "84615a6350690216d0e0344c9b576996753511a7689a5b4ddb4a492cabdac9dd"
+  },
+  "osm": {
+    "wayIndex": 809,
+    "way": 9058438,
+    "point": [
+      6304679630,
+      49.9,
+      203.3,
+      {
+        "highway": "crossing",
+        "crossing": "uncontrolled"
+      }
+    ]
+  },
+  "town": {
+    "url": "https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39",
+    "sha256": "dbdfffcfd5fcc1ce58caefc97fc2507ff32768a7c45d53a5861395543f1a68ff",
+    "layers": {
+      "INFRA": [
+        [
+          11671,
+          "TRAFFIC_SIGN",
+          [57.2642, 205.7252]
+        ],
+        [
+          11672,
+          "POLE-LT",
+          [60.9646, 201.0717]
+        ]
+      ],
+      "PAVE_MARK": [
+        [
+          19586,
+          "CROSSWALK",
+          [56.8225, 202.5119],
+          [39.906, 208.9575]
+        ],
+        [
+          19587,
+          "CROSSWALK",
+          [37.6756, 207.82],
+          [45.3986, 204.8108],
+          [58.7129, 199.6316]
+        ]
+      ],
+      "SWALK_CL": [
+        [
+          11645,
+          "BITUMINOUS",
+          [37.156, 210.0387],
+          [38.6443, 208.238]
+        ],
+        [
+          13147,
+          "BITUMINOUS",
+          [100.2416, 185.5151],
+          [90.3817, 188.5487],
+          [77.8722, 192.9094],
+          [73.4568, 194.6395],
+          [69.032, 196.3756],
+          [64.6081, 198.1136],
+          [57.5505, 201.2043]
+        ]
+      ]
+    }
+  },
+  "ortho": {
+    "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/{row}/{column}",
+    "sha256": {
+      "156536-193861": "dfb36ede4b7816b8af9d1f4d0a042cecf69e318c174f23b62c8e4d5f102e95a6",
+      "156536-193862": "fe097589783b4aee69020bfa6c38455a801f44acfbb69a53433ecdf11d9f1ac3",
+      "156537-193861": "4d9c9392807f86d5a939202a39925efe12607b01e75adfe09d17ffb3e0374cac",
+      "156537-193862": "e7af14e3ec0254c209403646437c19ae04bf57c2fed1e7bc03ed65f381cf95e4"
+    },
+    "rungs": [
+      [41.794, 206.862],
+      [43.058, 206.307],
+      [44.23, 205.793],
+      [45.476, 205.246],
+      [46.666, 204.723],
+      [47.875, 204.192],
+      [49.102, 203.653],
+      [50.394, 203.086],
+      [51.529, 202.587],
+      [52.775, 202.04],
+      [53.947, 201.526],
+      [55.193, 200.979]
+    ],
+    "rails": [
+      [
+        [39.502, 206.737],
+        [55.595, 199.7]
+      ],
+      [
+        [41.099, 208.298],
+        [56.045, 201.707]
+      ]
+    ],
+    "stop": [
+      [49.133, 206.269],
+      [55.814, 203.82]
+    ]
+  },
+  "laser": {
+    "project": "USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018",
+    "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/",
+    "blocks": [
+      [
+        "0-0-0-0.laz",
+        31932,
+        "43ce6ff11279e630c2d32c594f88742095af23eb4e0ddf505e0fcf5606c39b79",
+        0
+      ],
+      [
+        "1-1-1-0.laz",
+        37688,
+        "b56832872800693bf4cb3fe27ec8a3a228d97ee18214eb0a5d17af3dae7c77f8",
+        1
+      ],
+      [
+        "2-2-2-1.laz",
+        80755,
+        "02ec00cfa347e6b80db613ccfec14b719ad302baff34e32e20a62aee35f4dfdd",
+        1
+      ],
+      [
+        "3-5-4-3.laz",
+        73847,
+        "7f1dc508aa9cead4a7441b92561ba316db4cb1b8ce3b589095b27a936da7404b",
+        1
+      ],
+      [
+        "4-11-8-7.laz",
+        108937,
+        "1a9fc9110cfbd5f302571628c1aa13b2002b29ba0a81b7831c4263cc358b5be3",
+        8
+      ],
+      [
+        "5-22-16-15.laz",
+        141408,
+        "e41b65f2b2b1b849a673d2bf83f23588b3294fda1b23c6986f91c4a8c4670972",
+        50
+      ],
+      [
+        "6-45-32-31.laz",
+        193105,
+        "f52d20067dc446282f8eba43b719fe71f928313aa2f5f2fc6e10eb6f57cdc00b",
+        264
+      ],
+      [
+        "7-90-65-63.laz",
+        226671,
+        "d6911ec1e488a96ea5b933d4573d120593be90c93f3ecc3782dd1d3d1b1d448f",
+        1314
+      ],
+      [
+        "8-180-131-127.laz",
+        222648,
+        "2dd8bb852077b0588935e716349e8d77e2dcdbf9bcdb76ef9c4b64657ee62766",
+        5371
+      ],
+      [
+        "9-361-263-254.laz",
+        136795,
+        "071fb77d72c9b87e8dafa2c8956c784d222653bf8d86d83f68a8a98549eeac9f",
+        13964
+      ]
+    ],
+    "points": 20974,
+    "bounds": [
+      28,
+      176,
+      78,
+      234
+    ],
+    "eptSHA256": "f3cf0f2112cc7ea66bd4a09fe7b64aa1e495f9c1f345def6814f8244da05ea1a",
+    "support": {
+      "INFRA11671": {
+        "anchor": [57.26, 205.73],
+        "searchRadius": 1.4,
+        "returns": 4,
+        "centroid": [57.479, 205.923],
+        "medianGround": 104.38,
+        "meanAboveGround": 2.047,
+        "Xrange": [57.313, 57.587],
+        "Zrange": [205.741, 205.999],
+        "aboveGround": [1.93, 2.14],
+        "verticalSamples": [
+          [57.313, 205.741, 2.14]
+        ]
+      },
+      "INFRA11672": {
+        "anchor": [60.96, 201.07],
+        "searchRadius": 1.6,
+        "returns": 34,
+        "centroid": [61.188, 201.046],
+        "medianGround": 104.29,
+        "meanAboveGround": 8.76,
+        "Xrange": [59.421, 62.277],
+        "Zrange": [199.785, 202.453],
+        "aboveGround": [1.67, 9.89],
+        "verticalSamples": [
+          [60.975, 200.876, 1.67],
+          [60.945, 200.95, 6.51],
+          [61.16, 201.053, 5.11],
+          [61.219, 201.185, 8.02],
+          [60.746, 200.869, 6.73],
+          [60.99, 201.252, 9.8]
+        ]
+      }
+    }
+  }
+}

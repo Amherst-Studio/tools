@@ -1,0 +1,66 @@
+{
+  "site": "Wildwood Elementary driveway at the west lot, Strong Street, Amherst",
+  "frame": "Game meters east, south. Outward normals point toward approaching traffic.",
+  "source": "MassDOT 606229 Safe Routes to School, 2011 proposal, sheets 12 and 14",
+  "url": "https://www.amherstma.gov/DocumentCenter/View/4985#page=12",
+  "sha256": "84615a6350690216d0e0344c9b576996753511a7689a5b4ddb4a492cabdac9dd",
+  "dimensions": {
+    "panelM": 0.762,
+    "arrowWidthM": 0.6096,
+    "arrowHeightM": 0.3048,
+    "bottomM": 2.1336
+  },
+  "limits": "Heights and panel sizes use the drawing. The nearest surface samples, offset between panels, mounting details and locations are model interpretations. Current installation and legal compliance remain unverified.",
+  "posts": [
+    {
+      "key": "wild-west-in",
+      "previous": [
+        32.12,
+        305.57
+      ],
+      "point": [
+        36.29,
+        305.43
+      ],
+      "normal": [
+        0.1054,
+        -0.9944
+      ],
+      "reference": [
+        35.47,
+        305.2,
+        0.057
+      ],
+      "roadEdge": [
+        36.94,
+        305.43
+      ],
+      "placement": "Between 7437 and the surveyed throat. Both stands use the registered 2011 ramp line and 2025 painted crossing. Actual bases are approximate."
+    },
+    {
+      "key": "wild-east-out",
+      "previous": [
+        50.94,
+        310.51
+      ],
+      "point": [
+        46.05,
+        309.92
+      ],
+      "normal": [
+        -0.0548,
+        0.9985
+      ],
+      "reference": [
+        46.05,
+        309.05,
+        0.014
+      ],
+      "roadEdge": [
+        45.06,
+        309.92
+      ],
+      "placement": "East shoulder beside ramp 7 after the apron narrows. Approximate position based on sheet 12 and the aerial."
+    }
+  ]
+}

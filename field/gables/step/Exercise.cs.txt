@@ -1,0 +1,21 @@
+// Standalone console entry point, linked only for the read-only contact test.
+using System;
+using System.IO;
+using UnityEngine;
+using System.Globalization;
+
+namespace Amherst {
+ public sealed partial class Neighborhood {
+  public static void Main(string[] args){
+   CultureInfo.CurrentCulture=CultureInfo.InvariantCulture;
+   var scene=new Neighborhood();
+   var packet=File.ReadAllBytes(args[0]);
+   scene.ReadGablesApproach(packet);
+   foreach(string line in Console.In.ReadToEnd().Split('\n',StringSplitOptions.RemoveEmptyEntries)){
+    var q=line.Split(' ');
+    float x=float.Parse(q[0]),z=float.Parse(q[1]),g=float.Parse(q[2]),top=float.Parse(q[3]);
+    Console.WriteLine(scene.GablesSurface(new Vector2(x,z),g,top).ToString("R"));
+   }
+  }
+ }
+}

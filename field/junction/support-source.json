@@ -1,0 +1,128 @@
+{
+  "landbase": {
+    "url": "https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39",
+    "archive": "Amherst_MA_Basemap_2009.lpk",
+    "sha256": "dbdfffcfd5fcc1ce58caefc97fc2507ff32768a7c45d53a5861395543f1a68ff"
+  },
+  "laser": {
+    "project": "USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018",
+    "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/",
+    "blocks": [
+      [
+        "0-0-0-0.laz",
+        31932,
+        "43ce6ff11279e630c2d32c594f88742095af23eb4e0ddf505e0fcf5606c39b79",
+        0
+      ],
+      [
+        "1-1-0-0.laz",
+        17090,
+        "8b8e7ffc512503d8dd5e772f1dabc372dbfa3d338a48d1052c8ecb05edd75b4e",
+        1
+      ],
+      [
+        "10-728-508-508.laz",
+        43960,
+        "bdc9c7cc1d1f92dd7887083e9ea6843b322716cf4833e1d0829cca4f688a96e8",
+        2722
+      ],
+      [
+        "10-728-508-509.laz",
+        6532,
+        "f65463672d1b3964a59a379d63779d6a3ba2397318f074ba3b2a784d7c6efe53",
+        0
+      ],
+      [
+        "10-728-509-508.laz",
+        34507,
+        "74ad3a72d67ede7d6309c08cd27bf28bf7baebb0d308aeb9dd84f20ac5e06e28",
+        11941
+      ],
+      [
+        "10-728-509-509.laz",
+        14453,
+        "0cc9e21a26a51eaae7d43092c5ccccd8830cd377168cca1af86ccc2a4757145f",
+        3769
+      ],
+      [
+        "10-729-508-508.laz",
+        38735,
+        "85d72e24f97d720ad6e59c99e600f49a5015db0b0d5bf8ed30987af0063dcbf7",
+        5092
+      ],
+      [
+        "10-729-508-509.laz",
+        3175,
+        "8a8e4cc70ac78fe359b152f0c53550432d8986eb33272b8cf221afc716fc75db",
+        266
+      ],
+      [
+        "10-729-509-508.laz",
+        64255,
+        "9fd6f62bbd2f290232b9051a85518f9352c03e736c854666f2e3102017321aa4",
+        34687
+      ],
+      [
+        "10-729-509-509.laz",
+        23493,
+        "d49a65d5d24a55dc097804da3c4431cc87d1cb97f09f71eab979349213aec212",
+        13032
+      ],
+      [
+        "2-2-1-1.laz",
+        62964,
+        "2bae3e68ad83f06434e6b945950a447f892642633c4eaad5a071ac735792855b",
+        2
+      ],
+      [
+        "3-5-3-3.laz",
+        94307,
+        "3c81115c91627831cf4fbf78108c61576f94ab3bca1e5d00c039ca0cfdbc210b",
+        8
+      ],
+      [
+        "4-11-7-7.laz",
+        102952,
+        "5e41da7a928cc0e2b3cf193e8418765c393f87de8d4bb12fa066f1324efd7f69",
+        43
+      ],
+      [
+        "5-22-15-15.laz",
+        137607,
+        "2ede419ddadcd1cefc9c0df76064a23ccc168026d4dda0978c204874af53e94c",
+        163
+      ],
+      [
+        "6-45-31-31.laz",
+        200681,
+        "1ed0c181c22ed3dc6f64a58ef1a6225ac59a62aa594e9592c7e54c45f6749ffe",
+        768
+      ],
+      [
+        "7-91-63-63.laz",
+        234145,
+        "91746af067312b964d705e995b50a4659154cc7dcecd77b20f60cf76369059c9",
+        3730
+      ],
+      [
+        "8-182-127-127.laz",
+        239781,
+        "797ea0af68ea691a1509344c2cbd1d840ae401fb975ec298db6161dfebab51b8",
+        14556
+      ],
+      [
+        "9-364-254-254.laz",
+        127251,
+        "44c95a1649e7cd504fca873117d76dd4f8c09a9ab91f808dc2e0b9befd92ff6d",
+        38149
+      ]
+    ],
+    "points": 128929,
+    "bounds": [
+      494,
+      1544,
+      572,
+      1634
+    ]
+  }
+}

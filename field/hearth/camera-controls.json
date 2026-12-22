@@ -1,0 +1,67 @@
+{
+  "player": "Amherst Lookout",
+  "views": {
+    "source": "output/hearth-before-views",
+    "sha": "f3767e024b514c9541151510c0ea58ae3fd9953f5865875a84894e406247d668",
+    "hashes": {
+      "porch-driver": "6cbea782d4d3462301d50be3133214c0107ef261bebc3ea90a4716a9c6c25091",
+      "porch-loop": "e11dac55f6338fa1d2d7f2595f39f110da18601682ab8168b523f93f72cdae21",
+      "porch-street": "f75f773996590178d407ad1efadf297c7428006d42fdc730e5a4515030ffbcc0",
+      "porch-apron": "c3fd2548da27c7ca68644711ff24e39766576a301dcac8480cf20dfbcded379d",
+      "porch-front": "74759e8b1bea69e9202b9cd8242328a7f2e113bbe748d14b0a761d9d0e9575af",
+      "porch-path": "c050bb1c759c44bbd5bc285c8668b99fecdf935f6109ef6d1f0dcd224d74e016",
+      "porch-past": "e4fa11397deb0d32931991bd272a4efd49e905ba1b4955c059cbda7fe1189c35",
+      "porch-west": "ed3d0b15faf2963023432da2649df84cb38de38bf52b92551a083ccb0d86ea2c",
+      "porch-back": "b0271e814d613195268e8f790e469221dd9cc4ead3114af96c102fd6d95b9625",
+      "porch-east-lot": "620e031ebde40b370bbbacee11a4b33625e43e3c0a0bf9f38737279f2fc0d3fc",
+      "porch-west-lot": "9020c00d560871addde01ef0d1e6f89f7cf16d1c2041547fd4a315f05e8639c7",
+      "porch-door": "3adf7dcce3977744147e644b116d2c7ca5e2e78b6cd70a2c8959e9e49558d7e4",
+      "porch-gallery": "435f2f44f108f979bb477561ba14d8f93209db482c95517009f2243a4ad8033b",
+      "porch-eaves": "db12c74683a840fda380a1343e4a4203bd972884f47ff7ea31a36c0104fe27eb",
+      "porch-sill": "2e854b076831864522beb8748c5d7570505bb04e6dc40765f24d78e7274b9297"
+    }
+  },
+  "extra": {
+    "source": "output/hearth-before-extra",
+    "sha": "c91f9c5035b5987b8ef5a8bd76d7688608425439a1dda8bd3aa600f9e41fc1dd",
+    "hashes": {
+      "porch-wall": "f43ead7e5477e162fe03c35fc4dbbe5cf442426ff0508afc09d4808389dd3ce4",
+      "porch-walk": "7c7a85747af07c4bdd74633d887f5456fbf641d7027abf465aa6a44b4f49d235",
+      "porch-plan": "4884f7dc70be6287b3da50fa07d855016257f56434bd9650a47f5da036c75817",
+      "lot-rise": "a88054d7d7921db0c2b6212932ed4bb54113ddd632b249985c6240134620ad53",
+      "lot-corner": "837e52b0a904deb7f213a0ae592cdd17ad4c18a3e7e1a8fe9382cc2c5a52444b",
+      "lot-bay": "369dfa2815e9cc4df5b05417fb27280a821eb24fdca233ca4dbbb13188a95eae",
+      "lot-north": "1e6bf9ebfdcd111df2b820270f92fbbd918341ec7c01fbc928bb4737e7cea567",
+      "lot-west": "a8b197f0ba1d4322fe273bf38acdbc171178578b2e18ade98d794d3152a4d18d",
+      "lot-slope": "d344c58ceb6aa25a4a888ecc779a7e2cd1e50101c74505cf80b05a548003cd64"
+    }
+  },
+  "home": {
+    "source": "output/hearth-before-home",
+    "sha": "3b9748630fe5b098501f3548c16250e0635ff7396a06a1a1d5313b19225c16f7",
+    "hashes": {
+      "driver": "2dd8c3e7242763ea0cc2e569be508f094b8716aedd13aaedbef936ba7d850a0b",
+      "porch": "b16b20c1ca4ae2bb2443839b32b4b034472e1d5da33ffb1752c2b8dca2f2dbdb",
+      "garage": "987be8197e3fa5b085ff9f2af4ef98f29c81791345b68d27c5e681a7823fe5c6",
+      "gutter": "1d0feea8ac3091183f30ecd91eea802f7af8e796fbcf3a695d06e0f2cc9658c8",
+      "drive": "f30393b596e23b4f1a6dc8d87f1e9660a1cf8e3d4ff6972ab04bb70e54f8ee84",
+      "deck": "3a10c02c90d15d48dcb67f898017fb5d4fc5f7237ea0b97f5d97748e21c14cb9",
+      "roof": "297c905f91f6282b59d3dbaa85b3315ac349a42a6ddbfce26de508f035fe1e4d",
+      "track": "779c7fa675bf17ea1b331e81173174b03ecd8bef6e5083df5b8eee8f23743731",
+      "street": "5e55595b1b2ca98730c6daa6469bd6f55506d67e4b1fcb91b3ebf3b785f9d4ef",
+      "far": "b14bdb184d18b572752d2bf96c33467754dd6d23636d6b36c9a5fb8daf9afe97",
+      "side": "fc8c296c7448a995d0e4ad65137624e561e10c93d1823edcf25e6060f2784f4c",
+      "west": "0b4c2644b9f7d7f6b12a552e3c4bbc1353288faeaadd18e548df17ae20711188",
+      "sash-roof": "720fd28c3269ff5da66f7ea2ca342a1c9b739d576dccb07383d39b3b3499f696",
+      "gable-end": "56845c9ea1494e7517cd6173b7cce26c249edc5974871317b2cfb08571523882",
+      "sill": "6303bee82a2a9771db4bac5c906a8eec84f3468f3cc22690cb48e46f05da7827",
+      "sill-apron": "9847f49e94e933023e895aa4741922158c46e661bfdb4953fc01ea03d8d26dfd",
+      "trim-rake": "6ee366aa4c77d92931bd0e9f993ac39ca3a16e29b3f5f3b2fa6168b682481e2b",
+      "west-infill": "32d31b22a349769cdc78040034f001db1ec3756eaea2e41474782cd8a812ea53",
+      "east-infill": "6bdcc89e9bbea9392fcb2ba31d74a5cacf68129bf612e40c8f531e29571a51dc",
+      "soffit": "d57b7ef76e52953d29380dd6cfc2d035f3c4a642c4459ad0244f7760a446efa1",
+      "trim": "9d44fb871c4f249560dcba6970e71cf99e09d561dacab88d523fda906407e75f",
+      "sidewalk": "34d97dc588d5c85a5f386435dd51cfde34f96866793873179e420410d20e7af5"
+    }
+  }
+}

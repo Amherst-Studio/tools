@@ -1,0 +1,211 @@
+{
+  "points": 169810,
+  "poles": [
+    {
+      "id": 10267,
+      "type": "POLE",
+      "xz": [
+        606.313,
+        1024.114
+      ],
+      "zGround": 92.66,
+      "highPoints": 32,
+      "top": 10.29
+    },
+    {
+      "id": 10265,
+      "type": "POLE-LT",
+      "xz": [
+        602.207,
+        1058.989
+      ],
+      "zGround": 90.63,
+      "highPoints": 15,
+      "top": 10.29,
+      "possibleHead": [
+        7,
+        -2.108,
+        -0.551,
+        7.517
+      ]
+    },
+    {
+      "id": 10266,
+      "type": "POLE",
+      "xz": [
+        598.872,
+        1084.828
+      ],
+      "zGround": 89.18,
+      "highPoints": 20,
+      "top": 10.415
+    },
+    {
+      "id": 10263,
+      "type": "POLE-LT",
+      "xz": [
+        642.945,
+        1060.556
+      ],
+      "zGround": 90.23,
+      "highPoints": 4,
+      "top": 10.305
+    },
+    {
+      "id": 10279,
+      "type": "POLE-LT",
+      "xz": [
+        567.215,
+        1051.929
+      ],
+      "zGround": 90.35,
+      "highPoints": 0,
+      "top": null
+    }
+  ],
+  "spans": [
+    {
+      "ends": [
+        10267,
+        10265
+      ],
+      "distance": 35.116,
+      "samples": 27,
+      "station": [
+        18.898,
+        32.967
+      ],
+      "heightAndSag": [
+        5.853,
+        5.886,
+        0.289
+      ],
+      "rms": 0.139
+    },
+    {
+      "ends": [
+        10267,
+        10265
+      ],
+      "distance": 35.116,
+      "samples": 16,
+      "station": [
+        6.674,
+        32.954
+      ],
+      "heightAndSag": [
+        7.81,
+        7.574,
+        0.928
+      ],
+      "rms": 0.049
+    },
+    {
+      "ends": [
+        10265,
+        10266
+      ],
+      "distance": 26.053,
+      "samples": 89,
+      "station": [
+        2.057,
+        24.286
+      ],
+      "heightAndSag": [
+        6.265,
+        6.566,
+        0.242
+      ],
+      "rms": 0.134
+    },
+    {
+      "ends": [
+        10265,
+        10266
+      ],
+      "distance": 26.053,
+      "samples": 27,
+      "station": [
+        2.461,
+        23.422
+      ],
+      "heightAndSag": [
+        7.641,
+        8.678,
+        0.727
+      ],
+      "rms": 0.14
+    },
+    {
+      "ends": [
+        10265,
+        10266
+      ],
+      "distance": 26.053,
+      "samples": 25,
+      "station": [
+        2.432,
+        15.479
+      ],
+      "heightAndSag": [
+        10.411,
+        10.575,
+        0.787
+      ],
+      "rms": 0.102
+    },
+    {
+      "ends": [
+        10279,
+        10265
+      ],
+      "distance": 35.697,
+      "samples": 26,
+      "station": [
+        3.587,
+        33.712
+      ],
+      "heightAndSag": [
+        7.064,
+        7.603,
+        0.357
+      ],
+      "rms": 0.076
+    },
+    {
+      "ends": [
+        10265,
+        10263
+      ],
+      "distance": 40.768,
+      "samples": 18,
+      "station": [
+        17.753,
+        38.316
+      ],
+      "heightAndSag": [
+        7.662,
+        8.223,
+        0.928
+      ],
+      "rms": 0.053
+    }
+  ],
+  "blade": {
+    "inferred": [
+      592.48,
+      1042.82
+    ],
+    "samples": 25,
+    "flightLines": [
+      457
+    ],
+    "aboveGrade": [
+      3.41,
+      3.53
+    ],
+    "roadClearance": 0.722,
+    "walkClearance": 0.5405,
+    "oldInsideRoad": 2.409
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "version": "original",
+  "cell": "0,2",
+  "packedCellSHA256": "cb6a1844ce34a2356a9a76a64727c29252d801aafef294b0669660d207a02525",
+  "paintCellSHA256": "dc9360c6c085559823c81707b09ec375c4c2a14b1582b7e70dea3a6ddb5b8453",
+  "target": [
+    [
+      [
+        36.873713,
+        306.060787
+      ],
+      [
+        36.696182,
+        308.492716
+      ]
+    ],
+    [
+      [
+        45.385463,
+        306.682145
+      ],
+      [
+        45.207933,
+        309.114073
+      ]
+    ]
+  ],
+  "nativeYAtTargetEnds": [
+    5.74262,
+    5.682023
+  ],
+  "nativeYApproxAtSevenBars": [
+    5.740472,
+    5.737366,
+    5.731705,
+    5.726455,
+    5.720081,
+    5.703786,
+    5.693893
+  ],
+  "currentPaint": {
+    "boundsXZ": [
+      34.4925,
+      306.4575,
+      48.2225,
+      309.34
+    ],
+    "ladderBarIntervalsM": [
+      [
+        -6.09971,
+        -5.68004
+      ],
+      [
+        -4.8707,
+        -4.45148
+      ],
+      [
+        -3.64082,
+        -3.22323
+      ],
+      [
+        -2.41161,
+        -1.99376
+      ],
+      [
+        -1.1835,
+        -0.76367
+      ],
+      [
+        0.0477,
+        0.4665
+      ],
+      [
+        1.27674,
+        1.69696
+      ],
+      [
+        2.50784,
+        2.92749
+      ],
+      [
+        3.73913,
+        4.15888
+      ],
+      [
+        4.97093,
+        5.38988
+      ],
+      [
+        6.20236,
+        6.62261
+      ]
+    ],
+    "localBoundsAlongAcrossM": [
+      -6.61072,
+      7.28523,
+      -1.28042,
+      1.61755
+    ],
+    "areaM2": 13.694934,
+    "overdrawM2": 0.694816,
+    "targetDifferenceM2": 17.090119,
+    "paintTriangles": 108,
+    "assemblyRecordByteRange": [
+      3536,
+      4940
+    ],
+    "paintRowsBelowWalk": [
+      0,
+      1,
+      2,
+      3,
+      46,
+      47,
+      48,
+      49
+    ],
+    "walkingFaceIDs": [
+      103,
+      104,
+      105,
+      106
+    ],
+    "walkingMaterialSlots": [
+      -28.0
+    ]
+  },
+  "edgeAudit": {
+    "westFromTarget": {
+      "hits": 30,
+      "samples": 37,
+      "nearestM": 1.304858,
+      "furthestM": 1.354323
+    },
+    "eastFromTarget": {
+      "hits": 37,
+      "samples": 37,
+      "nearestM": 2.631893,
+      "furthestM": 3.04995
+    },
+    "paintAreaOverWalkM2": 0.615241,
+    "targetAreaOverWalkM2": 0.0
+  },
+  "reverseProjection": {
+    "view": "field-reverse",
+    "windowXY": [
+      959,
+      528,
+      1027,
+      537
+    ],
+    "paintPixelCenters": 245,
+    "occludedCenters": 227,
+    "byTriangle": {
+      "103": 27,
+      "104": 24,
+      "106": 111,
+      "115": 1,
+      "116": 20,
+      "117": 4,
+      "118": 40
+    },
+    "limits": "Unjittered 1920 x 1080 projection. Ignores lighting, antialiasing and shader coverage."
+  },
+  "references": [
+    "scripts/roads.mjs schoolLadder",
+    "scripts/schoolpath-plan.mjs driveway final stations",
+    "scripts/schoolpath.mjs ribbon, west material -28 and RGB 514d48 skirts",
+    "scripts/wildwood/connector.mjs east landing",
+    "Unity/Assets/Amherst/RoadFurniture.cs DecodePaint white lift .012 m",
+    "Unity/Assets/Amherst/PineCheck.cs FrontView",
+    "scripts/field/field.csv"
+  ],
+  "occludingEdge": {
+    "material": -28,
+    "top": 106,
+    "skirt": [
+      115,
+      116,
+      117,
+      118
+    ],
+    "edgeWorldXYZ": [
+      [
+        35.529015,
+        5.844088,
+        306.470978
+      ],
+      [
+        35.389496,
+        5.816223,
+        307.770264
+      ]
+    ],
+    "edgeScreenXY": [
+      [
+        1027.248757,
+        533.643545
+      ],
+      [
+        959.233291,
+        534.762803
+      ]
+    ]
+  }
+}

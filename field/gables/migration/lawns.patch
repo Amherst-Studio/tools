@@ -1,0 +1,27 @@
+--- a/scripts/front-lawns.mjs
++++ b/scripts/front-lawns.mjs
+@@ -4,6 +4,7 @@
+ import map from './map-native.mjs'
+ import {edgeWidth} from './widths.mjs'
+ import {homeAt} from './house-sites.mjs'
++import {frontage4591} from './field/bend/entry.mjs'
+ import {loopSites,driveGap} from './loop-sites.mjs'
+ import {clamp,random} from '../src/geo.js'
+ export const lawns=new Map()
+@@ -22,7 +23,15 @@
+     pixels[k+2]=Math.round(127.5*(1+stripe))
+  }
+ }
+-for(const h of [...homeAt.values(),...loopSites.values()]){
++// Keep the shared PCI2 lawn grain aligned with its historic 4591 frame.
++// Visible contact, paths and the fitted foundation use YardSurface instead.
++function lawnFrame(h){
++ if(h.townStructure!==4591)return h
++ const previous=frontage4591(h)
++ return {...previous,nearLocal:previous.local(...h.near),
++         drive:{...previous.drive,surface:h.drive.surface.landcover}}
++}
++for(const h of [...homeAt.values(),...Array.from(loopSites.values(),lawnFrame)]){
+  const r=random(h.id*135991+7211),angle=r()*.35+(h.id%2?1.54:-.11)
+  const dx=Math.cos(angle),dz=Math.sin(angle),offset=r()*5,dry=r(),pitch=1.89+r()*.85
+  const left=Math.min(-13,...h.parts.map(b=>b[0]-4.5)),right=Math.max(13,...h.parts.map(b=>b[2]+4.5))

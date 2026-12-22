@@ -1,0 +1,1522 @@
+{
+  "unconfirmed": [
+    217241194
+  ],
+  "rows": [
+    {
+      "osm": 217241442,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22221,
+      "anchor": [
+        124.9,
+        -474.8
+      ],
+      "cell": [
+        0,
+        -4
+      ],
+      "structure": 3531,
+      "matched": [
+        [
+          3531,
+          0.5646
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22214,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        0
+      ],
+      "nearestTo3531": 0.0,
+      "kind": "court",
+      "contactIoU": 0.99999,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241392,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22188,
+      "anchor": [
+        146.3,
+        -489.2
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3532,
+      "matched": [
+        [
+          3532,
+          0.5854
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22181,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        9,
+        10
+      ],
+      "nearestTo3531": 6.19,
+      "kind": "village",
+      "contactIoU": 0.88675,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241480,
+      "units": 8,
+      "levels": "2",
+      "mapIndex": 22253,
+      "anchor": [
+        104.8,
+        -436.6
+      ],
+      "cell": [
+        0,
+        -4
+      ],
+      "structure": 3525,
+      "matched": [
+        [
+          3525,
+          0.6315
+        ]
+      ],
+      "shopRow": 23,
+      "skyRow": 22246,
+      "instanceRow": 1,
+      "objectId": 41,
+      "boxIds": [
+        2
+      ],
+      "nearestTo3531": 8.01,
+      "kind": "shop",
+      "contactIoU": 0.63035,
+      "lines": [
+        [
+          2749,
+          "PWALK",
+          1.845
+        ],
+        [
+          2750,
+          "PWALK",
+          1.001
+        ],
+        [
+          3721,
+          "PWALK",
+          1.177
+        ]
+      ],
+      "paths": [
+        [
+          1734,
+          "PWALK",
+          3.512
+        ],
+        [
+          1746,
+          "PWALK",
+          2.625
+        ],
+        [
+          2334,
+          "RAMP_WOODEN",
+          2.202
+        ]
+      ]
+    },
+    {
+      "osm": 217241365,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22164,
+      "anchor": [
+        152.4,
+        -461.4
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3528,
+      "matched": [
+        [
+          3528,
+          0.4539
+        ]
+      ],
+      "shopRow": 29,
+      "skyRow": 22157,
+      "instanceRow": 3,
+      "objectId": 41,
+      "boxIds": [
+        8
+      ],
+      "nearestTo3531": 16.39,
+      "kind": "shop",
+      "contactIoU": 0.45309,
+      "lines": [
+        [
+          2801,
+          "BITUMINOUS",
+          2.61
+        ],
+        [
+          3242,
+          "PWALK",
+          1.827
+        ],
+        [
+          3243,
+          "PWALK",
+          2.854
+        ],
+        [
+          3244,
+          "PWALK",
+          2.776
+        ],
+        [
+          3773,
+          "BITUMINOUS",
+          2.115
+        ]
+      ],
+      "paths": [
+        [
+          1733,
+          "BITUMINOUS",
+          12.387
+        ],
+        [
+          1745,
+          "PWALK",
+          3.649
+        ],
+        [
+          1750,
+          "PWALK",
+          3.612
+        ],
+        [
+          1791,
+          "PWALK",
+          1.499
+        ]
+      ]
+    },
+    {
+      "osm": 217241461,
+      "units": 4,
+      "levels": null,
+      "mapIndex": 22238,
+      "anchor": [
+        130.8,
+        -437.0
+      ],
+      "cell": [
+        0,
+        -4
+      ],
+      "structure": 3519,
+      "matched": [
+        [
+          3519,
+          0.6464
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22231,
+      "instanceRow": 0,
+      "objectId": 30,
+      "boxIds": [
+        1
+      ],
+      "nearestTo3531": 16.73,
+      "kind": "home",
+      "contactIoU": 0.57572,
+      "lines": [
+        [
+          3779,
+          "BITUMINOUS",
+          1.377
+        ]
+      ],
+      "paths": [
+        [
+          1733,
+          "BITUMINOUS",
+          10.797
+        ]
+      ]
+    },
+    {
+      "osm": 217241334,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22136,
+      "anchor": [
+        170.7,
+        -483.6
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3530,
+      "matched": [
+        [
+          3530,
+          0.606
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22129,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        6,
+        7
+      ],
+      "nearestTo3531": 28.53,
+      "kind": "village",
+      "contactIoU": 0.90829,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241424,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22212,
+      "anchor": [
+        141.8,
+        -406.5
+      ],
+      "cell": [
+        0,
+        -3
+      ],
+      "structure": 3515,
+      "matched": [
+        [
+          3515,
+          0.6443
+        ]
+      ],
+      "shopRow": 7,
+      "skyRow": 22205,
+      "instanceRow": 0,
+      "objectId": 41,
+      "boxIds": [
+        0
+      ],
+      "nearestTo3531": 39.08,
+      "kind": "shop",
+      "contactIoU": 0.64407,
+      "lines": [
+        [
+          3255,
+          "PWALK",
+          0.471
+        ],
+        [
+          3321,
+          "PWALK",
+          2.626
+        ],
+        [
+          3322,
+          "PWALK",
+          1.876
+        ]
+      ],
+      "paths": [
+        [
+          1703,
+          "PWALK",
+          0.628
+        ],
+        [
+          1709,
+          "PWALK",
+          2.366
+        ],
+        [
+          1714,
+          "PWALK",
+          3.479
+        ]
+      ]
+    },
+    {
+      "osm": 217241484,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22257,
+      "anchor": [
+        114.1,
+        -398.7
+      ],
+      "cell": [
+        0,
+        -3
+      ],
+      "structure": 3514,
+      "matched": [
+        [
+          3514,
+          0.6647
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22250,
+      "instanceRow": 2,
+      "objectId": 26,
+      "boxIds": [
+        2
+      ],
+      "nearestTo3531": 46.58,
+      "kind": "home",
+      "contactIoU": 0.73037,
+      "lines": [
+        [
+          3258,
+          "PWALK",
+          0.18
+        ]
+      ],
+      "paths": [
+        [
+          1721,
+          "PWALK",
+          0.231
+        ],
+        [
+          2340,
+          "RAMP_WOODEN",
+          0.915
+        ]
+      ]
+    },
+    {
+      "osm": 217241286,
+      "units": 8,
+      "levels": "2",
+      "mapIndex": 22094,
+      "anchor": [
+        207.9,
+        -457.6
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3527,
+      "matched": [
+        [
+          3527,
+          0.7639
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22087,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        2
+      ],
+      "nearestTo3531": 73.66,
+      "kind": "fixed",
+      "contactIoU": 0.73919,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241315,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22118,
+      "anchor": [
+        175.5,
+        -391.9
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3508,
+      "matched": [
+        [
+          3508,
+          0.743
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22111,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        9,
+        10
+      ],
+      "nearestTo3531": 73.9,
+      "kind": "fixed",
+      "contactIoU": 0.68415,
+      "lines": [],
+      "paths": [
+        [
+          2368,
+          "CONC_PAD",
+          3.292
+        ]
+      ]
+    },
+    {
+      "osm": 217241453,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22231,
+      "anchor": [
+        124.6,
+        -373.1
+      ],
+      "cell": [
+        0,
+        -3
+      ],
+      "structure": 3502,
+      "matched": [
+        [
+          3502,
+          0.6077
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22224,
+      "instanceRow": 1,
+      "objectId": 36,
+      "boxIds": [
+        1
+      ],
+      "nearestTo3531": 80.63,
+      "kind": "home",
+      "contactIoU": 0.59518,
+      "lines": [
+        [
+          2331,
+          "PWALK",
+          2.269
+        ],
+        [
+          3338,
+          "PWALK",
+          1.123
+        ],
+        [
+          3343,
+          "PWALK",
+          1.021
+        ]
+      ],
+      "paths": [
+        [
+          1705,
+          "PWALK",
+          6.188
+        ],
+        [
+          2339,
+          "RAMP_WOODEN",
+          2.9
+        ]
+      ]
+    },
+    {
+      "osm": 217241404,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22198,
+      "anchor": [
+        148.6,
+        -360.5
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3500,
+      "matched": [
+        [
+          3500,
+          0.7024
+        ]
+      ],
+      "shopRow": 12,
+      "skyRow": 22191,
+      "instanceRow": 10,
+      "objectId": 41,
+      "boxIds": [
+        17
+      ],
+      "nearestTo3531": 85.63,
+      "kind": "shop",
+      "contactIoU": 0.70233,
+      "lines": [
+        [
+          2314,
+          "PWALK",
+          3.994
+        ],
+        [
+          3210,
+          "PWALK",
+          1.156
+        ],
+        [
+          3337,
+          "PWALK",
+          1.302
+        ],
+        [
+          3341,
+          "PWALK",
+          1.637
+        ],
+        [
+          3342,
+          "PWALK",
+          2.759
+        ]
+      ],
+      "paths": [
+        [
+          1695,
+          "PWALK",
+          18.085
+        ],
+        [
+          2296,
+          "CONC_PAD",
+          1.927
+        ]
+      ]
+    },
+    {
+      "osm": 217241295,
+      "units": 12,
+      "levels": "2",
+      "mapIndex": 22102,
+      "anchor": [
+        223.0,
+        -432.9
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3520,
+      "matched": [
+        [
+          3520,
+          0.7684
+        ]
+      ],
+      "shopRow": 28,
+      "skyRow": 22095,
+      "instanceRow": 2,
+      "objectId": 41,
+      "boxIds": [
+        5
+      ],
+      "nearestTo3531": 85.8,
+      "kind": "shop",
+      "contactIoU": 0.76567,
+      "lines": [
+        [
+          2744,
+          "PWALK",
+          4.824
+        ],
+        [
+          3251,
+          "PWALK",
+          4.793
+        ],
+        [
+          3690,
+          "PWALK",
+          13.268
+        ]
+      ],
+      "paths": [
+        [
+          1740,
+          "PWALK",
+          7.079
+        ],
+        [
+          1741,
+          "PWALK",
+          20.028
+        ],
+        [
+          1743,
+          "PWALK",
+          4.899
+        ],
+        [
+          2335,
+          "RAMP_WOODEN",
+          2.677
+        ]
+      ]
+    },
+    {
+      "osm": 217241323,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22126,
+      "anchor": [
+        177.2,
+        -369.1
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3501,
+      "matched": [
+        [
+          3501,
+          0.5799
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22119,
+      "instanceRow": 6,
+      "objectId": 32,
+      "boxIds": [
+        13
+      ],
+      "nearestTo3531": 95.01,
+      "kind": "home",
+      "contactIoU": 0.60947,
+      "lines": [],
+      "paths": [
+        [
+          2316,
+          "CONC_PAD",
+          0.656
+        ]
+      ]
+    },
+    {
+      "osm": 217241244,
+      "units": 12,
+      "levels": "2",
+      "mapIndex": 22058,
+      "anchor": [
+        244.2,
+        -452.2
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3526,
+      "matched": [
+        [
+          3526,
+          0.8246
+        ]
+      ],
+      "shopRow": 27,
+      "skyRow": 22051,
+      "instanceRow": 1,
+      "objectId": 41,
+      "boxIds": [
+        1
+      ],
+      "nearestTo3531": 103.77,
+      "kind": "shop",
+      "contactIoU": 0.82176,
+      "lines": [
+        [
+          3240,
+          "PWALK",
+          2.418
+        ]
+      ],
+      "paths": [
+        [
+          1748,
+          "PWALK",
+          2.631
+        ],
+        [
+          1795,
+          "BITUMINOUS",
+          0.144
+        ]
+      ]
+    },
+    {
+      "osm": 217241336,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22138,
+      "anchor": [
+        174.7,
+        -339.0
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3498,
+      "matched": [
+        [
+          3498,
+          0.5884
+        ]
+      ],
+      "shopRow": 11,
+      "skyRow": 22131,
+      "instanceRow": 7,
+      "objectId": 41,
+      "boxIds": [
+        14
+      ],
+      "nearestTo3531": 115.43,
+      "kind": "shop",
+      "contactIoU": 0.59102,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241393,
+      "units": 6,
+      "levels": "2",
+      "mapIndex": 22189,
+      "anchor": [
+        149.9,
+        -325.5
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 10819,
+      "matched": [
+        [
+          10819,
+          0.6879
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22182,
+      "instanceRow": 9,
+      "objectId": 60,
+      "boxIds": [
+        16
+      ],
+      "nearestTo3531": 120.14,
+      "kind": "home",
+      "contactIoU": 0.49989,
+      "lines": [
+        [
+          2314,
+          "PWALK",
+          15.537
+        ],
+        [
+          9791,
+          "PWALK",
+          9.98
+        ],
+        [
+          13515,
+          "PWALK",
+          1.75
+        ],
+        [
+          14523,
+          "PWALK",
+          0.313
+        ],
+        [
+          14524,
+          "PWALK",
+          4.181
+        ]
+      ],
+      "paths": [
+        [
+          1695,
+          "PWALK",
+          46.487
+        ]
+      ]
+    },
+    {
+      "osm": 217241185,
+      "units": 12,
+      "levels": "2",
+      "mapIndex": 22001,
+      "anchor": [
+        264.7,
+        -416.4
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3516,
+      "matched": [
+        [
+          3516,
+          0.7173
+        ]
+      ],
+      "shopRow": 9,
+      "skyRow": 21994,
+      "instanceRow": 0,
+      "objectId": 41,
+      "boxIds": [
+        0
+      ],
+      "nearestTo3531": 128.46,
+      "kind": "shop",
+      "contactIoU": 0.71678,
+      "lines": [
+        [
+          3249,
+          "PWALK",
+          4.945
+        ],
+        [
+          3730,
+          "PWALK",
+          4.297
+        ]
+      ],
+      "paths": [
+        [
+          1717,
+          "PWALK",
+          4.268
+        ],
+        [
+          1730,
+          "PWALK",
+          5.417
+        ]
+      ]
+    },
+    {
+      "osm": 217241175,
+      "units": 16,
+      "levels": "2",
+      "mapIndex": 21991,
+      "anchor": [
+        284.7,
+        -437.1
+      ],
+      "cell": [
+        1,
+        -4
+      ],
+      "structure": 3524,
+      "matched": [
+        [
+          3524,
+          0.7627
+        ]
+      ],
+      "shopRow": 26,
+      "skyRow": 21984,
+      "instanceRow": 0,
+      "objectId": 41,
+      "boxIds": [
+        0
+      ],
+      "nearestTo3531": 140.92,
+      "kind": "shop",
+      "contactIoU": 0.76231,
+      "lines": [
+        [
+          2743,
+          "PWALK",
+          0.385
+        ],
+        [
+          3248,
+          "PWALK",
+          0.369
+        ],
+        [
+          3250,
+          "PWALK",
+          1.089
+        ],
+        [
+          3351,
+          "PWALK",
+          0.45
+        ],
+        [
+          3729,
+          "PWALK",
+          2.453
+        ]
+      ],
+      "paths": [
+        [
+          1666,
+          "PWALK",
+          0.523
+        ],
+        [
+          1718,
+          "PWALK",
+          0.642
+        ],
+        [
+          1735,
+          "PWALK",
+          0.687
+        ],
+        [
+          1738,
+          "PWALK",
+          1.305
+        ],
+        [
+          1744,
+          "PWALK",
+          3.564
+        ],
+        [
+          1795,
+          "BITUMINOUS",
+          2.227
+        ]
+      ]
+    },
+    {
+      "osm": 217241189,
+      "units": 12,
+      "levels": null,
+      "mapIndex": 22005,
+      "anchor": [
+        258.3,
+        -382.9
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3510,
+      "matched": [
+        [
+          3510,
+          0.6983
+        ]
+      ],
+      "shopRow": 10,
+      "skyRow": 21998,
+      "instanceRow": 1,
+      "objectId": 40,
+      "boxIds": [
+        1
+      ],
+      "nearestTo3531": 141.52,
+      "kind": "shop",
+      "contactIoU": 0.69646,
+      "lines": [
+        [
+          2804,
+          "BITUMINOUS",
+          5.625
+        ],
+        [
+          2805,
+          "BITUMINOUS",
+          7.384
+        ],
+        [
+          3584,
+          "BITUMINOUS",
+          1.899
+        ],
+        [
+          3913,
+          "STAIRCL",
+          1.405
+        ]
+      ],
+      "paths": [
+        [
+          1795,
+          "BITUMINOUS",
+          35.341
+        ]
+      ]
+    },
+    {
+      "osm": 217241276,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22084,
+      "anchor": [
+        210.2,
+        -326.5
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 10816,
+      "matched": [
+        [
+          10816,
+          0.6709
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22077,
+      "instanceRow": 4,
+      "objectId": 30,
+      "boxIds": [
+        7
+      ],
+      "nearestTo3531": 147.61,
+      "kind": "home",
+      "contactIoU": 0.64708,
+      "lines": [
+        [
+          9794,
+          "PWALK",
+          0.544
+        ],
+        [
+          9795,
+          "PWALK",
+          0.348
+        ],
+        [
+          14492,
+          "PWALK",
+          4.268
+        ],
+        [
+          17716,
+          "BITUMINOUS",
+          0.348
+        ]
+      ],
+      "paths": [
+        [
+          1733,
+          "BITUMINOUS",
+          12.81
+        ],
+        [
+          7834,
+          "PWALK",
+          0.483
+        ],
+        [
+          7838,
+          "PWALK",
+          0.831
+        ],
+        [
+          7846,
+          "PWALK",
+          0.184
+        ],
+        [
+          7849,
+          "PWALK",
+          5.756
+        ]
+      ]
+    },
+    {
+      "osm": 217241360,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22161,
+      "anchor": [
+        170.6,
+        -309.6
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 10812,
+      "matched": [
+        [
+          10812,
+          0.7336
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22154,
+      "instanceRow": 8,
+      "objectId": 35,
+      "boxIds": [
+        15
+      ],
+      "nearestTo3531": 149.82,
+      "kind": "home",
+      "contactIoU": 0.68772,
+      "lines": [
+        [
+          9796,
+          "PWALK",
+          1.121
+        ],
+        [
+          9797,
+          "PWALK",
+          0.741
+        ]
+      ],
+      "paths": [
+        [
+          7830,
+          "PWALK",
+          1.412
+        ],
+        [
+          7833,
+          "PWALK",
+          1.075
+        ]
+      ]
+    },
+    {
+      "osm": 217241301,
+      "units": 4,
+      "levels": "2",
+      "mapIndex": 22107,
+      "anchor": [
+        199.7,
+        -306.9
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 10809,
+      "matched": [
+        [
+          10809,
+          0.7023
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22100,
+      "instanceRow": 5,
+      "objectId": 52,
+      "boxIds": [
+        8
+      ],
+      "nearestTo3531": 162.05,
+      "kind": "home",
+      "contactIoU": 0.71704,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241191,
+      "units": 8,
+      "levels": "2",
+      "mapIndex": 22007,
+      "anchor": [
+        270.0,
+        -364.1
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 3499,
+      "matched": [
+        [
+          3499,
+          0.6311
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22000,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        2
+      ],
+      "nearestTo3531": 166.56,
+      "kind": "fixed",
+      "contactIoU": 0.65532,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241248,
+      "units": 8,
+      "levels": "3",
+      "mapIndex": 22062,
+      "anchor": [
+        236.0,
+        -319.3
+      ],
+      "cell": [
+        1,
+        -3
+      ],
+      "structure": 10814,
+      "matched": [
+        [
+          10814,
+          0.5199
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 22055,
+      "instanceRow": 3,
+      "objectId": 33,
+      "boxIds": [
+        6
+      ],
+      "nearestTo3531": 169.53,
+      "kind": "home",
+      "contactIoU": 0.41936,
+      "lines": [
+        [
+          9792,
+          "BITUMINOUS",
+          9.704
+        ],
+        [
+          17711,
+          "BITUMINOUS",
+          7.375
+        ],
+        [
+          17713,
+          "BITUMINOUS",
+          14.691
+        ]
+      ],
+      "paths": [
+        [
+          1733,
+          "BITUMINOUS",
+          65.453
+        ]
+      ]
+    },
+    {
+      "osm": 217241165,
+      "units": 8,
+      "levels": "2",
+      "mapIndex": 21983,
+      "anchor": [
+        288.7,
+        -382.2
+      ],
+      "cell": [
+        2,
+        -3
+      ],
+      "structure": 3506,
+      "matched": [
+        [
+          3506,
+          0.6436
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 21976,
+      "instanceRow": null,
+      "objectId": null,
+      "boxIds": [
+        2
+      ],
+      "nearestTo3531": 173.26,
+      "kind": "fixed",
+      "contactIoU": 0.65863,
+      "lines": [],
+      "paths": []
+    },
+    {
+      "osm": 217241145,
+      "units": 8,
+      "levels": "2",
+      "mapIndex": 21965,
+      "anchor": [
+        306.0,
+        -404.5
+      ],
+      "cell": [
+        2,
+        -3
+      ],
+      "structure": 3513,
+      "matched": [
+        [
+          3513,
+          0.5906
+        ]
+      ],
+      "shopRow": null,
+      "skyRow": 21958,
+      "instanceRow": 1,
+      "objectId": 33,
+      "boxIds": [
+        1
+      ],
+      "nearestTo3531": 182.18,
+      "kind": "home",
+      "contactIoU": 0.54102,
+      "lines": [
+        [
+          2747,
+          "BITUMINOUS",
+          5.38
+        ],
+        [
+          2748,
+          "BITUMINOUS",
+          14.998
+        ]
+      ],
+      "paths": [
+        [
+          1716,
+          "BITUMINOUS",
+          26.82
+        ]
+      ]
+    },
+    {
+      "osm": 217241069,
+      "units": 10,
+      "levels": "2",
+      "mapIndex": 21898,
+      "anchor": [
+        352.3,
+        -325.3
+      ],
+      "cell": [
+        2,
+        -3
+      ],
+      "structure": 3497,
+      "matched": [
+        [
+          3497,
+          0.7715
+        ]
+      ],
+      "shopRow": 17,
+      "skyRow": 21891,
+      "instanceRow": 0,
+      "objectId": 41,
+      "boxIds": [
+        0
+      ],
+      "nearestTo3531": 256.73,
+      "kind": "shop",
+      "contactIoU": 0.7691,
+      "lines": [
+        [
+          2734,
+          "PWALK",
+          1.229
+        ],
+        [
+          2849,
+          "BITUMINOUS",
+          1.244
+        ],
+        [
+          9790,
+          "PWALK",
+          1.111
+        ],
+        [
+          14497,
+          "PWALK",
+          1.915
+        ],
+        [
+          14498,
+          "PWALK",
+          1.887
+        ],
+        [
+          14499,
+          "PWALK",
+          1.478
+        ],
+        [
+          14500,
+          "PWALK",
+          1.867
+        ],
+        [
+          14501,
+          "PWALK",
+          0.601
+        ]
+      ],
+      "paths": [
+        [
+          1680,
+          "PWALK",
+          2.243
+        ],
+        [
+          1682,
+          "BITUMINOUS",
+          1.892
+        ],
+        [
+          7828,
+          "PWALK",
+          0.955
+        ],
+        [
+          7829,
+          "PWALK",
+          2.008
+        ],
+        [
+          7842,
+          "PWALK",
+          4.514
+        ],
+        [
+          7851,
+          "PWALK",
+          6.154
+        ]
+      ]
+    }
+  ]
+}

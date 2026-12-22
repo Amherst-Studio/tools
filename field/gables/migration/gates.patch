@@ -1,0 +1,106 @@
+--- a/scripts/field/east/properties.sh
++++ b/scripts/field/east/properties.sh
+@@ -1,5 +1,5 @@
+ #!/bin/bash
+-# Keep both immutable geometry sign-offs and verify the delivered delta from Ridgewalk.
++# Replay the signed 4571 change and verify the delivered 4591 exception.
+ set -euo pipefail
+ c=$(cd "$(dirname "$0")" && pwd)
+ p="${AMHERST_PYTHON:-.cache/alignment/tools/bin/python}"
+@@ -13,6 +13,15 @@
+ node scripts/pavement/check-neighbors.mjs --root "$hearth"
+ "$p" -IB "$ridge/scripts/field/ridge/guard63.py" --before "$hearth" --after "$ridge"
+ node scripts/homeward/contact-test.mjs
+-"$p" -IB "$c/guard.py" --before "$ridge" --after .
++bend=.source-versions/bend-release-01
++g=scripts/field/gables
++(cd "$bend" && node scripts/check-loop.mjs)
++"$p" -IB "$c/guard.py" --before "$ridge" --after "$bend"
++# The independent 4591 reader retains the same nine sites, every earlier
++# 4571 face, and all ten packets outside the single named replacement.
++"$p" -IB "$g/lot/check-registration.py"
++node "$g/migration/masks.mjs" --check .
++node scripts/check-loop.mjs
++node scripts/check-orchard.mjs
+ node scripts/pavement/drive-check.mjs
+ node scripts/pavement/orchard-check.mjs
+--- a/scripts/field/bend/check.sh
++++ b/scripts/field/bend/check.sh
+@@ -11,12 +11,16 @@
+ prefix=bend-release
+ base=output/$prefix
+ "$p" -IB "$c/check.py" --player "$app"
++(cd "$bend"
+ node "$c/leaves.mjs"
+ node "$c/check-mapping.mjs"
++"$p" -IB "$c/check-fronts.py"
++"$p" -IB "$c/verify-leaves.py"
++)
+ for key in check-fronts-runtime check-horizon; do
+   "$p" -IB "$bend/$c/$key.py" "$bend/Unity/Assets"
+ done
+-for key in check-fronts make-edge verify-leaves visual1094; do
++for key in make-edge visual1094; do
+   "$p" -IB "$c/$key.py"
+ done
+ "$p" -IB "$c/bend_atlas.py" --verify Unity/Assets/Resources/DistantStreets.jpg
+@@ -49,13 +53,15 @@
+ echo 'Bend player and exposed pavement checks passed. Review the broader image comparisons above separately.'
+ # Independent study. This geometry is not in the signed build.
+ "$p" -IB "$c/lot.py" | cmp - "$c/lot.json"
++(cd "$bend"
+ for key in shell sash;do node "$c/check-$key.mjs";done
+ for key in entry grain hedge;do node "$c/study.mjs" "$key";done
+ node "$c/study-seam.mjs"
++)
+ node "$c/landing.mjs" output/bend-study --check
+ node "$c/plates.mjs" output/bend-study --measure
+ node "$c/plates.mjs" output/bend-study --measure --far
+ "$p" -IB "$c/placement/audit.py"
+ (cd "$bend" && "$p" -IB "$c/distance/check.py")
+-node "$c/distance/future.mjs"
++(cd "$bend" && node "$c/distance/future.mjs")
+ echo '4591 and distant house studies passed offline. Bend has no native house transfer.'
+--- a/scripts/field/bend/check-views.mjs
++++ b/scripts/field/bend/check-views.mjs
+@@ -91,7 +91,8 @@
+ const ledger=read('scripts/field/stroll/private-streetside.json')
+ assert.equal(sha(ledger),'813e961d3988e4f8958fcdca620cc58abb92e119249486147e56f7df59c4a52d')
+ const records=JSON.parse(ledger)
+-const ch=read('Unity/Assets/Resources/Cherry.bytes'),start=4+8*ch.readUInt32LE(),colors=start+(ch.length-start)/2
++// Bend and Gables both used this exact 290132-face survey.
++const ch=read('.source-versions/bend-release-01/Unity/Assets/Resources/Cherry.bytes'),start=4+8*ch.readUInt32LE(),colors=start+(ch.length-start)/2
+ assert.equal(records.cherry,sha(ch))
+ const rows=records.stats.filter(s=>s.owner==='Cherry')
+ const tag=d=>String(d.walk?.[0]??d.drive)
+--- a/scripts/field/bend/check_binder.py
++++ b/scripts/field/bend/check_binder.py
+@@ -40,7 +40,7 @@
+     report=dict(road5=stats(cut),core=stats(core),control=stats(core&~cut))
+     # Independent curb anchor. Measure the real motion of the raised
+     # cap normal to each of the 84 registered cross-sections.
+-    packet=Path('Unity/Assets/Resources/Cherry.bytes').read_bytes()
++    packet=Path('.source-versions/bend-release-01/Unity/Assets/Resources/Cherry.bytes').read_bytes()
+     xyz,tex=np.frombuffer(packet,offset=76,dtype='<f4').reshape(2,-1,3,3)
+     v=((tex[:,:,2]*4)%1-.008)/.984
+     idx=np.flatnonzero((tex[:,0,0]==-14)&np.all((abs(v-.52)<1e-5)|(abs(v-.878)<1e-5),axis=1))[::2]
+--- a/scripts/field/gables/check.sh
++++ b/scripts/field/gables/check.sh
+@@ -7,13 +7,14 @@
+ p="${AMHERST_PYTHON:-.cache/alignment/tools/bin/python}"
+ c=scripts/field/gables
+ prior=scripts/field/bend
++assets=.source-versions/gables-release-01/Unity/Assets
+ app="Amherst Gables.app"
+ base=output/gables-release
+ "$p" -IB "$c/check.py" --control --player "Amherst Bend.app"
+ "$p" -IB "$c/check.py" --player "$app"
+-"$p" -IB "$c/check-distance.py"
+-"$p" -IB "$prior/check-fronts-runtime.py"
+-"$p" -IB "$prior/check-horizon.py"
++"$p" -IB "$c/check-distance.py" --assets "$assets"
++"$p" -IB "$prior/check-fronts-runtime.py" "$assets"
++"$p" -IB "$prior/check-horizon.py" "$assets"
+ checklog(){
+   grep -F "/$2/Contents/Resources/Data/Managed" "output/$1/game.log" > /dev/null
+   grep -qE '^AMHERST device .* Metal 1920x1080 offscreen=True' "output/$1/game.log"

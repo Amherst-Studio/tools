@@ -1,0 +1,126 @@
+{
+ "axes": {
+  "origin": [
+   155.9,
+   253.65,
+   -0.675
+  ],
+  "formula": "east=155.9+cos(a)u-sin(a)v, south=253.65+sin(a)u+cos(a)v, a=-0.675 rad. Local [u,v] meters. Unity Z=-south."
+ },
+ "registered": true,
+ "units": "All UV coordinates below are already aligned. No further offset. Yaw in local radians. Ring is unclosed and starts at school-side end of walk seam.",
+ "ring": [
+  [
+   -78.54879,
+   -5.18494
+  ],
+  [
+   -78.65019,
+   -0.56411
+  ],
+  [
+   -87.79801,
+   -0.73116
+  ],
+  [
+   -87.71401,
+   -5.97565
+  ],
+  [
+   -87.57185,
+   -5.95121
+  ],
+  [
+   -86.97264,
+   -5.85486
+  ],
+  [
+   -86.37242,
+   -5.76484
+  ],
+  [
+   -85.77129,
+   -5.68134
+  ],
+  [
+   -85.16923,
+   -5.60422
+  ],
+  [
+   -84.56655,
+   -5.5336
+  ],
+  [
+   -83.96296,
+   -5.46949
+  ],
+  [
+   -83.35888,
+   -5.41186
+  ],
+  [
+   -82.7541,
+   -5.36066
+  ],
+  [
+   -82.1489,
+   -5.31599
+  ],
+  [
+   -81.54322,
+   -5.2778
+  ],
+  [
+   -80.93721,
+   -5.2462
+  ],
+  [
+   -80.33086,
+   -5.22105
+  ],
+  [
+   -79.72423,
+   -5.20242
+  ],
+  [
+   -79.11748,
+   -5.19029
+  ]
+ ],
+ "placements": [
+  [
+   -80.15231,
+   -1.99749,
+   0.02024
+  ],
+  [
+   -83.2064,
+   -2.05067,
+   0.02024
+  ],
+  [
+   -86.24627,
+   -2.12594,
+   0.02024
+  ]
+ ],
+ "tree": {
+  "id": 18,
+  "before": [
+   -80,
+   -1
+  ],
+  "after": [
+   -78.38,
+   1.56
+  ],
+  "basis": "Optional estimate to place existing game tree under a measured canopy, clear of the proposed slab. No survey trunk point. Preserve all other trees."
+ },
+ "bush": {
+  "center": [
+   -88.53491,
+   -4.44305
+  ],
+  "basis": "Retained hedge on plan, matched to 2015 returns. Do not treat as a new measured tree trunk."
+ }
+}

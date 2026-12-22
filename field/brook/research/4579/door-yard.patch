@@ -1,0 +1,13 @@
+--- a/scripts/door-yard.mjs
++++ b/scripts/door-yard.mjs
+@@ -401,6 +401,10 @@
+  if(style===0||style===3){
+    hydrangea(m,a,b,.36+rnd()*.41,h.id%4)
+  }else if(style<6){
++   // Only the two first foundation plants on the prior 4579 shell root
++   // inside PWALK 2437. Lift them onto the adjacent lawn, preserving
++   // the terrain stamp, every seed and the actual survey centerlines.
++   if(h.record==='117181_905945'&&h.yaw===1.52837&&i===0&&h.drive.surface.id===1083&&Math.abs(u+2.16)<.001){u+=1.10;v-=1.30}
+    for(let k=0;k<2;k++)hosta(m,...h.world(u+k*.36,v+.58+rnd()*.19),.33+.19*rnd(),style===2)
+  }
+  stamp([[a-.15,b],[a+.15,b]],.85,180,238,61,.55)

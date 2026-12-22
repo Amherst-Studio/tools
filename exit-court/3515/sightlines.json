@@ -1,0 +1,244 @@
+{
+  "fork": {
+    "steps": 145,
+    "player": [
+      159.98502305948008,
+      -469.27641962973473
+    ],
+    "eye": [
+      160.8680169005063,
+      -472.2688637606601,
+      14.580250644103995
+    ],
+    "yawDeg": 196.43998393061048,
+    "downDeg": 11.930919677735636,
+    "candidates": [
+      {
+        "structure": 3525,
+        "model": 41,
+        "predictedBounds": [
+          1443,
+          208,
+          2714,
+          600
+        ]
+      },
+      {
+        "structure": 3519,
+        "model": 30,
+        "predictedBounds": [
+          1039,
+          198,
+          1819,
+          491
+        ]
+      },
+      {
+        "structure": 3515,
+        "model": 41,
+        "predictedBounds": [
+          849,
+          215,
+          1120,
+          442
+        ]
+      },
+      {
+        "structure": 3514,
+        "model": 26,
+        "predictedBounds": [
+          1134,
+          277,
+          1407,
+          426
+        ]
+      },
+      {
+        "structure": 3502,
+        "model": 36,
+        "predictedBounds": [
+          885,
+          258,
+          1173,
+          396
+        ]
+      },
+      {
+        "structure": 3500,
+        "model": 41,
+        "predictedBounds": [
+          700,
+          258,
+          881,
+          386
+        ]
+      },
+      {
+        "structure": 3501,
+        "model": 32,
+        "predictedBounds": [
+          350,
+          170,
+          582,
+          338
+        ]
+      },
+      {
+        "structure": 3498,
+        "model": 41,
+        "predictedBounds": [
+          460,
+          233,
+          611,
+          346
+        ]
+      },
+      {
+        "structure": 10816,
+        "model": 30,
+        "predictedBounds": [
+          95,
+          225,
+          388,
+          318
+        ]
+      },
+      {
+        "structure": 10814,
+        "model": 33,
+        "predictedBounds": [
+          -184,
+          166,
+          185,
+          299
+        ]
+      }
+    ]
+  },
+  "approach": {
+    "steps": 346,
+    "player": [
+      158.34143281640377,
+      -458.47980927327785
+    ],
+    "eye": [
+      159.74887557577546,
+      -461.2643208784058,
+      14.639892050147902
+    ],
+    "yawDeg": 206.8145021267729,
+    "downDeg": 11.486141639996552,
+    "candidates": [
+      {
+        "structure": 3525,
+        "model": 41,
+        "predictedBounds": [
+          1339,
+          200,
+          2708,
+          646
+        ]
+      },
+      {
+        "structure": 3519,
+        "model": 30,
+        "predictedBounds": [
+          941,
+          166,
+          1829,
+          559
+        ]
+      },
+      {
+        "structure": 3515,
+        "model": 41,
+        "predictedBounds": [
+          670,
+          188,
+          1023,
+          482
+        ]
+      },
+      {
+        "structure": 3514,
+        "model": 26,
+        "predictedBounds": [
+          995,
+          279,
+          1308,
+          447
+        ]
+      },
+      {
+        "structure": 3502,
+        "model": 36,
+        "predictedBounds": [
+          711,
+          256,
+          1034,
+          413
+        ]
+      },
+      {
+        "structure": 3500,
+        "model": 41,
+        "predictedBounds": [
+          486,
+          251,
+          710,
+          405
+        ]
+      },
+      {
+        "structure": 3501,
+        "model": 32,
+        "predictedBounds": [
+          -22,
+          128,
+          330,
+          349
+        ]
+      },
+      {
+        "structure": 3498,
+        "model": 41,
+        "predictedBounds": [
+          160,
+          216,
+          378,
+          358
+        ]
+      },
+      {
+        "structure": 10819,
+        "model": 60,
+        "predictedBounds": [
+          441,
+          249,
+          622,
+          368
+        ]
+      },
+      {
+        "structure": 10816,
+        "model": 30,
+        "predictedBounds": [
+          -390,
+          204,
+          70,
+          322
+        ]
+      },
+      {
+        "structure": 10809,
+        "model": 52,
+        "predictedBounds": [
+          -63,
+          230,
+          196,
+          328
+        ]
+      }
+    ]
+  }
+}

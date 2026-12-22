@@ -1,0 +1,66 @@
+{
+  "purpose": "Review-only candidate ledger. Existing stops and traffic are unchanged. Preserve the approach toward each junction, never apply automatically by road name or by proximity.",
+  "coordinates": "Native east / south, metres. Junctions, stops and way alignment from the registered OSM graph. Travel direction is inferred from graph incidence and comparison to orthophotos, not an OSM direction tag or a regulatory determination. Index fields locate the baseline capture only.",
+  "osm": "© OpenStreetMap contributors, ODbL 1.0, src/road-survey.json and scripts/map-native.mjs, controlsDate 2026-12-12T21:21:21Z",
+  "aerial": "MassGIS, Commonwealth of Massachusetts, spring 2025. https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery",
+  "sites": [
+    {
+      "id": "harvard-whitney",
+      "name": "Harvard Avenue at North Whitney Street",
+      "junction": [599,1050.2], "crossRoad":716,
+      "inspection":"sites0.jpg row 1",
+      "evidence":"Two minor stop nodes bracketing a through street. Faded white bars on the two approaching halves of Harvard. The west bar appears farther back than the OSM stop. Some ladder strokes are visible west of the junction.",
+      "uncertainty":"High confidence on direction, medium on footprint. Re-register the west bar and crossing separately before moving any in-game sign or adding paint.",
+      "approaches":[
+        {"node":6300399603,"at":[590.9,1049.2],"road":553,"way":9057597,"travel":"forward","inboundIndex":288,"outboundIndex":289},
+        {"node":6300399604,"at":[607.7,1051.3],"road":553,"way":9057597,"travel":"backward","inboundIndex":291,"outboundIndex":290}
+      ]
+    },
+    {
+      "id":"whitney-main",
+      "name":"North and South Whitney Streets at Main Street",
+      "junction":[535.8,1581.1],"crossRoad":2851,
+      "inspection":"sites0.jpg row 2",
+      "evidence":"Two minor stop nodes on opposite legs. The north inbound half-width bar and a full ladder at that leg are visible. A second ladder south of Main is partially occluded. Neither ladder appears in the native paint packet.",
+      "uncertainty":"High confidence on direction based on both nodes, medium on the south marking due to tree cover. Do not infer a full south ladder or exact bar endpoints from this check alone.",
+      "approaches":[
+        {"node":6300399611,"at":[537.2,1570],"road":473,"way":9057442,"travel":"backward","inboundIndex":299,"outboundIndex":298},
+        {"node":6300399612,"at":[534.8,1590],"road":963,"way":9058834,"travel":"forward","inboundIndex":300,"outboundIndex":301}
+      ]
+    },
+    {
+      "id":"lincoln-amity",
+      "name":"Lincoln Avenue at Amity Street",
+      "junction":[-744.4,1599.5],"crossRoad":4879,
+      "inspection":"sites0.jpg row 3",
+      "evidence":"One bar before each ladder on the incoming half. Native also paints a bar on each outgoing half between the crossing and Amity. The paired minor stop nodes are on the outer side of each walk.",
+      "uncertainty":"High confidence on direction. Existing three crossings should survive intact. Locations of supports are unverified.",
+      "approaches":[
+        {"node":6302450560,"at":[-749.1,1582.8],"road":525,"way":9057533,"travel":"backward","inboundIndex":303,"outboundIndex":302},
+        {"node":6302450561,"at":[-741.2,1613.8],"road":903,"way":9058719,"travel":"forward","inboundIndex":304,"outboundIndex":305}
+      ]
+    },
+    {
+      "id":"hubbard-bridge",
+      "name":"Hubbard Avenue at Bridge Street",
+      "junction":[-8819.2,6424.3],"crossRoad":4159,
+      "inspection":"sites1.jpg row 1",
+      "evidence":"A single approach bar lies west of the zebra crossing at the T. No corresponding bar between the walk and Bridge. OSM has a single stop node with no minor or direction tag.",
+      "uncertainty":"High confidence on direction. Retain the crossing. Check the eastern landing and line alignment separately.",
+      "approaches":[
+        {"node":9773374518,"at":[-8829.2,6421],"road":1230,"way":9226125,"travel":"forward","inboundIndex":318,"outboundIndex":319,"stopTag":null}
+      ]
+    },
+    {
+      "id":"campus-kendall",
+      "name":"South Campus Drive at Kendall Drive",
+      "junction":[-1500.8,7189.1],"crossRoad":2478,
+      "inspection":"sites1.jpg row 2",
+      "evidence":"One minor stop node before the curve, one bar on the inbound half beside the pale diagonal crossing. The native outward bar follows the tight curve.",
+      "uncertainty":"High confidence on direction. Tight bend and crossing materials need site review. Do not invent the exact curb geometry.",
+      "approaches":[
+        {"node":11764356002,"at":[-1509,7197.8],"road":461,"way":9057421,"travel":"forward","inboundIndex":331,"outboundIndex":332}
+      ]
+    }
+  ]
+}

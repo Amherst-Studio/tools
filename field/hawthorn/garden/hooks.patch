@@ -1,0 +1,7 @@
+--- a/Unity/Assets/Amherst/Neighborhood.cs
++++ b/Unity/Assets/Amherst/Neighborhood.cs
+@@ -199,3 +199,4 @@
+                     TransferBendLeaves(i,buffers);
+                     TakeBendHouse(i,firstRun,raw,buffers);
++                    TransferGablesGarden(i,buffers);
+                     var materials=new List<Material>();

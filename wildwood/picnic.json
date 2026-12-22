@@ -1,0 +1,144 @@
+{
+ "source": {
+  "url": "https://theamherstcurrent.org/2024/11/01/amherst-elementary-students-pedaled-to-school-to-celebrate-walk-bike-roll-day/",
+  "credit": "Kurt Bahneman, Wildwood photo group published November 1, 2024. Visual context only, no image redistribution or copied artwork.",
+  "observation": "Project photo review identifies at least five red tables alongside the blank return beneath trees. Black supports and red perforated upper surfaces are suggested.",
+  "laser": "2015 USGS local returns and fitted grade, see receipt.json."
+ },
+ "limitations": [
+  "No TOA09 picnic table is recorded in this front pocket. Do not assign the IDs from the rear grounds.",
+  "All five table positions, yaw and dimensions are inferred set dressing. The third position is guided by six clustered low returns. Their identity is inconclusive.",
+  "Retain all existing trees, with tree 18 repositioned adjacent to the bicycle pad as proposed. No relocation of the table group behind the school."
+ ],
+ "axes": {
+  "origin": [
+   155.9,
+   253.65,
+   -0.675
+  ],
+  "formula": "east=155.9+cos(a)u-sin(a)v, south=253.65+sin(a)u+cos(a)v, a=-0.675 rad. Local [u,v] meters. Unity Z=-south."
+ },
+ "registered": true,
+ "placements": [
+  [
+   -81.35,
+   2.15,
+   -0.04
+  ],
+  [
+   -76.5,
+   -1.38,
+   0.1
+  ],
+  [
+   -73.58,
+   0.54,
+   -0.03
+  ],
+  [
+   -76.3,
+   4.36,
+   0.04
+  ],
+  [
+   -71.72,
+   4.56,
+   -0.12
+  ]
+ ],
+ "axis": "[u,v,yaw in radians]. Long direction along local U at yaw 0. Already aligned.",
+ "assumedEnvelope": [
+  2,
+  1.8
+ ],
+ "treeExclusionRadius": 0.65,
+ "treeCenters": [
+  [
+   -78.38,
+   1.56
+  ],
+  [
+   -73,
+   -2
+  ]
+ ],
+ "clearance": [
+  {
+   "walk": 6.4305,
+   "concrete": 15.3922,
+   "building": 11.7915,
+   "bikePad": 1.8062,
+   "tree18Base": 1.3417,
+   "tree16Base": 7.4045,
+   "nearestOther": 3.0792
+  },
+  {
+   "walk": 2.8161,
+   "concrete": 9.4693,
+   "building": 9.13,
+   "bikePad": 1.0646,
+   "tree18Base": 1.6376,
+   "tree16Base": 1.7718,
+   "nearestOther": 0.9889
+  },
+  {
+   "walk": 3.7936,
+   "concrete": 7.9736,
+   "building": 6.1134,
+   "bikePad": 4.0504,
+   "tree18Base": 3.1787,
+   "tree16Base": 0.9718,
+   "nearestOther": 0.9889
+  },
+  {
+   "walk": 6.5302,
+   "concrete": 12.5894,
+   "building": 8.8198,
+   "bikePad": 4.2193,
+   "tree18Base": 1.5209,
+   "tree16Base": 5.2987,
+   "nearestOther": 2.1524
+  },
+  {
+   "walk": 1.8994,
+   "concrete": 10.1085,
+   "building": 4.1702,
+   "bikePad": 7.2739,
+   "tree18Base": 5.3387,
+   "tree16Base": 5.1162,
+   "nearestOther": 2.3275
+  }
+ ],
+ "nearbyReturnsUVaboveFittedGroundM": [
+  [
+   -74.013,
+   0.842,
+   0.639
+  ],
+  [
+   -73.909,
+   0.51,
+   0.667
+  ],
+  [
+   -73.304,
+   0.749,
+   0.771
+  ],
+  [
+   -73.166,
+   0.387,
+   0.77
+  ],
+  [
+   -73.626,
+   0.312,
+   0.611
+  ],
+  [
+   -73.096,
+   0.726,
+   0.485
+  ]
+ ]
+}

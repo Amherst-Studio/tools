@@ -1,0 +1,12 @@
+{
+  "baseline":"whitney-release-01",
+  "cell":"3,11",
+  "sites":[
+    {"building":9460,"evidence":"east9460.json","reason":"The rectangular shell spans the whole eastern lot. The survey resolves a tall gable, lower rear, connector and separate rear volume.",
+      "kit":[26,549.5,-29.01,1611.5,1.497,1.631,1,0.827],
+      "box":[549.5,1611.5,26.1,9.1,-1.645,[]]},
+    {"building":9465,"evidence":"record9465.json","reason":"The rectangular shell covers the curved veranda and misses the two offset western and eastern wings.",
+      "kit":[61,506.6,-27.33,1607.2,1.671,1.381,1,1.527],
+      "box":[506.6,1607.2,22.1,16.8,1.671,[]]}
+  ]
+}

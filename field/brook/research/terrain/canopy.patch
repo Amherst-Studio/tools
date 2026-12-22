@@ -1,0 +1,122 @@
+--- a/Unity/Assets/Amherst/Woodland.cs
++++ b/Unity/Assets/Amherst/Woodland.cs
+@@ -10,7 +10,7 @@
+         byte[] lowerReturns;
+         // A linear, transient stamp map shared across every streamed tile.
+         // Baked into terrain colour once, never sampled in the live camera.
+-        readonly byte[] contactField=new byte[288*288];
++        readonly byte[] contactField=new byte[288*288*2];
+         Texture2D groundContact,roadEdge,curbShade;
+         void ReadMargins(){
+             curbShade=new Texture2D(Aprons.Side,Aprons.Side,TextureFormat.RGBA32,false,true){
+@@ -68,7 +68,7 @@
+                 if(lowerReturns.Length!=woodWidth*woodHeight)throw new System.IO.InvalidDataException("Woodland survey truncated");
+             }
+             Resources.UnloadAsset(data);
+-            groundContact=new Texture2D(288,288,TextureFormat.R8,false,true){
++            groundContact=new Texture2D(288,288,TextureFormat.RG16,false,true){
+                 wrapMode=TextureWrapMode.Clamp,filterMode=FilterMode.Bilinear
+             };
+             groundMix.SetTexture("_Foot",groundContact);
+@@ -302,6 +302,42 @@
+                 }
+             }
+         }
++        // The forest test samples five integer offsets, each with the
++        // same bilinear weights. Sum the five binary memberships first.
++        // The 144 m source field is stored at two identical taps/metre.
++        // A four-cell repeated edge covers two cells of jitter and two
++        // cells of neighbour offsets. No active tile keeps this scratch.
++        readonly byte[] canopyHalo=new byte[152*152];
++        static bool CanopyField(byte[] pixels,byte[] halo,byte[] contact){
++            if(pixels==null)return true; // emptyUpload, contact already clear
++            for(int y=0;y<144;y++){
++                int row=(y+4)*152+4;
++                for(int x=0,j=8*288*y+3;x<144;x++,j+=8){
++                    int land=pixels[j];
++                    // Unexpected source layout must use the original shader.
++                    if(land!=pixels[j+4]||land!=pixels[j+1152]||land!=pixels[j+1156])return false;
++                    halo[row+x]=(byte)(land==9||land==10||land==13?1:0);
++                }
++                for(int k=1;k<=4;k++){
++                    halo[row-k]=halo[row];
++                    halo[row+143+k]=halo[row+143];
++                }
++            }
++            for(int y=0;y<4;y++){
++                System.Buffer.BlockCopy(halo,4*152,halo,y*152,152);
++                System.Buffer.BlockCopy(halo,147*152,halo,(148+y)*152,152);
++            }
++            // G carries exact counts in increments of 51. Source coordinates
++            // [-2,145] live at [0,147] in the existing _Foot texture.
++            for(int y=0;y<148;y++){
++                int src=(y+2)*152+2,dst=y*288*2+1;
++                for(int x=0;x<148;x++,src++,dst+=2){
++                    int sum=halo[src]+halo[src+154]+halo[src-154]+halo[src-303]+halo[src+303];
++                    contact[dst]=(byte)(sum*51);
++                }
++            }
++            return true;
++        }
+         void StampRoots(Block b,Vector2 origin){
+             StampMargins(b,origin);
+             bool verge=shoulders.TryGetValue(b.tile.cell,out var pixels);
+@@ -325,12 +361,13 @@
+                     for(int i=x0;i<=x1;i++){
+                         float t=baseValue-(i-x)*(i-x)*factor;
+                         if(t<=0)continue;
+-                        int id=j*288+i;
++                        int id=2*(j*288+i);
+                         float value=gain*t*t*t;
+                         if(value>contactField[id])contactField[id]=(byte)value;
+                     }
+                 }
+             }
++            groundMix.SetFloat("_CanopyField",CanopyField(b.tile.pixels,canopyHalo,contactField)?1:0);
+             groundContact.LoadRawTextureData(contactField);
+             groundContact.Apply(false,false);
+         }
+--- a/Unity/Assets/Resources/GroundMix.shader
++++ b/Unity/Assets/Resources/GroundMix.shader
+@@ -15,7 +15,8 @@
+     _HasCondition ("Has condition survey", Float)=0
+     _Condition ("Surface age, extent, edge and traffic", 2D)="black"{}
+     _Yard ("Cherry Lane beds and apron wear", 2D)="black"{}
+-    _Foot ("Plant contact", 2D)="black"{}
++    _Foot ("Plant contact and forest cover", 2D)="black"{}
++    _CanopyField ("Use source tree counts", Float)=0
+     _Duff ("Forest litter", 2D)="gray"{}
+     _Soil ("Rocky soil", 2D)="gray"{}
+     _Grass ("Grass", 2D)="gray"{}
+@@ -79,6 +80,7 @@
+       #include "UnityCG.cginc"
+       sampler2D _MainTex, _Asphalt, _Grass, _NorthShade, _Foot, _Duff, _Soil;
+       sampler2D _Edge,_Yard,_PondLand;
++      float _CanopyField;
+       float _HasEdge,_HasVerge,_HasCondition;
+       sampler2D _Condition,_Frontage;
+       sampler2D _Aprons;
+@@ -194,8 +196,21 @@
+               float kind=land(floor(grid));
+               c=(c*.29+lerp(a,b,f)*1.06)*lerp(.77,1.14,f);
+               float2 jitter=grid+(float2(noise(p*.48),noise(p.yx*.48))-.5)*2.4;
+-              float canopy=(forest(jitter)+forest(jitter+float2(2,1))+forest(jitter-float2(2,1))
+-                  +forest(jitter+float2(1,-2))+forest(jitter+float2(-1,2)))*.2;
++              float canopy;
++              UNITY_BRANCH if(_CanopyField>.5) {
++                  // Sum and bilinear interpolation commute for these integer
++                  // offsets. Decode exact counts before applying the weights.
++                  float2 h=floor(jitter-.5)+2., fCanopy=frac(jitter-.5);
++                  float4 counts=round(5.*float4(
++                      tex2Dlod(_Foot,float4((h+.5)/288.,0,0)).g,
++                      tex2Dlod(_Foot,float4((h+float2(1.5,.5))/288.,0,0)).g,
++                      tex2Dlod(_Foot,float4((h+float2(.5,1.5))/288.,0,0)).g,
++                      tex2Dlod(_Foot,float4((h+1.5)/288.,0,0)).g));
++                  canopy=lerp(lerp(counts.x,counts.y,fCanopy.x),lerp(counts.z,counts.w,fCanopy.x),fCanopy.y)*.2;
++              } else {
++                  canopy=(forest(jitter)+forest(jitter+float2(2,1))+forest(jitter-float2(2,1))
++                      +forest(jitter+float2(1,-2))+forest(jitter+float2(-1,2)))*.2;
++              }
+               // Shift from turf to litter where the surveyed tree cover
+               // closes. Two rotated scales and a coarse field break up tiling.
+               float3 turfBase=c*float3(.81,1.05,.91);

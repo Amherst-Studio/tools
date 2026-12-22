@@ -1,0 +1,1033 @@
+{
+  "source": {
+    "credits": "© OpenStreetMap contributors, ODbL 1.0. Addresses from cached way tags. Buildings from Town of Amherst, MA 2009 Landbase TOA09 STRUCTURES. Record keys from MassGIS.",
+    "osm": "bdce833f9511ede87d75917054a6df83f928d93b8bb9c847cf273dedbca83cf6",
+    "landbase": "TOA09_ 8ac63f8b93674729b2c7c0a3bb53ac39",
+    "loop-roofs": "34dad1f88c22be6521136efc21b7b165b84b64d918add457bea25468162f085c",
+    "orchard-records": "1d117869bbdc6aa6b711d621942fb0ef6dca1428b98156c6018e234eb8de0b2a",
+    "loopfront": "4086f0082aa220fc1ba5e37ad071aead6912ce241b706cb600b490bb8d496133",
+    "cherry-home": "54b2be4fa3aafbf3835eb2097405e30213fcbc384ca84c33aaf93cffb2073d33"
+  },
+  "files": {
+    "current": {
+      "Cherry": "f15e69f02fc55f7a6320e297064d5e4bc4c0c5044b3adca309f29f86751a91e0",
+      "LoopPackets": "3fb136f665f4f91a0ff11b45d18c7c35b5d8e8ba18906d4cb7e05f3d16c9eabd"
+    },
+    "baseline": {
+      "Cherry": "a2609926b41684fd3bcdc12a931e1ad2179bcce4f59cd4a2524036bab686cbf0",
+      "LoopPackets": "00152a866e7c352b152b0fce0b3c369a8f5cea65bcc045549714deada7612e5d"
+    }
+  },
+  "records": [
+    {
+      "id": "117100_905895",
+      "structure": 4572,
+      "osmWay": 217240410,
+      "address": "175 Cherry Lane",
+      "xz": [
+        662,
+        -1016
+      ],
+      "roofBase": -12.37,
+      "roofYaw": -2.84982,
+      "drive": 1077,
+      "deck": 6010,
+      "boxes": 12
+    },
+    {
+      "id": "117128_906011",
+      "structure": 4592,
+      "osmWay": 217240362,
+      "address": "174 Cherry Lane",
+      "xz": [
+        687.9,
+        -1133.8
+      ],
+      "roofBase": -19.37,
+      "roofYaw": 0.25014,
+      "drive": 1091,
+      "deck": 6021,
+      "boxes": 3
+    },
+    {
+      "id": "117144_905893",
+      "structure": 4571,
+      "osmWay": 217240326,
+      "address": "183 Cherry Lane",
+      "xz": [
+        705.4,
+        -1016.6
+      ],
+      "roofBase": -15.57,
+      "roofYaw": 2.90454,
+      "drive": 1078,
+      "deck": 6009,
+      "boxes": 2
+    },
+    {
+      "id": "117054_905929",
+      "structure": 4576,
+      "osmWay": 217240487,
+      "address": "167 Cherry Lane",
+      "xz": [
+        616.1,
+        -1051.1
+      ],
+      "roofBase": -11.07,
+      "roofYaw": -2.55483,
+      "drive": 1082,
+      "deck": 6014,
+      "boxes": 2
+    },
+    {
+      "id": "117181_905945",
+      "structure": 4579,
+      "osmWay": 217240281,
+      "address": "190 Cherry Lane",
+      "xz": [
+        742.5,
+        -1069.5
+      ],
+      "roofBase": -19.22,
+      "roofYaw": 1.52837,
+      "drive": 1083,
+      "deck": 6015,
+      "boxes": 3
+    },
+    {
+      "id": "117026_905962",
+      "structure": 4582,
+      "osmWay": 217240558,
+      "address": "161 Cherry Lane",
+      "xz": [
+        586.6,
+        -1082.9
+      ],
+      "roofBase": -11.09,
+      "roofYaw": -2.75051,
+      "drive": 1085,
+      "deck": 6016,
+      "boxes": 4
+    },
+    {
+      "id": "117164_906002",
+      "structure": 4591,
+      "osmWay": 217240294,
+      "address": "182 Cherry Lane",
+      "xz": [
+        723.7,
+        -1126.1
+      ],
+      "roofBase": -20.45,
+      "roofYaw": 0.57029,
+      "drive": 1090,
+      "deck": null,
+      "boxes": 2
+    },
+    {
+      "id": "117091_906012",
+      "structure": 4593,
+      "osmWay": 217240423,
+      "address": "168 Cherry Lane",
+      "xz": [
+        651.4,
+        -1132.4
+      ],
+      "roofBase": -18.48,
+      "roofYaw": 0.37707,
+      "drive": 1094,
+      "deck": 6022,
+      "boxes": 3
+    },
+    {
+      "id": "117050_906015",
+      "structure": 4594,
+      "osmWay": 217240499,
+      "address": "156 Cherry Lane",
+      "xz": [
+        609.9,
+        -1137.4
+      ],
+      "roofBase": -16.3,
+      "roofYaw": -0.28038,
+      "drive": 1092,
+      "deck": 6023,
+      "boxes": 2
+    }
+  ],
+  "result": {
+    "resources": {
+      "plant": "2033c38a77a1f3797357f73b305897b4df3e5274882ad010709c6c504d60de21",
+      "yard": "54caecae994669b444b8c2d0c84dc9a7a2175e0fabb8138741f795190fe398dd"
+    },
+    "properties": {
+      "117100_905895": {
+        "tile": "4,-8",
+        "model": 39,
+        "position": [
+          662,
+          -12.367,
+          -1016
+        ],
+        "yaw": -2.851,
+        "scale": [
+          1.475,
+          1,
+          1.282
+        ],
+        "colliders": [
+          [
+            651.442,
+            -1012.963,
+            0.11,
+            3.37,
+            -2.851,
+            []
+          ],
+          [
+            652.012,
+            -1016.753,
+            0.67,
+            1.88,
+            -2.851,
+            []
+          ],
+          [
+            654.107,
+            -1012.135,
+            5.69,
+            3.43,
+            -2.851,
+            []
+          ],
+          [
+            654.677,
+            -1024.286,
+            0.12,
+            2.36,
+            -2.851,
+            []
+          ],
+          [
+            657.508,
+            -1024.608,
+            5.36,
+            0.12,
+            -2.851,
+            []
+          ],
+          [
+            659.525,
+            -1016.954,
+            13.61,
+            8.91,
+            -2.851,
+            []
+          ],
+          [
+            660.457,
+            -1008.503,
+            4.92,
+            0.11,
+            -2.851,
+            []
+          ],
+          [
+            663.246,
+            -1009.433,
+            0.11,
+            3.37,
+            -2.851,
+            []
+          ],
+          [
+            666.456,
+            -1021.932,
+            7.76,
+            0.12,
+            -2.851,
+            []
+          ],
+          [
+            667.935,
+            -1017.33,
+            2.29,
+            3.37,
+            -2.851,
+            []
+          ],
+          [
+            668.56,
+            -1011.043,
+            8.15,
+            8.32,
+            -2.851,
+            []
+          ],
+          [
+            669.795,
+            -1019.764,
+            0.12,
+            2.36,
+            -2.851,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 0,
+          "rails": 0,
+          "stairs": 0
+        },
+        "deckSHA256": "cfd50d0f1aa963606d2137f21ce3520bd6b4e306ffed1f36ae409c7a4b07fe58"
+      },
+      "117128_906011": {
+        "tile": "4,-8",
+        "model": 36,
+        "position": [
+          687.9,
+          -19.372,
+          -1133.8
+        ],
+        "yaw": 0.253,
+        "scale": [
+          1.281,
+          1,
+          0.755
+        ],
+        "colliders": [
+          [
+            684.2547178333607,
+            -1134.5197519889389,
+            8.36,
+            8.85,
+            0.25014,
+            []
+          ],
+          [
+            693.0071354286468,
+            -1126.844305015783,
+            4.039999999999999,
+            0.3700000000000001,
+            0.25014,
+            []
+          ],
+          [
+            694.2154479085806,
+            -1131.6342743216176,
+            12.37,
+            9.51,
+            0.25014,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 8,
+          "rails": 8,
+          "stairs": 1
+        },
+        "deckSHA256": "618420325dbc2efadb4fee9ba017221ea113bc3f0de4e6b6ac89290fb44d0115"
+      },
+      "117144_905893": {
+        "tile": "4,-8",
+        "model": 27,
+        "position": [
+          705.4,
+          -15.567,
+          -1016.6
+        ],
+        "yaw": 2.907,
+        "scale": [
+          1.206,
+          1,
+          0.8
+        ],
+        "colliders": [
+          [
+            699.0988690448703,
+            -1015.0879653819086,
+            6.4399999999999995,
+            8.68,
+            2.90454,
+            []
+          ],
+          [
+            708.479000492353,
+            -1017.3541591132446,
+            12.86,
+            8.68,
+            2.90454,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 3,
+          "rails": 6,
+          "stairs": 1
+        },
+        "deckSHA256": "0c808e6ef9646ac984aa937a9bb1295ab90ccf0ebac8ce1686d2b4103bd6e19e"
+      },
+      "117054_905929": {
+        "tile": "4,-8",
+        "model": 29,
+        "position": [
+          616.1,
+          -11.066,
+          -1051.1
+        ],
+        "yaw": 3.728,
+        "scale": [
+          1.463,
+          1,
+          1.118
+        ],
+        "colliders": [
+          [
+            612.6539293436844,
+            -1053.3311705519031,
+            15.19,
+            12.32,
+            -2.55483,
+            []
+          ],
+          [
+            622.4066132283425,
+            -1046.894868659828,
+            8.18,
+            9.2,
+            -2.55483,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 5,
+          "rails": 9,
+          "stairs": 1
+        },
+        "deckSHA256": "aec37bf5110dc7a2b047db272cc0f8651998c26a113aaf64d8defbdf2e4064a0"
+      },
+      "117181_905945": {
+        "tile": "5,-8",
+        "model": 35,
+        "position": [
+          742.5,
+          -19.225,
+          -1069.5
+        ],
+        "yaw": 1.535,
+        "scale": [
+          1.356,
+          1,
+          1.127
+        ],
+        "colliders": [
+          [
+            737.7736395862582,
+            -1065.305763807388,
+            13.5,
+            2.5599999999999996,
+            1.52837,
+            []
+          ],
+          [
+            743.1687803335547,
+            -1065.534797247876,
+            13.5,
+            8.24,
+            1.52837,
+            []
+          ],
+          [
+            743.5360314067514,
+            -1076.3350924590836,
+            8.05,
+            9.89,
+            1.52837,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 4,
+          "rails": 8,
+          "stairs": 1
+        },
+        "deckSHA256": "8d844ebfde68e7be879e8c1add88eb558c6ea314ddd69c2b7ab40514ed205340"
+      },
+      "117026_905962": {
+        "tile": "4,-8",
+        "model": 28,
+        "position": [
+          586.6,
+          -11.089,
+          -1082.9
+        ],
+        "yaw": -2.752,
+        "scale": [
+          1.156,
+          1,
+          1.227
+        ],
+        "colliders": [
+          [
+            583.6550448789518,
+            -1078.630203244297,
+            4.33,
+            3.36,
+            -2.75051,
+            []
+          ],
+          [
+            585.4319116320214,
+            -1085.1826069667366,
+            14.5,
+            10.11,
+            -2.75051,
+            []
+          ],
+          [
+            588.0464477195725,
+            -1078.0526384501936,
+            4.2299999999999995,
+            1.0799999999999996,
+            -2.75051,
+            []
+          ],
+          [
+            593.4027634863808,
+            -1080.3005945009743,
+            3.96,
+            9.32,
+            -2.75051,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 2,
+          "rails": 5,
+          "stairs": 1
+        },
+        "deckSHA256": "62afe5db37d67c3c24ff5ee0a1ed854f16ed3cd124a4892bf9afc393fe5031e9"
+      },
+      "117164_906002": {
+        "tile": "5,-8",
+        "model": 33,
+        "position": [
+          723.7,
+          -20.447,
+          -1126.1
+        ],
+        "yaw": 0.571,
+        "scale": [
+          1.344,
+          1,
+          1.345
+        ],
+        "colliders": [
+          [
+            718.5276518946604,
+            -1131.8350274696106,
+            6.499999999999999,
+            10.81,
+            0.57029,
+            []
+          ],
+          [
+            726.4702099666171,
+            -1124.3529491304328,
+            14.95,
+            14.83,
+            0.57029,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 0,
+          "rails": 0,
+          "stairs": 0
+        },
+        "deckSHA256": "cfd50d0f1aa963606d2137f21ce3520bd6b4e306ffed1f36ae409c7a4b07fe58"
+      },
+      "117091_906012": {
+        "tile": "4,-8",
+        "model": 26,
+        "position": [
+          651.4,
+          -18.482,
+          -1132.4
+        ],
+        "yaw": 0.37,
+        "scale": [
+          1.056,
+          1,
+          1.209
+        ],
+        "colliders": [
+          [
+            647.1313999431933,
+            -1134.128092461366,
+            7.35,
+            13.41,
+            0.37707,
+            []
+          ],
+          [
+            649.8995840302991,
+            -1129.1544412009846,
+            1.46,
+            1.94,
+            0.37707,
+            []
+          ],
+          [
+            655.6487225579234,
+            -1132.943835109011,
+            9.36,
+            9.34,
+            0.37707,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 10,
+          "rails": 9,
+          "stairs": 1
+        },
+        "deckSHA256": "f04bbf6b7cdc41208f5f6f034637c07b8d38728cdf1971ebe91f8cfc3564fa2e"
+      },
+      "117050_906015": {
+        "tile": "4,-8",
+        "model": 36,
+        "position": [
+          609.9,
+          -16.296,
+          -1137.4
+        ],
+        "yaw": -0.272,
+        "scale": [
+          1.306,
+          1,
+          0.909
+        ],
+        "colliders": [
+          [
+            604.1275588977695,
+            -1135.347495743907,
+            7.27,
+            8.67,
+            -0.28038,
+            []
+          ],
+          [
+            613.5449962256196,
+            -1138.329961028871,
+            12.48,
+            9.35,
+            -0.28038,
+            []
+          ]
+        ],
+        "deckShapes": {
+          "floors": 7,
+          "rails": 9,
+          "stairs": 1
+        },
+        "deckSHA256": "0690f2f71b1b08f9eee9d5dd732435c14d28f8c01f03dad5fb7c372c88c445c7"
+      }
+    },
+    "packets": {
+      "117100_905895": {
+        "index": 2,
+        "packed": {
+          "faces": 57378,
+          "corners": 172134,
+          "triangles": "a244c95e13bf9de739b3d8361e2e46f6a47b7aff826190a89bed321fd981a5f2",
+          "vertices": "c263c29cf3dc88edc4d255ba52b28e5a1f0ca7e74a5737fdf6096392167d6122"
+        },
+        "baseline": {
+          "faces": 57378,
+          "corners": 172134,
+          "triangles": "286c5ea782ba66963ec02b1249ce46a6d7a73e1103dd82b51e505bd78ba5c87e",
+          "vertices": "71154e9fa688cf65c1492deb8ca444cf238085f1374c4daa6e2c9fc9f1ac73dc"
+        },
+        "intact": {
+          "faces": 57366,
+          "corners": 172098,
+          "triangles": "a29ea0048e7fe2cc9b4b0bea18d050caa53ee94e05a53cc362ec024fdab47f8a",
+          "vertices": "e2f65e1a112d9d4a932f4c5df757173e0f48046c055e7f1083edbdf37d5a9031"
+        },
+        "removed": {
+          "faces": 12,
+          "corners": 36,
+          "triangles": "9a893fb68a689f776dfe779b02b4455fc2ef1ee0d195bea045b61c2f0cd3cfee",
+          "vertices": "da029aaa5dc3bd4501e5459ad655a8208b4e58bbd601142bac8bc8b806276a1d"
+        },
+        "added": {
+          "faces": 12,
+          "corners": 36,
+          "triangles": "eea13a782ed33c222eddb4032bc78c6be711275863ddc19843ddef7965cce6a0",
+          "vertices": "2e490b15373b808f798c2da43b9ed200d125ca6d0d639940f8960ecdad68fcb4"
+        },
+        "detail": {
+          "leaves": [
+            [
+              656.0011,
+              -1038.3683,
+              -81.9082
+            ],
+            [
+              653.9524,
+              -1040.4073,
+              -44.6968
+            ],
+            [
+              653.4944,
+              -1041.0491,
+              -50.5619
+            ],
+            [
+              654.5715,
+              -1039.7895,
+              -99.2613
+            ],
+            [
+              654.2111,
+              -1039.7026,
+              -106.3833
+            ],
+            [
+              655.9981,
+              -1039.2069,
+              -82.1533
+            ]
+          ]
+        }
+      },
+      "117128_906011": {
+        "index": 1,
+        "packed": {
+          "faces": 22141,
+          "corners": 66423,
+          "triangles": "113be29d6e3d50d3dc9e83d9b33932087748a7da3a4e873be79d9d137f47ef1c",
+          "vertices": "57d6cfcee7088d18cbf262a384f297a6261497fcb4dba4126448a3ac2dff4dce"
+        },
+        "baseline": {
+          "faces": 22037,
+          "corners": 66111,
+          "triangles": "f0a4b1faeb736ff1d6ba9ab52f832d6fe5673642a15005894d35a960505262f9",
+          "vertices": "57b41601cee65816b8de6756f8129c4eda432075aa694dda93a7c3620d6047af"
+        },
+        "intact": {
+          "faces": 21941,
+          "corners": 65823,
+          "triangles": "59b10abd806bcc357285de4bdcd1332fe89d35a44c650719658535505c5dd5e6",
+          "vertices": "258fbef9c1e7de3edb43e2746981bcf1ffb1d9ff7d4f37d5fce9d7935be1306e"
+        },
+        "removed": {
+          "faces": 96,
+          "corners": 288,
+          "triangles": "9ba425b035e117c67f874a535c4852ebe87f7c5645716621c2ef2d0b69117063",
+          "vertices": "36b4ee83612293314da0b7e11b15bf4a388be6c5d49bc80ff49df21b8cc4e2ee"
+        },
+        "added": {
+          "faces": 200,
+          "corners": 600,
+          "triangles": "629b6b1e74ded3ba3afb3a2656e3d7c2cb894a03954bfff441690d8d55fb7d0e",
+          "vertices": "d8a2c008831c4831feeede59b76bc3dd0df59c6568466856d307347826302300"
+        },
+        "detail": {
+          "before": {
+            "iron": 8,
+            "fascia": 8,
+            "pipe": 80
+          },
+          "after": {
+            "iron": 20,
+            "fascia": 20,
+            "pipe": 160
+          }
+        }
+      },
+      "117144_905893": {
+        "index": 0,
+        "packed": {
+          "faces": 23345,
+          "corners": 70035,
+          "triangles": "aa451babedf6185ba4fe782f22ed28c6046ee26e876245b30175977db19f1f76",
+          "vertices": "ea21d812a582e4ed8e08c0b8783cd0651a7937522a27edcf31171639b4fc2578"
+        },
+        "baseline": {
+          "faces": 23345,
+          "corners": 70035,
+          "triangles": "aa451babedf6185ba4fe782f22ed28c6046ee26e876245b30175977db19f1f76",
+          "vertices": "ea21d812a582e4ed8e08c0b8783cd0651a7937522a27edcf31171639b4fc2578"
+        },
+        "intact": {
+          "faces": 23345,
+          "corners": 70035,
+          "triangles": "aa451babedf6185ba4fe782f22ed28c6046ee26e876245b30175977db19f1f76",
+          "vertices": "ea21d812a582e4ed8e08c0b8783cd0651a7937522a27edcf31171639b4fc2578"
+        },
+        "removed": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {}
+      },
+      "117054_905929": {
+        "index": 4,
+        "packed": {
+          "faces": 24618,
+          "corners": 73854,
+          "triangles": "90627400d019e59b3ebdab921f1e11660cde1cdc95e41f2c1a2f676af1400177",
+          "vertices": "7dc5dcf221565da4b6e6ad8c4d21de2ef003683d558fd8e98215008c72ce259e"
+        },
+        "baseline": {
+          "faces": 23965,
+          "corners": 71895,
+          "triangles": "1891c79d19ec47661dc876c5d2c774f2400e2ae0d26814aa2894758ece2ec0ec",
+          "vertices": "ab80a9f4db81bfa1ec47c8acd1d576a46fd79a3f2237a7cc2a2686e9ccfdaf49"
+        },
+        "intact": {
+          "faces": 23930,
+          "corners": 71790,
+          "triangles": "0d3ed95c5e7bf12e3e721d19b5af836502fa2683c3585d635b470dff87107d79",
+          "vertices": "69fe168950fe6ea87ad9fc5b2a987f76e85579907ac788985367aefc80c232f8"
+        },
+        "removed": {
+          "faces": 35,
+          "corners": 105,
+          "triangles": "75efeaa4f67c22f9de69c36193edb693d22855a51a16a2b42abe917eaa1445b7",
+          "vertices": "51955a50165f7c2e9f3063cabb69048e00ff18394b37a7e065d6841c79c59556"
+        },
+        "added": {
+          "faces": 688,
+          "corners": 2064,
+          "triangles": "6d2b67fd5cbeaa7198af829e89c6b675c811d8f2e5851280926d96c381a5f4b8",
+          "vertices": "20c1040f073cf75962c1fde48c46f46ce64b3cd8714b4641b60ac07e4e2e1f9e"
+        },
+        "detail": {
+          "curb": [
+            35,
+            688
+          ]
+        }
+      },
+      "117181_905945": {
+        "index": 7,
+        "packed": {
+          "faces": 23730,
+          "corners": 71190,
+          "triangles": "47dd6edb32a05b0c272af2ee27b88036fa661e07d3ff2e4b6615f7ec3642012c",
+          "vertices": "9e38e2e90eb1ee6dd860412def1ad80a98294487fbca535bfbb7550f1bf33ada"
+        },
+        "baseline": {
+          "faces": 23730,
+          "corners": 71190,
+          "triangles": "47dd6edb32a05b0c272af2ee27b88036fa661e07d3ff2e4b6615f7ec3642012c",
+          "vertices": "9e38e2e90eb1ee6dd860412def1ad80a98294487fbca535bfbb7550f1bf33ada"
+        },
+        "intact": {
+          "faces": 23730,
+          "corners": 71190,
+          "triangles": "47dd6edb32a05b0c272af2ee27b88036fa661e07d3ff2e4b6615f7ec3642012c",
+          "vertices": "9e38e2e90eb1ee6dd860412def1ad80a98294487fbca535bfbb7550f1bf33ada"
+        },
+        "removed": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {}
+      },
+      "117026_905962": {
+        "index": 6,
+        "packed": {
+          "faces": 16651,
+          "corners": 49953,
+          "triangles": "380f8b07534a693e348220e91a42227f756afcfe99df14f95a7c7f7c67621edb",
+          "vertices": "2b4c5b7cb2c9203596b19fb6ef40f48c734a7e452b54f8ac1b614f9015c4248a"
+        },
+        "baseline": {
+          "faces": 16651,
+          "corners": 49953,
+          "triangles": "380f8b07534a693e348220e91a42227f756afcfe99df14f95a7c7f7c67621edb",
+          "vertices": "2b4c5b7cb2c9203596b19fb6ef40f48c734a7e452b54f8ac1b614f9015c4248a"
+        },
+        "intact": {
+          "faces": 16651,
+          "corners": 49953,
+          "triangles": "380f8b07534a693e348220e91a42227f756afcfe99df14f95a7c7f7c67621edb",
+          "vertices": "2b4c5b7cb2c9203596b19fb6ef40f48c734a7e452b54f8ac1b614f9015c4248a"
+        },
+        "removed": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {}
+      },
+      "117164_906002": {
+        "index": 8,
+        "packed": {
+          "faces": 15932,
+          "corners": 47796,
+          "triangles": "ccf783cf01f9b06feddaed4f0f9458d0e57a5b6323961359e2cfb0d4d58ad624",
+          "vertices": "66b96eb6f7343f6db6eed1309dbab5061542f28f24d21b6b84dfe72446c5c554"
+        },
+        "baseline": {
+          "faces": 15932,
+          "corners": 47796,
+          "triangles": "ccf783cf01f9b06feddaed4f0f9458d0e57a5b6323961359e2cfb0d4d58ad624",
+          "vertices": "66b96eb6f7343f6db6eed1309dbab5061542f28f24d21b6b84dfe72446c5c554"
+        },
+        "intact": {
+          "faces": 15932,
+          "corners": 47796,
+          "triangles": "ccf783cf01f9b06feddaed4f0f9458d0e57a5b6323961359e2cfb0d4d58ad624",
+          "vertices": "66b96eb6f7343f6db6eed1309dbab5061542f28f24d21b6b84dfe72446c5c554"
+        },
+        "removed": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {}
+      },
+      "117091_906012": {
+        "index": 3,
+        "packed": {
+          "faces": 31765,
+          "corners": 95295,
+          "triangles": "961ba806406e6728dc3b43b590a9ed333e317c43b0afbc176548b4edb15839fe",
+          "vertices": "d15f0ca9b2acafac50dbce79f3eb4f93944ab064e47c3756607e80b87f48f855"
+        },
+        "baseline": {
+          "faces": 31765,
+          "corners": 95295,
+          "triangles": "961ba806406e6728dc3b43b590a9ed333e317c43b0afbc176548b4edb15839fe",
+          "vertices": "d15f0ca9b2acafac50dbce79f3eb4f93944ab064e47c3756607e80b87f48f855"
+        },
+        "intact": {
+          "faces": 31765,
+          "corners": 95295,
+          "triangles": "961ba806406e6728dc3b43b590a9ed333e317c43b0afbc176548b4edb15839fe",
+          "vertices": "d15f0ca9b2acafac50dbce79f3eb4f93944ab064e47c3756607e80b87f48f855"
+        },
+        "removed": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {}
+      },
+      "117050_906015": {
+        "index": 5,
+        "packed": {
+          "faces": 17197,
+          "corners": 51591,
+          "triangles": "0e6c0c50501901a8d14b58dd62df7d713517f740340d0714c65c2e18a7a5b87a",
+          "vertices": "1d120f432678fff7ae449eb3d865fd2a1c53f5dbdad72117c87847b0f38b60e2"
+        },
+        "baseline": {
+          "faces": 17197,
+          "corners": 51591,
+          "triangles": "0e6c0c50501901a8d14b58dd62df7d713517f740340d0714c65c2e18a7a5b87a",
+          "vertices": "1d120f432678fff7ae449eb3d865fd2a1c53f5dbdad72117c87847b0f38b60e2"
+        },
+        "intact": {
+          "faces": 17197,
+          "corners": 51591,
+          "triangles": "0e6c0c50501901a8d14b58dd62df7d713517f740340d0714c65c2e18a7a5b87a",
+          "vertices": "1d120f432678fff7ae449eb3d865fd2a1c53f5dbdad72117c87847b0f38b60e2"
+        },
+        "removed": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {}
+      },
+      "island": {
+        "index": 9,
+        "packed": {
+          "faces": 32020,
+          "corners": 96060,
+          "triangles": "cf608e9a44c6b601bb6c435026e61d075dc04a5975c99d2f39ac0d1312db0c7a",
+          "vertices": "b35e067fd2a8016ddce7cc2e71ad28d90734ba5694ed9feac572caa75b63e4c8"
+        },
+        "baseline": {
+          "faces": 32057,
+          "corners": 96171,
+          "triangles": "38d68460e6688dbf728e345f42360bd2351eab0c54398163ce6fab89a19f1c1d",
+          "vertices": "dc3c7b3d96cbc9e253ffc028a4e40e305ee1fd5d9de0a84e86bdcc4ba7188017"
+        },
+        "intact": {
+          "faces": 32020,
+          "corners": 96060,
+          "triangles": "cf608e9a44c6b601bb6c435026e61d075dc04a5975c99d2f39ac0d1312db0c7a",
+          "vertices": "b35e067fd2a8016ddce7cc2e71ad28d90734ba5694ed9feac572caa75b63e4c8"
+        },
+        "removed": {
+          "faces": 37,
+          "corners": 111,
+          "triangles": "f3bc5a1903f84c95f815d93970ef05f76b892b6d14acd4ef2b5c79362700f2c7",
+          "vertices": "a61825fa41cb09bc6157d8c02f2d605ecafa6266a692e302630830d8fc85bfbb"
+        },
+        "added": {
+          "faces": 0,
+          "corners": 0,
+          "triangles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "vertices": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "detail": {
+          "curb": [
+            37,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

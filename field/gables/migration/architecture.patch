@@ -1,0 +1,23 @@
+--- a/scripts/architecture.mjs
++++ b/scripts/architecture.mjs
+@@ -37,6 +37,7 @@
+ import {commonSurface} from './common.mjs'
+ import {artsCell,arts,footprints as artsBases} from './bromery.mjs'
+ import * as college from './college-site.mjs'
++import originalLoop from '../src/loopfront.json' with {type:'json'}
+ import {loopCells,loopBoxes,loopGarden,loopSites} from './loop-sites.mjs'
+ import {fitCherryContacts} from './homeward/porch-contact.mjs'
+ import {planFor} from './home-plan.mjs'
+@@ -395,6 +396,12 @@
+ // asphalt triangles in the same half-metre field used by roadside grass.
+ for(const {drive} of loopSites.values())for(const [[x,z],[u,v],[a,b]] of drive.surface.triangles)
+   protectWalk([x,0,z,u,0,v,a,0,b],0)
++// Drive 1090 moves away from 14 historical reserve samples at its west
++// edge. Keep those narrow grass exclusions on every full rebuild.
++const prior1090=originalLoop['723.7']
++if(prior1090.id!==1090)throw Error('Unexpected legacy drive at 4591')
++for(const [[x,z],[u,v],[a,b]] of prior1090.triangles)
++  protectWalk([x,0,z,u,0,v,a,0,b],0)
+ parkProtect(protectWalk)
+ wildwoodGround(parkingWild,schoolFrame('wild'),stampVerge,outerWild)
+ westGround(schoolFrame('wild'),stampVerge)

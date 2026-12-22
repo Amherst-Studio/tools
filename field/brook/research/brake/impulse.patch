@@ -1,0 +1,49 @@
+--- a/Unity/Assets/Amherst/Handling.cs
++++ b/Unity/Assets/Amherst/Handling.cs
+@@ -13,6 +13,7 @@
+         float bankedTime,throttle,steerDegrees,reverseDelay;
+         float rackDirection,rackAge,wheelbase,halfTrackRatio;
+         const float Step=.01f;
++        const int BrakeSubsteps=6;
+         void CreateChassis(){
+             Physics.simulationMode=SimulationMode.Script;
+             var go=new GameObject("Valley GT · four wheel suspension");
+@@ -96,10 +97,10 @@
+             if(serviceSteps==active)return;
+             // Integrate the brake impulse in smaller tire steps while slowing.
+             // The chassis and its single simulation clock stay at 100 Hz.
+-            tires[0].ConfigureVehicleSubsteps(6,active?6:3,active?3:1);
++            tires[0].ConfigureVehicleSubsteps(6,active?BrakeSubsteps:3,active?3:1);
+             serviceSteps=active;
+         }
+-        float ServiceTorque(WheelCollider tire,WheelFrictionCurve grip,float demand){
++        float ServiceTorque(WheelCollider tire,WheelFrictionCurve grip,float demand,float forwardSpeed){
+             if(!tire.GetGroundHit(out var hit))return 0;
+             // Use the velocity under this wheel, including yaw in a bend.
+             // Reverse has the opposite tread and contact velocity signs.
+@@ -113,7 +114,15 @@
+                 .5f*tire.mass*Physics.gravity.magnitude)*grip.stiffness;
+             // Bleed pressure beyond the grip peak, then restore as it rolls.
+             float bleed=Mathf.InverseLerp(grip.extremumSlip*.9f,grip.asymptoteSlip,slip);
+-            return Mathf.Min(demand,capacity)*Mathf.SmoothStep(1,0,bleed);
++            float torque=Mathf.Min(demand,capacity)*Mathf.SmoothStep(1,0,bleed);
++            if(forwardSpeed>0&&forwardSpeed<1.5f){
++                // At a crawl, a single tire substep can consume nearly all
++                // the wheel's spin before slip feedback runs again. Limit
++                // brake impulse to 75% of angular momentum (I = m r² / 2).
++                float momentum=.5f*tire.mass*tire.radius*Mathf.Max(0,tread);
++                torque=Mathf.Min(torque,.75f*momentum*(BrakeSubsteps/Step));
++            }
++            return torque;
+         }
+         void Motor(float dt,float gas,float turn,bool handbrake){
+             if(!motoring){
+@@ -152,7 +161,7 @@
+                     longitudinal.stiffness=(loose?.6f:1f)*(1-.12f*rain);
+                     tire.sidewaysFriction=lateral;tire.forwardFriction=longitudinal;
+                     float demand=brake+(handbrake&&!front?3100f:0)+(loose&&v>1?143:0);
+-                    tire.brakeTorque=service?ServiceTorque(tire,longitudinal,demand):demand;
++                    tire.brakeTorque=service?ServiceTorque(tire,longitudinal,demand,u):demand;
+                     tire.motorTorque=braking?0:torque*(front?.87f:1.13f);
+                 }
+                 chassis.AddForce(-velocity*(.56f*velocity.magnitude),ForceMode.Force);

@@ -1,0 +1,288 @@
+{
+  "frame": "East and south in local map metres. Direction vectors point from the display face toward the oncoming player. Identical axes to scripts/schoolpath.mjs. Unity Z is negative south.",
+  "plan": {
+    "source": "https://www.amherstma.gov/DocumentCenter/View/4985#page=12",
+    "sha256": "84615a6350690216d0e0344c9b576996753511a7689a5b4ddb4a492cabdac9dd",
+    "date": "2011-06-01",
+    "crop": {
+      "page": 12,
+      "widthPX": 4820,
+      "crop": [
+        3020,
+        530,
+        1130,
+        740
+      ],
+      "station33": [
+        63,
+        431
+      ],
+      "station34": [
+        734,
+        431
+      ],
+      "crossingCenter": [
+        492,
+        437
+      ],
+      "metresPerPixel": 0.045424739195231
+    },
+    "reference": [
+      41.35,
+      307.61
+    ],
+    "referenceTangent": [
+      0.99735,
+      0.07281
+    ],
+    "interpretation": "Approximate station scale and 2025 crosswalk bounds. No measured as-built post coordinates. Do not use this frame for the parking median."
+  },
+  "design": {
+    "type": "S1-1",
+    "panel": [
+      0.762,
+      0.762
+    ],
+    "plaque": "W16-7pL",
+    "secondary": [
+      0.6096,
+      0.3048
+    ],
+    "mountMinimum": 2.1336,
+    "gap": 0.018
+  },
+  "signs": [
+    {
+      "key": "west",
+      "planPx": [
+        453.5,
+        550
+      ],
+      "old": [
+        32.12,
+        305.57
+      ],
+      "proposed": [
+        36.29,
+        305.43
+      ],
+      "facing": [
+        0.1054,
+        -0.99443
+      ],
+      "oldFacing": [
+        0.06188,
+        -0.99808
+      ],
+      "walkEdge": [
+        35.46,
+        305.21,
+        0.055
+      ],
+      "roadEdge": [
+        36.96,
+        305.44,
+        0
+      ],
+      "geometryClearance": {
+        "walk": 0.64357,
+        "road": 0.63482
+      },
+      "planEstimate": [
+        36.35794,
+        305.49205
+      ],
+      "planRaster": {
+        "label": "W",
+        "grade": 5.84426,
+        "road": 0.52744,
+        "walk": 0
+      },
+      "inGameOffsetM": 0.09201,
+      "sourceOffsetM": 4.23866,
+      "before": {
+        "label": ".",
+        "grade": 6.23445,
+        "road": 4.40106,
+        "walk": 0.57385
+      },
+      "beforePacked": {
+        "triangles": 9,
+        "facing": [
+          0.06188,
+          -0.99808
+        ],
+        "panelH": 0.92814,
+        "plaqueH": 0.309,
+        "bottomOverBase": 1.9785
+      },
+      "after": {
+        "label": "W",
+        "grade": 5.84441,
+        "road": 0.60745,
+        "walk": 0
+      },
+      "modelBottomY": 8.06912,
+      "estimatedBottomAboveWalk": 2.13495,
+      "estimatedBottomAboveRoad": 2.22666,
+      "downLeftPointsAcross": true
+    },
+    {
+      "key": "east",
+      "planPx": [
+        531,
+        324.5
+      ],
+      "old": [
+        50.94,
+        310.51
+      ],
+      "proposed": [
+        46.05,
+        309.92
+      ],
+      "facing": [
+        -0.0548,
+        0.9985
+      ],
+      "oldFacing": [
+        -0.02,
+        0.9998
+      ],
+      "walkEdge": [
+        46.05,
+        309.05,
+        0.013
+      ],
+      "roadEdge": [
+        45.06,
+        309.92,
+        0
+      ],
+      "geometryClearance": {
+        "walk": 0.87963,
+        "road": 0.98545
+      },
+      "planEstimate": [
+        46.31775,
+        309.74895
+      ],
+      "planRaster": {
+        "label": "W",
+        "grade": 5.68532,
+        "road": 0.8548,
+        "walk": 0
+      },
+      "inGameOffsetM": 0.31772,
+      "sourceOffsetM": 4.68448,
+      "before": {
+        "label": ".",
+        "grade": 5.49701,
+        "road": 0.94,
+        "walk": 1.01
+      },
+      "beforePacked": {
+        "triangles": 9,
+        "facing": [
+          -0.02002,
+          0.9998
+        ],
+        "panelH": 0.92814,
+        "plaqueH": 0.309,
+        "bottomOverBase": 1.9785
+      },
+      "after": {
+        "label": "W",
+        "grade": 5.68666,
+        "road": 0.69203,
+        "walk": 0
+      },
+      "modelBottomY": 7.86877,
+      "estimatedBottomAboveWalk": 2.1346,
+      "estimatedBottomAboveRoad": 2.15208,
+      "downLeftPointsAcross": true
+    }
+  ],
+  "insideLoop": {
+    "sourceSha256": "952ae72e73c3c8384e2601c38a9cd1d07d91e950e56b78f127610751341068bd",
+    "reprojectedTownPoints": [
+      {
+        "id": 11662,
+        "type": "TRAFFIC_SIGN",
+        "uv": [
+          -55.88335,
+          -29.25251
+        ],
+        "position": [
+          93.99167,
+          265.73372
+        ],
+        "deltaFromFlagU": -12.58736,
+        "possibleFacing": [
+          0.6249,
+          0.78071
+        ],
+        "confirmedLegend": false,
+        "confirmedOrientation": false
+      },
+      {
+        "id": 11663,
+        "type": "TRAFFIC_SIGN",
+        "uv": [
+          -46.82238,
+          -29.38898
+        ],
+        "position": [
+          100.98035,
+          259.965
+        ],
+        "deltaFromFlagU": -3.52639,
+        "possibleFacing": [
+          0.6249,
+          0.78071
+        ],
+        "confirmedLegend": false,
+        "confirmedOrientation": false
+      },
+      {
+        "id": 11664,
+        "type": "TRAFFIC_SIGN",
+        "uv": [
+          -37.19061,
+          -29.84532
+        ],
+        "position": [
+          108.21477,
+          253.58986
+        ],
+        "deltaFromFlagU": 6.10538,
+        "possibleFacing": [
+          0.6249,
+          0.78071
+        ],
+        "confirmedLegend": false,
+        "confirmedOrientation": false
+      },
+      {
+        "id": 11665,
+        "type": "TRAFFIC_SIGN",
+        "uv": [
+          -31.08881,
+          -29.33797
+        ],
+        "position": [
+          113.29553,
+          250.17296
+        ],
+        "deltaFromFlagU": 12.20718,
+        "possibleFacing": [
+          0.6249,
+          0.78071
+        ],
+        "confirmedLegend": false,
+        "confirmedOrientation": false
+      }
+    ],
+    "recommendation": "No verified school crossing panels inside the parking loop. Retain these separately as historical sign locations. No unverified art."
+  }
+}

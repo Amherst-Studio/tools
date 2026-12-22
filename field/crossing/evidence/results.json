@@ -1,0 +1,463 @@
+{
+ "frame": [
+  41.040823,
+  307.58743,
+  0.9973461023,
+  0.0728062655
+ ],
+ "measurements": "u eastwards along bars, v south (inbound). All heights m. stats are n, p10, p25, p50, p75, p90. Profiles are s, n, residual, median intensity.",
+ "simple": {
+  "frameOffset": 0,
+  "baselineCount": 250,
+  "baselineElevation": 100.79188,
+  "longSlope": -0.01735,
+  "centerStats": [
+   78,
+   0.046,
+   0.05896,
+   0.0758,
+   0.09101,
+   0.10363
+  ],
+  "profiles": [
+   [
+    -3.75,
+    12,
+    -0.00855,
+    5905
+   ],
+   [
+    -3.25,
+    17,
+    -0.02267,
+    5905
+   ],
+   [
+    -2.75,
+    8,
+    -0.00579,
+    6161
+   ],
+   [
+    -2.25,
+    13,
+    0.01677,
+    6417
+   ],
+   [
+    -1.75,
+    12,
+    0.02882,
+    6417
+   ],
+   [
+    -1.25,
+    17,
+    0.05677,
+    6161
+   ],
+   [
+    -0.75,
+    8,
+    0.07714,
+    5905
+   ],
+   [
+    -0.25,
+    9,
+    0.08478,
+    31089
+   ],
+   [
+    0.25,
+    20,
+    0.07579,
+    38161
+   ],
+   [
+    0.75,
+    9,
+    0.09073,
+    11041
+   ],
+   [
+    1.25,
+    15,
+    0.08317,
+    25441
+   ],
+   [
+    1.75,
+    14,
+    0.08716,
+    43041
+   ],
+   [
+    2.25,
+    8,
+    0.08551,
+    7321
+   ],
+   [
+    2.75,
+    15,
+    0.07206,
+    5905
+   ],
+   [
+    3.25,
+    11,
+    0.04379,
+    5905
+   ],
+   [
+    3.75,
+    13,
+    0.01898,
+    5905
+   ]
+  ],
+  "bySource": {
+   "227": [
+    9,
+    0.056,
+    0.06145,
+    0.06521,
+    0.08326,
+    0.08738
+   ],
+   "228": [
+    38,
+    0.04935,
+    0.0626,
+    0.08308,
+    0.09838,
+    0.11221
+   ],
+   "229": [
+    31,
+    0.03374,
+    0.05172,
+    0.07438,
+    0.08805,
+    0.09319
+   ]
+  }
+ },
+ "shifted": {
+  "frameOffset": 0.8,
+  "baselineCount": 249,
+  "baselineElevation": 100.79074,
+  "longSlope": -0.01693,
+  "centerStats": [
+   73,
+   0.05769,
+   0.07037,
+   0.08527,
+   0.09563,
+   0.10742
+  ],
+  "profiles": [
+   [
+    -3.75,
+    12,
+    -0.00486,
+    5905
+   ],
+   [
+    -3.25,
+    17,
+    -0.02247,
+    5905
+   ],
+   [
+    -2.75,
+    8,
+    -0.00488,
+    6161
+   ],
+   [
+    -2.25,
+    13,
+    0.02177,
+    6417
+   ],
+   [
+    -1.75,
+    12,
+    0.02722,
+    6417
+   ],
+   [
+    -1.25,
+    17,
+    0.06103,
+    6161
+   ],
+   [
+    -0.75,
+    8,
+    0.08078,
+    5905
+   ],
+   [
+    -0.25,
+    9,
+    0.09011,
+    31089
+   ],
+   [
+    0.25,
+    20,
+    0.08034,
+    38161
+   ],
+   [
+    0.75,
+    9,
+    0.08801,
+    11041
+   ],
+   [
+    1.25,
+    15,
+    0.07939,
+    25441
+   ],
+   [
+    1.75,
+    14,
+    0.08568,
+    43041
+   ],
+   [
+    2.25,
+    8,
+    0.08389,
+    7321
+   ],
+   [
+    2.75,
+    15,
+    0.06838,
+    5905
+   ],
+   [
+    3.25,
+    11,
+    0.04232,
+    5905
+   ],
+   [
+    3.75,
+    13,
+    0.02183,
+    5905
+   ]
+  ],
+  "bySource": {
+   "227": [
+    12,
+    0.05858,
+    0.06367,
+    0.07707,
+    0.0882,
+    0.08965
+   ],
+   "228": [
+    37,
+    0.05588,
+    0.07879,
+    0.09001,
+    0.10134,
+    0.11345
+   ],
+   "229": [
+    24,
+    0.05607,
+    0.07308,
+    0.07859,
+    0.09074,
+    0.09595
+   ]
+  }
+ },
+ "sensitivity": [
+  {
+   "model": "plane",
+   "span": 9,
+   "halfWidth": 3.6,
+   "n": 437,
+   "centerOffset": 0.85,
+   "rise": 0.0861,
+   "medianAbsError": 0.01425,
+   "centerSlope": -0.01728,
+   "noTableMedianAbsError": 0.02712
+  },
+  {
+   "model": "crowned",
+   "span": 9,
+   "halfWidth": 3.6,
+   "n": 437,
+   "centerOffset": 0.875,
+   "rise": 0.08714,
+   "medianAbsError": 0.01365,
+   "centerSlope": -0.01725,
+   "noTableMedianAbsError": 0.02675
+  },
+  {
+   "model": "curved",
+   "span": 9,
+   "halfWidth": 3.6,
+   "n": 437,
+   "centerOffset": 0.825,
+   "rise": 0.0952,
+   "medianAbsError": 0.01379,
+   "centerSlope": -0.01727,
+   "noTableMedianAbsError": 0.02586
+  },
+  {
+   "model": "curved+strip",
+   "span": 9,
+   "halfWidth": 3.6,
+   "n": 437,
+   "centerOffset": 0.875,
+   "rise": 0.09489,
+   "medianAbsError": 0.01277,
+   "centerSlope": -0.01736,
+   "noTableMedianAbsError": 0.02497
+  },
+  {
+   "model": "plane",
+   "span": 7,
+   "halfWidth": 3.6,
+   "n": 338,
+   "centerOffset": 0.825,
+   "rise": 0.08815,
+   "medianAbsError": 0.01311,
+   "centerSlope": -0.01691,
+   "noTableMedianAbsError": 0.03364
+  },
+  {
+   "model": "crowned",
+   "span": 7,
+   "halfWidth": 3.6,
+   "n": 338,
+   "centerOffset": 0.825,
+   "rise": 0.08925,
+   "medianAbsError": 0.01304,
+   "centerSlope": -0.01691,
+   "noTableMedianAbsError": 0.03364
+  },
+  {
+   "model": "curved",
+   "span": 7,
+   "halfWidth": 3.6,
+   "n": 338,
+   "centerOffset": 0.825,
+   "rise": 0.0964,
+   "medianAbsError": 0.013,
+   "centerSlope": -0.01705,
+   "noTableMedianAbsError": 0.02485
+  },
+  {
+   "model": "curved+strip",
+   "span": 7,
+   "halfWidth": 3.6,
+   "n": 338,
+   "centerOffset": 0.85,
+   "rise": 0.09629,
+   "medianAbsError": 0.01224,
+   "centerSlope": -0.0171,
+   "noTableMedianAbsError": 0.02234
+  },
+  {
+   "model": "plane",
+   "span": 12,
+   "halfWidth": 3.6,
+   "n": 579,
+   "centerOffset": 0.9,
+   "rise": 0.08516,
+   "medianAbsError": 0.01572,
+   "centerSlope": -0.01786,
+   "noTableMedianAbsError": 0.02374
+  },
+  {
+   "model": "crowned",
+   "span": 12,
+   "halfWidth": 3.6,
+   "n": 579,
+   "centerOffset": 0.9,
+   "rise": 0.08605,
+   "medianAbsError": 0.01433,
+   "centerSlope": -0.01787,
+   "noTableMedianAbsError": 0.02321
+  },
+  {
+   "model": "curved",
+   "span": 12,
+   "halfWidth": 3.6,
+   "n": 579,
+   "centerOffset": 0.875,
+   "rise": 0.09187,
+   "medianAbsError": 0.0144,
+   "centerSlope": -0.01789,
+   "noTableMedianAbsError": 0.02504
+  },
+  {
+   "model": "curved+strip",
+   "span": 12,
+   "halfWidth": 3.6,
+   "n": 579,
+   "centerOffset": 0.9,
+   "rise": 0.09288,
+   "medianAbsError": 0.01357,
+   "centerSlope": -0.018,
+   "noTableMedianAbsError": 0.02409
+  },
+  {
+   "model": "plane",
+   "span": 9,
+   "halfWidth": 3.0,
+   "n": 364,
+   "centerOffset": 0.9,
+   "rise": 0.08716,
+   "medianAbsError": 0.01451,
+   "centerSlope": -0.01742,
+   "noTableMedianAbsError": 0.02562
+  },
+  {
+   "model": "crowned",
+   "span": 9,
+   "halfWidth": 3.0,
+   "n": 364,
+   "centerOffset": 0.825,
+   "rise": 0.08748,
+   "medianAbsError": 0.01375,
+   "centerSlope": -0.01732,
+   "noTableMedianAbsError": 0.02675
+  },
+  {
+   "model": "curved",
+   "span": 9,
+   "halfWidth": 3.0,
+   "n": 364,
+   "centerOffset": 0.825,
+   "rise": 0.09593,
+   "medianAbsError": 0.01344,
+   "centerSlope": -0.01738,
+   "noTableMedianAbsError": 0.02637
+  },
+  {
+   "model": "curved+strip",
+   "span": 9,
+   "halfWidth": 3.0,
+   "n": 364,
+   "centerOffset": 0.9,
+   "rise": 0.0962,
+   "medianAbsError": 0.01241,
+   "centerSlope": -0.01748,
+   "noTableMedianAbsError": 0.02601
+  }
+ ]
+}

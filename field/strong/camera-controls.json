@@ -1,0 +1,30 @@
+{
+  "player": "Amherst Westgate",
+  "evidence": "a9218f19904fa429450ca0f7cbb7d6ab0e152fb2395109c21deafce557ddecbd",
+  "views": {
+    "source": "output/strong-before",
+    "sha": "859d606ba14cd74bb356dd37c79129bd49231415ea51c062ff615df3b96c4bad",
+    "hashes": {
+      "strong-exit": "b2cc57656727c944f1a6e014b9bf131e7517d4126bbcda54e44b51bbc60776d2",
+      "strong-stop": "9586c953ff535abf94c8da513cf9531434b3d79d1b3bc09df8eeb5fd179ad0d3",
+      "strong-eastbound": "da2711192b1f88108cfcdc709e67c20882e4eccab8a1a20a29a6ecf64a2a7a12",
+      "strong-westbound": "802ba4ea80611e9dee787a751212f34754c9683751e8c206b78207bd497f92ed",
+      "strong-walk-east": "5a7bce806a030008ffcf02ace919ad227ce665996c1d9aa0bd4234b846d00424",
+      "strong-walk-west": "0039f04c08438b592da2b27538d9c28627e3bc2321d23f3df7c19021579f74b5",
+      "strong-post": "77e594736ee801b59d10cd83f13ce9b61be7338596bc401be83b07739235a5d3",
+      "strong-inbound": "b49d160120a4948cabe2a509843a3b30af31370ca2a81d48b4287676c8cd876b",
+      "strong-oblique": "ac9473b5c1ceb44182f99098536b83630895665a803b5d7a496ed1eb0a5a05f3",
+      "strong-plan": "1adb0c796b0081dfb47bafbfabcfb1ec4ef8fdd65d26970dd5a0431a61e4348e"
+    }
+  },
+  "extra": {
+    "source": "output/strong-before-extra",
+    "sha": "99922f5107cbfdf26be61b60ebf52082c83bb054c4205c5c77f8ba691ae1fea4",
+    "hashes": {
+      "strong-west-toe": "6af287a664349cc498b39e840d3dc51e682c9c61a185e888cbff59cb38657da1",
+      "strong-east-toe": "5e26d1f3f4a2989c505182cb5514bbc52e62e0123c7708644b47cfab7ecd9d2e",
+      "strong-stop-bank": "5ef2441b0f511bf115c6c7692a5429c756a5c2381d4f5de08b59e9d7b5761a49",
+      "strong-pole": "eb67ffab51beb138a67553378847749a2d39f89141d8592199b9e2676f4bb785"
+    }
+  }
+}

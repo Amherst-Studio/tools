@@ -1,0 +1,17 @@
+--- a/Unity/Assets/Amherst/Neighborhood.cs
++++ b/Unity/Assets/Amherst/Neighborhood.cs
+@@ -189,5 +189,6 @@
+                     count+=at;
+                     var buffers=DecodeSurface(faces,-3);
++                    if(i==8)ReadGablesApproach(faces);
+                     ReadApproach(buffers);
+                     if(i==0&&BitConverter.ToSingle(raw,4)==705.4f)ReadEastApproach(buffers);
+                     DressSiding(i,buffers);
+@@ -580,6 +581,7 @@
+             float ground=Data.Height(p),top=ground;
+             top=HearthFloor(p,YardFloor(p,ShelterFloor(p,top+GarageWalk(p))));
+             top=EastSurface(p,ground,top);
++            top=GablesSurface(p,ground,top);
+             if(deck.Contains(p,0))return Mathf.Max(0,deckLevel-ground);
+             if(AtFootbridge(p)&&BridgeFloor(p,0,out float above)==0)return Mathf.Max(0,above-ground);
+             if(p.x> -1074&&p.x< -1053&&p.y>114&&p.y<134){

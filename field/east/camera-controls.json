@@ -1,0 +1,66 @@
+{
+  "player": "Amherst Ridgewalk",
+  "views": {
+    "source": "output/east-before-views",
+    "sha": "1b8c3d0d0bcef285f11ca6241994bc447ef35a7c8204f0c501ccaad9f5d92c94",
+    "hashes": {
+      "east-inbound": "3a7cb23fd2aa72d3e9fb60f3a955875cab118738f27c87b7080ae9d8920d0e2e",
+      "east-outbound": "78b4ee1066620ede318d429c0096e652edd5332f5b27c24855019d73400f8882",
+      "east-street": "07eaa70f9b7db73c89a24f4584aa19587408c73f84514a057cbdeaee91fcb48a",
+      "east-front": "fe88576510d3ad385947f58bf4340853a0d51b66f71be0e0f6e7ba69b069a370",
+      "east-arrival": "a512fb38c85a3830ed9cc62a3448724b884b63e9ed9b78820eae40fa453d9dfb",
+      "east-garage": "edebe24cb4925f20bdfc89882e06b1fadad529e97506d68ad3a2eaa70f6f54e9",
+      "east-path": "bc283be6a66324ba7f2c66e21ef89c4edb5fdb4286b169d07c3dbd37f6559b69",
+      "east-door": "7292158f672eb96f3cfd7f7a156becaa90f3081fdd7f86d4f9681efb74a869f8",
+      "east-steps": "21fca08c71aff931ffd1ef47a1b1fa10bab45ca9913169d312cc413613368858",
+      "east-bay": "ad3010cf17b504dcdf5f785cecddf36144d954e8634416c337f8536097d1f042",
+      "east-drive": "3adde48e43546671419405fc8e2ef627e7d41d25143ae2318cc8becff95efd35"
+    }
+  },
+  "extra": {
+    "source": "output/east-before-extra",
+    "sha": "d69bb40292467ad23b851046508fd6999f4173b5b8bd8c75c759a3e09f16079d",
+    "hashes": {
+      "east-roof": "7d2691fd52bf1c584cbffabfbacd8e3a20bfc10434e5bd9b316a1c90dc248f9e",
+      "east-plan": "40c8810b0b93c0946d4ca00d86fcd5ad5602e7b5ff6a3c56cbf27a9659123b26",
+      "east-sill": "df128d177a9e0f7ffc6f78f74cce813267af450b8c293cc134c42a02a343f409",
+      "east-walk": "b7c513b6a2f0b2f643d3f2b92cadcb2b19fe30a30358e7cc859e156d8500ce76",
+      "east-175": "002f8b692d685256abb47d31a5b5350fcda9dbc1193cef37133691486508618d",
+      "east-hoop": "c6da5089c5bdf1de754c0e6b0ce56ca655bde0ab3959a2ba14498c47f7cef606",
+      "east-rise": "f0a6be83cd7a5e48b0139cbc4638c37244ef95fd1deab27556e2a56b06b4887e",
+      "east-ridge": "894987e46f55f17ada4f6ced7004e8062b901690f8b06e585032ef943c7e3a6f"
+    }
+  },
+  "rear": {
+    "source": "output/east-before-rear",
+    "sha": "d47dfb2af86ac1235e9ce653d0a461b3a5b0075136d91abfa42d227821495693",
+    "hashes": {
+      "east-deck": "daa0445e9a55c95e0d168b770a5373dbef5995f1a218d489852d647d9ee7eb7c",
+      "east-deck-approach": "a4d0780b6dd7cd418d68a4253bddea5e5ec4b4f0ba5e870dc7ff9d03f06eb08a",
+      "east-deck-stairs": "6f6909b2da5dea51831ec67782ebdb133d05d8db5a5e3d3a589d513b4e61645d",
+      "east-deck-flank": "a85086cbbf59ba7d76e95c1ca1fad7f1ede56b8e193f65631bfd2a2bf5b0a778",
+      "east-deck-plan": "ae5b24b9d26163bf01f6a61cf6da19f3934c430184cb26fbd37d10ed947f3860",
+      "east-back": "c8d0f071d820bdf5e5687207c71da4720619b4fd3dc8f0e9801fd7db730666ff"
+    }
+  },
+  "distance": {
+    "source": "output/east-before-distance",
+    "sha": "f56eac88180a745a14eb5ab7a2bcdae25aa407d493d3ee653a4d80d21fbe332f",
+    "hashes": {
+      "east-outer-north": "d432e5627167a0df4fa519b1b83bee4249e7fce6967deb1878f17f5b3fd22afb",
+      "east-inner-north": "f463519921332e48521c01b2262a2c45806a12b0fcd622242fb24df2edc28e6d",
+      "east-outer-east": "f241fb08b28edc608c2ddb2f7588ae021257146789b826e2ca45e5fd9b7d8153",
+      "east-inner-east": "d6a16eb4c3ec9f2c9dad29bf19e67be6e0353e49fba012f4fce569ec40c517bd"
+    }
+  },
+  "detail": {
+    "source": "output/east-before-detail",
+    "sha": "3603452c9bd527e7f2d405e27cf03c4e0304448e5cd29012f3dab34842fb0071",
+    "hashes": {
+      "east-loop-in-north": "faf18dbff34d77941b9caeb84c835d0b78dff2d82b3373a3aa467b3463c9f927",
+      "east-loop-out-north": "c5168c78a5a2b123f7ad6b1b92b2b6c48ef62a9bb4ad4b6aeae00bf3f7cbf99d",
+      "east-loop-in-east": "bd748c4af3408084b7fc432a31fc5c76cd49fffd8b5b7e84277582612a871a6c",
+      "east-loop-out-east": "41c3e44e10e0f2ef1c95cbe427e36d75847a1b1912fd8d20b897ec91746c54ca"
+    }
+  }
+}

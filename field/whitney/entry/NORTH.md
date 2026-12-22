@@ -1,0 +1,9 @@
+# The north Harvard Avenue lot
+
+[Survey packet and source credits](ENTRY-EVIDENCE.md) cover town structure 10114, paved drive 2928, walk 6360 and the ten measured roof fits. Elevations are relative to the garage approach on the game terrain at local (16.30, −2.335). The collision outline keeps the first 15 town corners. Three points replace the last corner at the return stair under the porch canopy. The 18-point polygon lets a walker reach the center of each tread with 0.24 m clearance. The broad rectangle contains the ring even at the south porch corner.
+
+The high hip, two low porch planes, two connector slopes and two garage slopes follow the 2015 point measurements. Slopes intersect by clipping in local coordinates. The precise overhangs, valleys at joins with lower volumes and thicknesses are design decisions. Three high samples on the east slope suggest a vent or flue. This model interprets them as a narrow brick stack with flashing. A porch with an open railing provides depth under the L-shaped roof. An enclosed porch remains possible.
+
+The 6.28 m driveway contact supports an opening at the southern garage wall. The split into two carriage bays and the upper lights are inferred. The connector entrance faces the measured walk. A short return flight under the veranda meets the western edge of the walk and a concrete landing sits in front of the connector door. Only the paths and structural edges are surveyed. Stair heights, doorway positions, lower skirting, glazing, woodwork, paint, lighting fixtures, fastenings, rain leaders and glass patterns are illustrative. The main porch stays inside the collision footprint.
+
+From the project root run `node scripts/field/whitney/entry/check-home10114.mjs` to check triangle area, broad-phase bounds, roof tags and plane residuals after Float32 conversion, stair contact and bay placement. Review the matched `whitney-2928` and `whitney-block` captures to judge alignment in the game.

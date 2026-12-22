@@ -1,0 +1,114 @@
+{
+  "observations": [
+    {
+      "south": 314,
+      "bank": "east",
+      "game_edge": 44.89,
+      "inside": {
+        "returns2015": 3,
+        "median_intensity2015": 7441.0,
+        "median_G_minus_B_2025": 5.5
+      },
+      "outside": {
+        "returns2015": 4,
+        "median_intensity2015": 13745.0,
+        "median_G_minus_B_2025": 13.0
+      }
+    },
+    {
+      "south": 328,
+      "bank": "west",
+      "game_edge": 38.01,
+      "town2009": 37.354,
+      "fitted_town2009": 38.054,
+      "inside": {
+        "returns2015": 5,
+        "median_intensity2015": 5905.0,
+        "median_G_minus_B_2025": 8.0
+      },
+      "outside": {
+        "returns2015": 5,
+        "median_intensity2015": 18241.0,
+        "median_G_minus_B_2025": 12.0
+      }
+    },
+    {
+      "south": 330,
+      "bank": "west",
+      "game_edge": 39.23,
+      "town2009": 38.478,
+      "fitted_town2009": 39.275,
+      "inside": {
+        "returns2015": 5,
+        "median_intensity2015": 5649.0,
+        "median_G_minus_B_2025": 8.0
+      },
+      "outside": {
+        "returns2015": 6,
+        "median_intensity2015": 15417.0,
+        "median_G_minus_B_2025": 13.0
+      }
+    },
+    {
+      "south": 332,
+      "bank": "west",
+      "game_edge": 40.35,
+      "town2009": 39.724,
+      "fitted_town2009": 40.461,
+      "inside": {
+        "returns2015": 5,
+        "median_intensity2015": 5137.0,
+        "median_G_minus_B_2025": 8.0
+      },
+      "outside": {
+        "returns2015": 5,
+        "median_intensity2015": 18241.0,
+        "median_G_minus_B_2025": 16.5
+      }
+    },
+    {
+      "south": 333,
+      "bank": "west",
+      "game_edge": 40.85,
+      "town2009": 40.294,
+      "fitted_town2009": 40.918,
+      "inside": {
+        "returns2015": 9,
+        "median_intensity2015": 5649.0,
+        "median_G_minus_B_2025": 7.5
+      },
+      "outside": {
+        "returns2015": 7,
+        "median_intensity2015": 17985.0,
+        "median_G_minus_B_2025": 14.5
+      }
+    },
+    {
+      "south": 335,
+      "bank": "west",
+      "game_edge": 41.5,
+      "town2009": 40.993,
+      "fitted_town2009": 41.384,
+      "inside": {
+        "returns2015": 10,
+        "median_intensity2015": 4497.0,
+        "median_G_minus_B_2025": 7.0
+      },
+      "outside": {
+        "returns2015": 5,
+        "median_intensity2015": 17985.0,
+        "median_G_minus_B_2025": 12.5
+      }
+    }
+  ],
+  "laser_subset_sha256": "e3e8c2f29696e602b48b3481dbef718aae70275a73e536814f4a85ba39d042b3",
+  "tiles_sha256": {
+    "156536-193862": "fe097589783b4aee69020bfa6c38455a801f44acfbb69a53433ecdf11d9f1ac3",
+    "156536-193863": "66927aa37ace7b33dbfd31cca2785859daba0a2f6a5fc32a4e60a5545e66d9a4",
+    "156536-193864": "b3ac8fe09d46b20ba19482da7b14065fa3beec0e9f9d8130eb0673b4ef66247f",
+    "156537-193862": "e7af14e3ec0254c209403646437c19ae04bf57c2fed1e7bc03ed65f381cf95e4",
+    "156537-193863": "e68a547a6e4dfe637352fe697d3d63084bf0225414814c23a85ddb226473c162",
+    "156537-193864": "5eb1f400fcf99fe5f6131b35d1cfbc2a6ab0213b9305ace1254e5218a75f3f22"
+  },
+  "caution": "Registered ROAD 5 predates the redesign at the table. Only compare the southern bend for 2009. The +0.261 east / \u22120.833 south adjustment comes from the local laser alignment with the 2025 crossing. Intensity and spring color support a transition, not survey-grade coordinates. Neither distinguishes a curb profile."
+}

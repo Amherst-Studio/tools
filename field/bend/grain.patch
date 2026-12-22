@@ -1,0 +1,47 @@
+--- a/scripts/loop-sites.mjs
++++ b/scripts/loop-sites.mjs
+@@ -1,5 +1,6 @@
+ // Fitted driveway polygons and guide curves for vehicles and door walks.
+ // Geometry is clipped from Amherst's 2009 landbase in loopfront.py.
++import {guide4591,grain4591,lot4591} from './field/bend/entry.mjs'
+ import {guide4571,grain4571} from './field/east/house.mjs'
+ import home from '../src/cherry-home.json' with {type:'json'}
+ import survey from '../src/loopfront.json' with {type:'json'}
+@@ -32,12 +33,15 @@
+  return {...source,grain:prepareSurface(source),ring:[a,t,d,...rest],triangles:[...source.triangles,...tie]}
+ }
+ function makeDrive(h){
+- const surface=apron(h,survey[h.x]),{u,v,width,side}=surface,wing=h.parts[1]
++ const surface=h.townStructure===4591?lot4591:apron(h,survey[h.x]),{u,v,width,side}=surface,wing=h.parts[1]
+  for(const shape of [surface,surface.walk].filter(Boolean)){
+    prepareSurface(shape)
+  }
+  if(h.townStructure===4571)surface.grain=grain4571()
+- const wall=h.townStructure===4571?guide4571:d=>side===3?h.world(-v-d,u):h.world(u,v+d)
++ // For 1090 only the landcover margin uses the previous perimeter.
++ // Chips, verge grass and repairs belong to the actual refitted paving.
++ if(h.townStructure===4591)surface.landcover=grain4591()
++ const wall=h.townStructure===4591?guide4591:h.townStructure===4571?guide4571:d=>side===3?h.world(-v-d,u):h.world(u,v+d)
+  let path=[wall(-.18),wall(2.51),...paths[h.x]]
+  for(let k=0;k<3;k++){
+   const smooth=[path[0]]
+@@ -89,7 +93,7 @@
+   if(Math.abs(x-h.x)>45||Math.abs(z-h.z)>48)continue
+   // Keep the original RGB turf at the 5 m planting margin of 1078.
+   // CurbMargins, collision and visible paving use the surveyed revision.
+-  const ground=h.townStructure===4571?h.drive.surface.grain:h.drive.surface
++  const ground=h.townStructure===4571?h.drive.surface.grain:(h.drive.surface.landcover||h.drive.surface)
+   if(Math.hypot(x-h.x,z-h.z)<14||driveGap(ground,x,z)<5)return true
+  }
+  return false
+--- a/scripts/door-yard.mjs
++++ b/scripts/door-yard.mjs
+@@ -222,7 +222,7 @@
+      if(curbGap(x,z)<.52||sidewalk(x,z,.17)||driveGap(grain,x,z)<.02||
+         walk&&driveGap(walk,x,z)<.08)continue
+      let X=x,Z=z
+-     if(!east&&grain!==drive.surface){
++     if(drive.surface.id===1077&&grain!==drive.surface){
+         const gap=driveGap(drive.surface,x,z)
+         if(gap<.23&&gap<driveGap(grain,x,z)-.001){
+           const [u]=h.local(x,z)

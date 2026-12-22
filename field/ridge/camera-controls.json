@@ -1,0 +1,68 @@
+{
+  "player": "Amherst Hearth",
+  "views": {
+    "source": "output/ridge-before-views",
+    "sha": "d1a50c4c1be7769eae9bb789e6e8d532b3ea1f075032e3ace17a5394bbefd71f",
+    "hashes": {
+      "ridge-southbound": "db0be4a5202bbad00e096f883303ecc15793b61103ca5acea70d2ad033d18565",
+      "ridge-northbound": "373b708adf8619168246d72815a064507a766e2463eb742f9ce58671e790093e",
+      "ridge-street": "ce5c7a1854ab4051a0ebf0b2f435144bf1a0478e967d9566537c0937238c3157",
+      "ridge-front": "7bcc9a47090a30d19c05b821daf879742490dda9fcdd9abb945ca33630584a33",
+      "ridge-drive": "36f0c65509262a3ceb71b956eb2032c3361ebd2e82769eeefdc86cc3f3baefba",
+      "ridge-garage": "933b2b9ca1bbb014b4eaac3ed1e98abf98992ceae6ae54a7054d1ac578b0b507",
+      "ridge-turn": "aa8b41bd5c0428217fd837f857f98c6a0035fb31b7f58399c19c807bd711b88e",
+      "ridge-walk": "3f8b6e0229ade0fa5f581377f7dcc735f08b663a25747d2016c8dab2cb4ff60a",
+      "ridge-door": "bdc26d5c571c51c61dd76d51acdc240a7d054655e894f6abcd4c7a7694ed30ae",
+      "ridge-bay": "0297909030f0f2908cd0556e8d502e4382c2a4b1bdb9bc9a5b311b00da52d6e3",
+      "ridge-side": "c4b3009332b08ab2596235fef7f12f12aabdc3b6232b767aaf6f6e29c486c339",
+      "ridge-back": "a1af97aa982f059b306fa8b2dbab1c29247dd8dace9a8bd1dd96d0a6a2720abd"
+    }
+  },
+  "extra": {
+    "source": "output/ridge-before-extra",
+    "sha": "efdc3a9ac03813897bbbddc75d0a93f0d6a41abab8f705a175a4619c6c06a834",
+    "hashes": {
+      "ridge-overhead": "9255418946580a85ba723a58e88fc6e78e7ae398d6fe1f4e6fcff442bb20a5f3",
+      "ridge-roof": "99185feadb2a33114fb4a2868d2f7581d1eded53e504bbd896b1ee9d5e2bd167",
+      "ridge-deck": "ffaaabcd108aeac4551b7b269a5beeb78f7d75f627169ac0295d1f1b8077a762",
+      "ridge-toe": "2ad6379191dd3a8dd7670324edee38670ba870bd4020503a0d3c6c9b660c62b5",
+      "ridge-axis": "afeb82d3d4805b1d8f128de4a33e99210633a573e4a3379e7037fca9932a267b",
+      "ridge-seal": "3842d3aabf9ced2975b2f5010d5daf27868d31f73bcfd2c1ce5a2fbaa4e3a613",
+      "ridge-south-lot": "0fec2293b05b5965014d36ea42646e0fef86865ac4c4f35dba01e8ce8bcea2ee",
+      "ridge-north-lot": "62338a94a23068bc29dbc38915acafd548b10ccc9b1dc520fdc8b4bbdbf2d709",
+      "ridge-across": "f3252ddb1c53cd2b5fe27128e3d26be314ad2b8ef8b2dd8bcb6cbef734167b1f"
+    }
+  },
+  "distance": {
+    "source": "output/ridge-before-distance",
+    "sha": "2a3c3c9dfbf6d21880430ad9872b4b3ac09b03070366cbf9eebc34b28a800bf2",
+    "hashes": {
+      "ridge-outer-west": "22527952ea882448eaf587e3c165dd2c01fdcce12b954766337e3e2d039dd2ad",
+      "ridge-inner-west": "31f2c01ac55c700f48c56b6208d64032f6974eca28d75afbe6c3b8696d024247",
+      "ridge-outer-north": "26b53d0bd98ef115c921bda09bcdce65d0305c2cbf72cd710dbe8e6b5b3a2bd9",
+      "ridge-inner-north": "9bc2604de81ad5cbc5503aac21ec633d0b18a9e70bb2ac1ac2ce9381de46e62d"
+    }
+  },
+  "detail": {
+    "source": "output/ridge-before-detail",
+    "sha": "59bafcacfa23b3674e4a6f8caf626278b76e31148b92abed5de6b2d21f88ac25",
+    "hashes": {
+      "ridge-dormers": "ce2976d957dc397377b338707842f065ca97e3f8c846da3bb15f1072d1bde891",
+      "ridge-flank": "fc6c29501767956bf3d7178afff4788f97438d6ca1ab278f8bc9bf9fdb4266b1",
+      "ridge-extension": "862bf6d39d96cb8ca1ef80b7e03fb66369724e71afa39efbeeef54b83c50ccb4",
+      "ridge-rear-steps": "ede1bc81742f43829432de1d4ca2eb30edcacb5fbaabb5b9d4fa62aa2addef04",
+      "ridge-massing": "52c269a8f7c7a10423a1eb9ab040292da077bc1c917b1d6b8f542484936c3427"
+    }
+  },
+  "rear": {
+    "source": "output/ridge-before-rear",
+    "sha": "ba23aa77130c346c84bacb1937c598db2eaec4e0658eb3eac7f6f9c832530885",
+    "hashes": {
+      "ridge-7761-up": "52c9f1e2e3f334c9fd37fa20641e75bb39c5c4f2b72a605051ab290d4aa10044",
+      "ridge-7761-down": "8c5dd8ddb8b2c54cc290da851217b52fd7cda3639b523e28e3b21fbea148c93f",
+      "ridge-7764-up": "63da250a9e53fc009d1a8643be4d1a0047003ffecb9b7bf90e5e32c6ea9116e6",
+      "ridge-7764-down": "0c0500132d5f8459ac1ad1ee6090723b7554f1f3fc5e2df3f0b74b7036f92fd2",
+      "ridge-deck-level": "126e2c55588491ffd6fcf2f038965c54f1c424022cba9c54d56d4c3a33c0f7a1"
+    }
+  }
+}

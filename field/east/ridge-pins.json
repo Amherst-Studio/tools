@@ -1,0 +1,23 @@
+{
+  "src/loop-roofs.json": "34dad1f88c22be6521136efc21b7b165b84b64d918add457bea25468162f085c",
+  "src/loopfront.json": "4086f0082aa220fc1ba5e37ad071aead6912ce241b706cb600b490bb8d496133",
+  "src/loop-trees.json": "c87bf8e40e4e09ffbd324ff8f54ab081e8f0269c8020cf672110d2f972cbf5ce",
+  "src/orchard-records.json": "1d117869bbdc6aa6b711d621942fb0ef6dca1428b98156c6018e234eb8de0b2a",
+  "src/cherry-home.json": "f34b812128e3e664cd54e4e7f9b4e476fea6e21317968221e7d4f923a062a934",
+  "scripts/field/ridge/guard63.py": "7f6cf93c2394df526503939580c6753cb21ccab2ab0150fed30677ce8b5f4671",
+  "scripts/field/hearth/property-check.mjs": "6f6ccf7104af792696f5e836562f25710cd5c961d0ff2588dd8bf4f0570e685e",
+  "scripts/pavement/check-neighbors.mjs": "e99c59bfc9930d45f698a7977ef0c46645c020ae54b2b0b51bcab32b72bc6d23",
+  "Unity/Assets/Resources/Cherry.bytes": "77279b8f532a06934159a4e2b4bdf092e152a69acb1fe8ff65061a599fc26fa2",
+  "Unity/Assets/Resources/LoopPlants.json": "3d2ec26ea023a3dc6af8e0a16c1014a7297c12e036972204725049f0c584c823",
+  "Unity/Assets/Resources/LoopPackets.bytes": "fbe45a16e32c186a85cd2658c18f5e2d92b454ae9b062e244bf268aafb81fa4c",
+  "Unity/Assets/Resources/YardSurface.bytes": "9154106df5c11763fd8eb6ebb4e8824d4fc301fad25e63b0bd28271f82a093de",
+  "Unity/Assets/Resources/Hearth.bytes": "74b03acac528388ae2dca16b795cff5271d59e9d822c2153f0b5486ece693ab8",
+  "Unity/Assets/Resources/Roofscape.bytes": "f6c70f0c6e4d22316cdb00cbd337fbc2e9a11fc2fafb7c34b774dbaca17e6f70",
+  "Unity/Assets/Resources/RidgeRoof.bytes": "675a9c033a9bee40ed3f42a0e431f3af6a547a327cb4afde3a69b5b4bbe3269f",
+  "Unity/Assets/Resources/RidgeLot.bytes": "3cc07e9b39e4ab30a954f09fbc185f771e30dcebef9b34757f890ec48d46a406",
+  "Unity/Assets/StreamingAssets/Amherst/index.bin": "a9695728ce4cbf15d056354c4b656b3ff7a24ac98bc4309fbe3b07a6a8cad82c",
+  "Unity/Assets/StreamingAssets/Amherst/world.bin": "d65050af7cd3fe568f1055548404325fa50040930887d4cd613ed2530d7c3060",
+  "Unity/Assets/StreamingAssets/Amherst/grading.bin": "45b14d165c68990ca4917d1276a27d925cb018afe57dbfbc77cc948ddad462ea",
+  "Unity/Assets/StreamingAssets/Amherst/survey.bin": "ce0a6150ea084c608bd0bfaeb3ad3df5958941e723d750feedccec9571fd4899",
+  "Unity/Assets/StreamingAssets/Amherst/routes.bin": "36cff454286846640e2201806bde2fb07b122c92d0150a68442910a30e5ce12d"
+}

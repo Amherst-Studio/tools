@@ -1,0 +1,16 @@
+{
+  "baseline":"strong-release-01",
+  "cell":"4,7",
+  "evidence":"ENTRY-EVIDENCE.md",
+  "sites":[
+    {"building":10114,"drive":2928,"reason":"A single rectangle omits the lower gable, porch and service wing.",
+      "kit":[32,627.1,-3.085,1037.1,0.111,1.2,1,0.982],
+      "box":[627.1,1037.1,19.2,10.8,-3.031,[]]},
+    {"building":10089,"drive":2913,"reason":"Separate rectangle covering the eastern garage wing. Rejoin it to the surveyed main outline.",
+      "kit":[36,634.3,-4.683,1068.3,-3.053,0.494,1,0.709],
+      "box":[634.3,1068.3,7.9,7.8,-3.053,[]]},
+    {"building":10089,"walk":6313,"reason":"Rectangular main shell lacks the mapped entry and stepped approach.",
+      "kit":[26,621.9,-4.505,1068.1,3.228,0.956,1,1.264],
+      "box":[621.9,1068.1,15.3,13.9,0.086,[]]}
+  ]
+}

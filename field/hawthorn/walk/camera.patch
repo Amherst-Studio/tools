@@ -1,0 +1,33 @@
+--- a/Unity/Assets/Amherst/Homecoming.cs
++++ b/Unity/Assets/Amherst/Homecoming.cs
+@@ -341,6 +341,22 @@
+             }
+             return 0;
+         }
++        // 4591. Follow the same eased step surface as the walking rig.
++        // The ordinary road and lawn camera blend back outside the stoops.
++        void HawthornAim(Vector2 cam,float deck,float range,ref Vector3 eye,ref Vector3 aim){
++            float rear=(player-new Vector2(732.84f,-1130.19f)).sqrMagnitude;
++            float front=(player-new Vector2(722.86f,-1117.70f)).sqrMagnitude;
++            float influence=Mathf.Max(Mathf.Clamp01((9f-rear)/5f),Mathf.Clamp01((4f-front)/3f));
++            if(influence<=0)return;
++            float weight=Mathf.SmoothStep(0,1,influence);
++            float rise=Mathf.Max(0,deck-(front<4?.036f:0));
++            // Preserve the player's composition if the lens itself must
++            // clear an uphill tread when looking down the stairs.
++            float guard=data.Height(cam)+town.WalkLift(cam)+.32f;
++            float lift=Mathf.Max(rise,guard-eye.y);
++            eye.y+=weight*lift;
++            aim.y+=weight*(rise+(rise-lift)*2.34f/Mathf.Max(.2f,range));
++        }
+         void Pose(float dt){
+             Layer();
+             var p=walking?parked:player;
+@@ -418,6 +434,7 @@
+                 aim.y+=1.96f*Mathf.Clamp01(1-Mathf.Abs(Angle(yaw,1.49f))/.87f);
+             if(walking)GalleryAim(walker.position,range,ref eye,ref aim);
+             if(walking){
++                HawthornAim(camAt,deck,range,ref eye,ref aim);
+                 Neighborhood.RidgeAim(walker.position,range,ref eye,ref aim);
+                 Neighborhood.EastAim(walker.position,range,ref eye,ref aim);
+                 EastRearAim(player,walker.position.y,range,pitch,ref eye,ref aim);

@@ -1,0 +1,150 @@
+{
+  "scope": "Evidence only, heights in metres above each local ground except medianGround.",
+  "points": 53060,
+  "poles": [
+    {
+      "infra": 11677,
+      "kind": "POLE",
+      "eastSouth": [
+        10.819,
+        196.327
+      ],
+      "medianGround": 105.41,
+      "nearAxisHeights": [
+        2.92,
+        3.14,
+        4.8,
+        5.69,
+        5.92,
+        8.53
+      ],
+      "topCandidates": 9,
+      "topBand": [
+        10.12,
+        10.35
+      ],
+      "topMedian": 10.23
+    },
+    {
+      "infra": 11672,
+      "kind": "POLE-LT",
+      "eastSouth": [
+        60.965,
+        201.072
+      ],
+      "medianGround": 104.29,
+      "nearAxisHeights": [
+        1.67,
+        5.11,
+        6.51,
+        6.73,
+        7.33,
+        8.02
+      ],
+      "topCandidates": 25,
+      "topBand": [
+        9.6,
+        9.89
+      ],
+      "topMedian": 9.7,
+      "candidateHead": {
+        "n": 3,
+        "eastSouthOffset": [
+          -0.178,
+          -1.857
+        ],
+        "unit": [
+          -0.095,
+          -0.995
+        ],
+        "reach": 1.865,
+        "meanAboveGround": 7.523,
+        "returns": [
+          [
+            -0.279,
+            -1.744,
+            7.51
+          ],
+          [
+            -0.16,
+            -2.098,
+            7.46
+          ],
+          [
+            -0.094,
+            -1.729,
+            7.6
+          ]
+        ]
+      }
+    },
+    {
+      "infra": 11586,
+      "kind": "POLE",
+      "eastSouth": [
+        85.805,
+        188.733
+      ],
+      "medianGround": 104.425,
+      "nearAxisHeights": [
+        1.635,
+        2.635,
+        4.075,
+        5.135,
+        6.505,
+        8.385,
+        8.575
+      ],
+      "topCandidates": 11,
+      "topBand": [
+        10.975,
+        11.805
+      ],
+      "topMedian": 11.305
+    }
+  ],
+  "spans": [
+    {
+      "infra": [
+        11677,
+        11672
+      ],
+      "length": 50.37,
+      "n": 39,
+      "samplesAlong": [
+        5.665,
+        47.988
+      ],
+      "flightlines": [
+        227,
+        228,
+        229
+      ],
+      "attachA": 7.343,
+      "attachB": 6.634,
+      "sag": 1.175,
+      "rms": 0.215
+    },
+    {
+      "infra": [
+        11672,
+        11586
+      ],
+      "length": 27.736,
+      "n": 12,
+      "samplesAlong": [
+        2.411,
+        21.137
+      ],
+      "flightlines": [
+        227,
+        228,
+        229
+      ],
+      "attachA": 6.667,
+      "attachB": 8.875,
+      "sag": 0.71,
+      "rms": 0.312
+    }
+  ]
+}

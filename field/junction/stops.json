@@ -1,0 +1,16 @@
+{
+  "site":"North and South Whitney streets at Main Street",
+  "through":2851,"throughWay":722347716,"junction":[535.8,1581.1],
+  "stroke":0.4572,
+  "blade":{"names":["Main Street","North Whitney Street"],"former":[530.0045,1574.32],"position":[529.5,1571.65],"basis":"Fitted to the NW corner outside SWALK 5306. A separate sign support here is inferred."},
+  "approaches":[
+    {"road":473,"way":9057442,"name":"North Whitney Street","node":6300399611,
+     "source":[537.2,1570],"origin":[553.5,1447.2],"supportId":14349,"post":[533.17,1570.347],
+     "orthoCenter":[535.748,1569.748],"southFit":0,"dzDx":0.0672,"length":2.32,
+     "basis":"Clear stripe, town sign point and nearby laser returns."},
+    {"road":963,"way":9058834,"name":"South Whitney Street","node":6300399612,
+     "source":[534.8,1590],"origin":[523.8,1681.8],"supportId":null,"post":[538.42,1591.16],
+     "orthoCenter":[534.894,1589.637],"southFit":1.303,"dzDx":0.0758,"length":2.32,
+     "basis":"Partly visible stripe registered by local crosswalks and setback, support inferred from isolated reflective laser returns."}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "units":"Local east, south in metres. Heights and span curvature come from pole-evidence.json. Hardware, colours, wood grain, upper attachments and number of cables are inferred.",
+  "placements":[
+    {"id":11677, "x":11.27, "z":196.49, "radius":0.14, "armYaw":1.664, "tie":"Fit 2015 stem and keep the base off the north walk. Town point is 10.819,196.327."},
+    {"id":11672, "x":60.965, "z":201.072, "radius":0.13, "armYaw":1.392, "tie":"Retain town POLE-LT and aim the light arm at the three upper returns."},
+    {"id":11586, "x":85.55, "z":187.98, "radius":0.14, "armYaw":1.109, "tie":"The 2009 point at 85.805,188.733 lies in the later game walk. Move 0.795 m toward Strong Street onto the narrow planted strip."}
+  ]
+}

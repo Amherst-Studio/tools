@@ -1,0 +1,24 @@
+{
+  "source": "output/ramp-before",
+  "player": "Amherst Schoolyard",
+  "hashes": {
+    "ramp-south": "71e0c799068eabec98fe5625c950a8034ba14f4f27f138f67d30b920e46d20df",
+    "ramp-north": "98c8871ec93772596c551d69d49d554895c2a99fc91a3be35e3ef9f23b4e2218",
+    "field-crossing": "8a3ef0e6597c9f910872ba6c915dc2491b52d4ecf636f27279bad36e8fbbc65b",
+    "field-reverse": "f0a172c1fefca92f6484a95bb040ee0bd17af6f46af987d0b5d4762e1b7a39bf",
+    "ramp-to-school": "9dc11c48347e7cb85ff6658c13e63e8de6dc6296b09f4eb816bec9a11ca66e83",
+    "ramp-to-drive": "837b6077b4d8f2a90e6d159605b28d16b1f4211a9fa0f6524a39dc4582b46e15",
+    "ramp-west-side": "64ec1989bf8a4459995a6229c870cc6e772665505b82dc1f10aae60e149708b0",
+    "ramp-east-side": "8549f8583059832ed7be72dcd2d29e8294e6a648b97795c4b2e8f5c841595e36",
+    "ramp-west-toe": "dc8bcbd41829cd37bb274fad80de87c82935cae418ea404845acb0da57d2f525",
+    "ramp-east-toe": "ea956a243b068896a9962798549ace537683158456193c06c040f618bf31e7f1",
+    "ramp-plan": "127d12a43bacf381c78cd58e1ae0d267ef06f6ca301d5f2ca887f9daf5df6b3c",
+    "ramp-oblique": "429cb882011777fb688ce17bbed48cfa8eeef34abd34647ea3546bac16ca6fb5",
+    "ramp-stencil": "3a05a3022f289b705665bbc016676bf7dcf1d2760c93c0451c740b98ce098898",
+    "ramp-near": "f41027d7f4fc52a6b375398873319f5de6a2c0882dd43abbec4337589e425c45",
+    "ramp-far": "257c938d479fcd32e1f9a69e1e9fc1727a0933dfd44c7e8d74b2c5a1e37eeb07",
+    "ramp-return": "2afc1c6dd0235264a71b4ef90a34c2594f21fe354901d497a5a16c12249f1d83"
+  },
+  "views": "c377a2849fcc8312b28b9e85094c6c09a5cfa5a631b536302afa2992f4a061c3",
+  "overpasses": "9b3419bfc74e70071cf3f7ede40eb7eefa8acfdb62f558785de6ea567d58a852"
+}

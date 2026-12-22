@@ -1,0 +1,210 @@
+{
+  "source": {
+    "landbase": "https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39",
+    "laser": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/ept.json",
+    "ortho": {
+      "xz": [
+        670.94,
+        -1024.56
+      ],
+      "gameY": -13.5451,
+      "path": ".cache/road-survey/156548-193839.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/193839/156548",
+      "sha256": "b1ec00950cf85f7938952c2f88d0c86244b4546c13c479646e30c54e38493c97",
+      "pixelCenterXY": [
+        61.5617,
+        204.6939
+      ],
+      "meanWeightedRGB": {
+        "59..65 x 196..204 central patch": 88.551,
+        "48..53 x 196..204 adjacent turf": 140.6285,
+        "73..78 x 196..204 pavement": 150.8163
+      }
+    },
+    "inputSHA256": {
+      ".cache/roof-scan/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/orchard.npy": "745e5a0e10723c118b725f9a1406c8061c578cd192b817103416d7821676be4b",
+      ".cache/roof-scan/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/orchard.json": "e602f64f77c5602bac94d1f967583d41c514e66408d63e2aff3d0f421388b6a1",
+      "native/data/survey.bin": "ce0a6150ea084c608bd0bfaeb3ad3df5958941e723d750feedccec9571fd4899",
+      "Unity/Assets/Resources/LoopPlants.json": "2033c38a77a1f3797357f73b305897b4df3e5274882ad010709c6c504d60de21",
+      "Unity/Assets/Resources/Cherry.bytes": "e5c3245651f54db38cf1d69ebec986eaea0af9e5f23de2459ae608e0867f0722"
+    }
+  },
+  "frame": "metres east, south. H is above fitted local plane.",
+  "window": {
+    "center": [
+      671.06,
+      -1024.34
+    ],
+    "radius": 1.6,
+    "groundRadius": 3,
+    "groundCount": 98,
+    "groundPlaneXYZ": [
+      -0.2159,
+      0.1807,
+      81.5365
+    ],
+    "groundRMS": 0.0771
+  },
+  "laser": {
+    "samplesXZlocalH": [
+      [
+        670.3691,
+        -1023.2484,
+        0.1471
+      ],
+      [
+        671.2125,
+        -1023.7717,
+        0.2838
+      ],
+      [
+        671.2642,
+        -1024.8844,
+        0.406
+      ],
+      [
+        670.6132,
+        -1024.855,
+        0.5001
+      ],
+      [
+        670.4209,
+        -1024.0516,
+        0.5334
+      ],
+      [
+        671.6415,
+        -1023.6758,
+        0.5491
+      ],
+      [
+        670.4801,
+        -1024.5454,
+        0.5554
+      ],
+      [
+        670.813,
+        -1024.7665,
+        0.7772
+      ],
+      [
+        670.3691,
+        -1024.6117,
+        0.8934
+      ],
+      [
+        671.316,
+        -1023.7053,
+        0.9341
+      ],
+      [
+        671.0793,
+        -1024.0295,
+        0.9516
+      ],
+      [
+        671.2495,
+        -1024.376,
+        0.9809
+      ],
+      [
+        671.0793,
+        -1023.72,
+        1.0257
+      ],
+      [
+        671.3086,
+        -1024.7518,
+        1.0316
+      ],
+      [
+        671.538,
+        -1024.7444,
+        1.0898
+      ],
+      [
+        671.168,
+        -1024.2875,
+        1.1474
+      ],
+      [
+        670.8204,
+        -1024.7371,
+        1.1535
+      ]
+    ],
+    "p94": 1.1476,
+    "medianXZ": [
+      671.0793,
+      -1024.376
+    ],
+    "upperCount": 10,
+    "upperMeanXZ": [
+      671.0741,
+      -1024.373
+    ]
+  },
+  "proposal": {
+    "xz": [
+      670.94,
+      -1024.56
+    ],
+    "height": 1.15,
+    "radiusMax": 0.8,
+    "minimumPackedMargin": 0.346
+  },
+  "clearanceMeters": {
+    "town": {
+      "ROAD": [
+        11.489,
+        5,
+        "RD-PAV"
+      ],
+      "DRIVEWAY": [
+        1.477,
+        1077,
+        "DRIVE-PAV"
+      ],
+      "SWALK": [
+        1.388,
+        2428,
+        "PWALK"
+      ],
+      "TREE": [
+        18.198,
+        7985,
+        "TREE"
+      ],
+      "FENCE": [
+        34.807,
+        3375,
+        "FENCE"
+      ],
+      "STRUCTURES": [
+        3.767,
+        4572,
+        "BLDG"
+      ],
+      "WALL": [
+        3.386,
+        1406,
+        "RETWALL"
+      ],
+      "INFRA": [
+        53.043,
+        7264,
+        "POST"
+      ]
+    },
+    "packedCherry": {
+      "all": 1.146,
+      "walk": 1.2421,
+      "drive": 1.4665,
+      "mulch": 2.7245,
+      "roof": 5.9514,
+      "untextured": 1.146
+    },
+    "nearestPlant": 2.947
+  },
+  "snapshot": ".source-versions/junction-release-01"
+}

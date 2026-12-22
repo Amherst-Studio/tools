@@ -1,0 +1,13 @@
+{
+  "site":"Harvard Avenue at North Whitney Street",
+  "road":553,"way":9057597,"through":716,"throughWay":9057943,"junction":[599,1050.2],
+  "stroke":0.4572,
+  "approaches":[
+    {"node":6300399603,"source":[590.9,1049.2],"origin":[490.2,1036.6],
+     "supportId":10276,"post":[586.628,1052.011],
+     "orthoCenter":[587.378,1048.461],"dxDz":-0.225,"length":2.46},
+    {"node":6300399604,"source":[607.7,1051.3],"origin":[703.6,1063.4],
+     "supportId":10336,"post":[611.156,1047.464],
+     "orthoCenter":[611.025,1049.342],"dxDz":-0.106,"length":2.625}
+  ]
+}

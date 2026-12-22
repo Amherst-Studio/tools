@@ -1,0 +1,162 @@
+{
+  "poles": [
+    {
+      "id": 14299,
+      "type": "POLE",
+      "xz": [
+        498.436,
+        1574.447
+      ],
+      "zGround": 69.19,
+      "highPoints": 13,
+      "top": 10.54,
+      "roadEdge": [
+        5,
+        0.832
+      ],
+      "walkEdge": [
+        5306,
+        -0.832
+      ]
+    },
+    {
+      "id": 14300,
+      "type": "POLE-LT",
+      "xz": [
+        524.814,
+        1575.467
+      ],
+      "zGround": 67.91,
+      "highPoints": 12,
+      "top": 10.455,
+      "roadEdge": [
+        5,
+        0.708
+      ],
+      "walkEdge": [
+        5306,
+        -0.708
+      ],
+      "possibleHead": [
+        3,
+        0.046,
+        1.844,
+        7.847
+      ]
+    },
+    {
+      "id": 14301,
+      "type": "POLE",
+      "xz": [
+        567.016,
+        1576.984
+      ],
+      "zGround": 65.82,
+      "highPoints": 10,
+      "top": 10.17,
+      "roadEdge": [
+        5,
+        0.664
+      ],
+      "walkEdge": [
+        5171,
+        0.305
+      ]
+    },
+    {
+      "id": 14323,
+      "type": "POLE-LT",
+      "xz": [
+        543.904,
+        1549.791
+      ],
+      "zGround": 69.255,
+      "highPoints": 13,
+      "top": 11.695,
+      "roadEdge": [
+        5,
+        1.463
+      ],
+      "walkEdge": [
+        5239,
+        6.202
+      ]
+    },
+    {
+      "id": 14315,
+      "type": "POLE",
+      "xz": [
+        534.665,
+        1629.15
+      ],
+      "zGround": 65.27,
+      "highPoints": 1,
+      "top": 10.27,
+      "roadEdge": [
+        5,
+        1.104
+      ],
+      "walkEdge": [
+        5041,
+        11.011
+      ]
+    }
+  ],
+  "spans": [
+    {
+      "ends": [
+        14299,
+        14300
+      ],
+      "distance": 26.398,
+      "samples": 51,
+      "candidates": 51,
+      "station": [
+        1.987,
+        24.245
+      ],
+      "heightAndSag": [
+        6.806,
+        7.154,
+        0.409
+      ],
+      "rms": 0.05
+    },
+    {
+      "ends": [
+        14300,
+        14301
+      ],
+      "distance": 42.229,
+      "samples": 94,
+      "candidates": 135,
+      "station": [
+        1.837,
+        40.214
+      ],
+      "heightAndSag": [
+        7.042,
+        6.407,
+        0.455
+      ],
+      "rms": 0.079
+    }
+  ],
+  "crossing": {
+    "direction": [
+      14323,
+      14315
+    ],
+    "distance": 79.895,
+    "samples": 27,
+    "station": [
+      22.461,
+      37.158
+    ],
+    "absoluteElevationBand": [
+      73.19,
+      73.67
+    ],
+    "status": "unresolved southern anchor, omitted"
+  }
+}

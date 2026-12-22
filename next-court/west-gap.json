@@ -1,0 +1,24 @@
+{
+ "source": "MassGIS 2025 pale separator. Only with separately fitted westGap asphalt. Northern side of the split, cell 1,-4.",
+ "observed": [
+  [
+   155.75,
+   -435.686
+  ],
+  [
+   161.464,
+   -434.749
+  ]
+ ],
+ "actual": [
+  [
+   157.7082,
+   -435.3649
+  ],
+  [
+   161.464,
+   -434.749
+  ]
+ ],
+ "limits": "Historical SWALK 1733 projects over the observed west end. No other northern line has clear support. Do not occupy these shortened spaces."
+}

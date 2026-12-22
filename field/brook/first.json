@@ -1,0 +1,17 @@
+{
+  "Unity/Assets/Amherst/CastCheck.cs": "c15a0db6877cc456ad3ca8d560936ec7348bef8761cfa7e6b0b4111c8cf50f52",
+  "Unity/Assets/Amherst/GablesGarden.cs": "a249537bd5e44a6855769e13c138fe48d7de01851d0cbde3d5c123c8944b7fe5",
+  "Unity/Assets/Amherst/Handling.cs": "0d711b45c8ad9d29d80340113a69583164018ae74ba7e475c8b1c8dbe0450443",
+  "Unity/Assets/Amherst/Journeys.cs": "9a9e56b1b9de078387a961b58b305c29a6fcd8c4eb53b3a81958dbb2a81f8055",
+  "Unity/Assets/Amherst/Menus.cs": "811ab522919dff1c367976d490bf9f217ec0820968d42ffee3146ba6845288fa",
+  "Unity/Assets/Amherst/PondSkips.cs": "607885a40dfdc8706efca51c5c3495082a27ec71fc24c02e5c837d4aff40eb1d",
+  "Unity/Assets/Amherst/Roadster.cs": "430739a31dc49e593cc0411b4ecf3c3e1a7ce12b496098309ca814f08e67208b",
+  "Unity/Assets/Amherst/SchoolBand.cs": "106b172f592e6eda0fae0905a697186598da9ca01ef7274ad501a726318d1d73",
+  "Unity/Assets/Amherst/SchoolBand.cs.meta": "b4c1af8e8e331985a5f7e0d416ced77faa8be099fd233bdc6200dbd0e9b9a543",
+  "Unity/Assets/Amherst/SkipGesture.cs": "cd12847e77f9c44f2a86eda5326be30d76016aceffba89e4909b78dc503524fa",
+  "Unity/Assets/Amherst/SkipGesture.cs.meta": "efe3b6992702fbf88a688830a7681c3dc4c79d7a41ca46e9107dc6d5811c3285",
+  "Unity/Assets/Amherst/Skyline.cs": "6988b58879691868319723728593536d2a2a989c363cfff8aab1543176644fa1",
+  "Unity/Assets/Amherst/Traffic.cs": "e256f0e86b02a5c4d42450b0d2f12265c996786952db783de14914640cf5913a",
+  "Unity/Assets/Amherst/TrafficCheck.cs": "015efe1e859ea70965303da01cb4469736c15909802573f206c0d4fb5b7b0da9",
+  "Unity/Assets/Amherst/Travelers.cs": "e41c436d4cd2bf66e545c93480787bab791568df2006806ccad25c9556cf75b7"
+}

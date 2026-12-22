@@ -1,0 +1,355 @@
+{
+  "frame": "World metres east, south. Local axis along the crossing toward the school, transverse positive toward the south.",
+  "centerXZ": [
+    41.040823,
+    307.58743
+  ],
+  "tangent": [
+    0.9973461023,
+    0.0728062655
+  ],
+  "normal": [
+    -0.0728062655,
+    0.9973461023
+  ],
+  "widthM": 2.4384,
+  "lengthM": 8.5344,
+  "outerEdgesXZ": [
+    [
+      [
+        36.873713,
+        306.060787
+      ],
+      [
+        36.696182,
+        308.492716
+      ]
+    ],
+    [
+      [
+        45.385463,
+        306.682145
+      ],
+      [
+        45.207933,
+        309.114073
+      ]
+    ]
+  ],
+  "railWidthM": 0.3048,
+  "barWidthM": 0.6096,
+  "pitchM": 1.2192,
+  "barCentersXZ": [
+    [
+      37.39293,
+      307.321134
+    ],
+    [
+      38.608894,
+      307.409899
+    ],
+    [
+      39.824858,
+      307.498665
+    ],
+    [
+      41.040823,
+      307.58743
+    ],
+    [
+      42.256787,
+      307.676195
+    ],
+    [
+      43.472751,
+      307.764961
+    ],
+    [
+      44.688716,
+      307.853726
+    ]
+  ],
+  "paintAreaM2": 13.006426,
+  "railsThenBarsXZ": [
+    [
+      [
+        36.873713,
+        306.060787
+      ],
+      [
+        45.385463,
+        306.682145
+      ],
+      [
+        45.363272,
+        306.986136
+      ],
+      [
+        36.851521,
+        306.364778
+      ]
+    ],
+    [
+      [
+        36.718373,
+        308.188724
+      ],
+      [
+        45.230124,
+        308.810082
+      ],
+      [
+        45.207933,
+        309.114073
+      ],
+      [
+        36.696182,
+        308.492716
+      ]
+    ],
+    [
+      [
+        37.155513,
+        306.386969
+      ],
+      [
+        37.763495,
+        306.431352
+      ],
+      [
+        37.630347,
+        308.255298
+      ],
+      [
+        37.022364,
+        308.210916
+      ]
+    ],
+    [
+      [
+        38.371477,
+        306.475735
+      ],
+      [
+        38.979459,
+        306.520117
+      ],
+      [
+        38.846311,
+        308.344064
+      ],
+      [
+        38.238329,
+        308.299681
+      ]
+    ],
+    [
+      [
+        39.587441,
+        306.5645
+      ],
+      [
+        40.195423,
+        306.608883
+      ],
+      [
+        40.062275,
+        308.432829
+      ],
+      [
+        39.454293,
+        308.388447
+      ]
+    ],
+    [
+      [
+        40.803406,
+        306.653265
+      ],
+      [
+        41.411388,
+        306.697648
+      ],
+      [
+        41.27824,
+        308.521595
+      ],
+      [
+        40.670258,
+        308.477212
+      ]
+    ],
+    [
+      [
+        42.01937,
+        306.742031
+      ],
+      [
+        42.627352,
+        306.786414
+      ],
+      [
+        42.494204,
+        308.61036
+      ],
+      [
+        41.886222,
+        308.565977
+      ]
+    ],
+    [
+      [
+        43.235334,
+        306.830796
+      ],
+      [
+        43.843317,
+        306.875179
+      ],
+      [
+        43.710168,
+        308.699125
+      ],
+      [
+        43.102186,
+        308.654743
+      ]
+    ],
+    [
+      [
+        44.451299,
+        306.919562
+      ],
+      [
+        45.059281,
+        306.963944
+      ],
+      [
+        44.926133,
+        308.787891
+      ],
+      [
+        44.318151,
+        308.743508
+      ]
+    ]
+  ],
+  "joins": {
+    "westSidewalk": 7437,
+    "eastSidewalk": 7330,
+    "historicalRails": [
+      {
+        "id": 19584,
+        "lineXZ": [
+          [
+            49.644003,
+            308.675816
+          ],
+          [
+            40.483879,
+            308.993512
+          ],
+          [
+            36.424783,
+            309.092305
+          ]
+        ]
+      },
+      {
+        "id": 19585,
+        "lineXZ": [
+          [
+            52.8113,
+            306.52636
+          ],
+          [
+            41.510427,
+            306.656173
+          ],
+          [
+            36.659158,
+            306.615767
+          ]
+        ]
+      }
+    ],
+    "retainedEastTipXZ": [
+      [
+        47.95,
+        306.955
+      ],
+      [
+        48.3,
+        309.19
+      ]
+    ],
+    "terminalToHistoricalWestM": 0.187792,
+    "terminalToHistoricalEastM": 4.416223,
+    "note": "The old rails meet 7437 and 7330 at their ends. Their span predates the crossing redesign. Retain the eastern service path, outside the unverified approach."
+  },
+  "measurement": {
+    "image": "https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery",
+    "reference": "scripts/field/survey.mjs --probe",
+    "tilesSHA256": {
+      "156536-193863": "66927aa37ace7b33dbfd31cca2785859daba0a2f6a5fc32a4e60a5545e66d9a4",
+      "156537-193863": "e68a547a6e4dfe637352fe697d3d63084bf0225414814c23a85ddb226473c162"
+    },
+    "probeOriginXZ": [
+      41.35,
+      307.55
+    ],
+    "axisSlope": 0.073,
+    "sevenPeakOffsetsM": [
+      -4.03,
+      -2.71,
+      -1.6,
+      -0.31,
+      1.04,
+      2.13,
+      3.33
+    ],
+    "transverseProbeCount": 17,
+    "medianRailSeparationM": 1.98,
+    "medianTransverseCenterM": 0.07,
+    "referenceCenterXZ": [
+      41.35,
+      307.61
+    ],
+    "peakResidualsM": [
+      -0.0624,
+      0.0384,
+      -0.0708,
+      0.0,
+      0.1308,
+      0.0016,
+      -0.0176
+    ],
+    "caution": "The 2025 raster supports seven bars, a rail pair and two lighter end pads. End pads are distinct from the seven bars. Width and pitch use the 2011 drawings. Local absolute position is approximate."
+  },
+  "drawing": {
+    "source": "https://www.amherstma.gov/DocumentCenter/View/4985#page=12",
+    "sha256": "84615a6350690216d0e0344c9b576996753511a7689a5b4ddb4a492cabdac9dd",
+    "sheets": "9 grading, 12 seven bars at Wildwood, 16 paint and speed table detail, 18 ramp rows 7 and 8.",
+    "station": "Wildwood Driveway 33+64",
+    "westRamp8": {
+      "offsetFt": 15,
+      "openingFt": 7,
+      "transitionFt": 6.9
+    },
+    "eastRamp7": {
+      "offsetFt": 13,
+      "openingFt": 7.1,
+      "transitionFt": 6.5
+    },
+    "proposedRiseM": 0.0762,
+    "limits": "Plan only. Do not infer actual signed grades, current condition, tactile details or legal compliance. A raised table would need independent draping of all terrain and contacts."
+  },
+  "historical": {
+    "dataset": "2009 TOA09 land base, Town of Amherst, University of Massachusetts Amherst and Infotech Enterprises Ltd.",
+    "url": "https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "dbdfffcfd5fcc1ce58caefc97fc2507ff32768a7c45d53a5861395543f1a68ff",
+    "changes": "Subset reprojected EPSG:2249 to WGS84, east/south project metres, then local Wildwood axes. Coordinates rounded to 5 decimal places for numerical stability, not physical accuracy."
+  },
+  "uncertainty": "Local positions uncertain at roughly 0.5 to 1 metre. Decimal precision supports geometric joins. Roadway lighting, game lifts and contact geometry are not survey evidence."
+}

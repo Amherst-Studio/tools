@@ -1,0 +1,66 @@
+{
+ "source": "Town of Amherst TOA09 INFRA 3890 and FENCE 1848 in east and south metres. CC BY 4.0 Town of Amherst, University of Massachusetts Amherst and Infotech Enterprises Ltd. Two approximate crowns interpreted from spring 2025 MassGIS aerial. Hardware appearance, foliage, sizes and continued existence of the 2009 fence are uncertain.",
+ "features": [
+  {
+   "layer": "INFRA",
+   "id": 3890,
+   "kind": "LIGHT",
+   "geom": {
+    "type": "Point",
+    "coordinates": [
+     167.5442,
+     -472.6341
+    ]
+   },
+   "swalkDistance": 0.5866,
+   "parkingDistance": 2.6878,
+   "buildingDistance": 9.1888
+  },
+  {
+   "layer": "FENCE",
+   "id": 1848,
+   "kind": "FENCE",
+   "geom": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      144.7303,
+      -477.8711
+     ],
+     [
+      148.4713,
+      -477.1973
+     ]
+    ]
+   }
+  }
+ ],
+ "crowns": [
+  {
+   "center": [
+    151.941,
+    -455.177
+   ],
+   "kind": 0,
+   "scale": [
+    0.16,
+    0.114,
+    0.216
+   ],
+   "yaw": 0.153719185
+  },
+  {
+   "center": [
+    150.619,
+    -447.176
+   ],
+   "kind": 2,
+   "scale": [
+    0.147,
+    0.111,
+    0.129
+   ],
+   "yaw": 0.153719185
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+--- a/Unity/Assets/Amherst/WorldData.cs
++++ b/Unity/Assets/Amherst/WorldData.cs
+@@ -375,7 +375,11 @@
+                         // 4571 has nine surveyed changes of wall direction.
+                         bool east=cell.x==4&&cell.y==-8&&outline.Length==9&&
+                             Mathf.Abs(center.x-706.54404f)<.002f&&Mathf.Abs(center.y+1015.92849f)<.002f;
+-                        tile.houses.Add(new Footprint{center=center,radiusAware=court||grove||whitney||junction||ridge||east,
++                        // 4591 has a recessed service stair at the back. Preserve
++                        // its walkable recess and apply the player radius to the wall.
++                        bool bend=cell.x==5&&cell.y==-8&&outline.Length==22&&
++                            Mathf.Abs(center.x-725.79048f)<.002f&&Mathf.Abs(center.y+1126.45399f)<.002f;
++                        tile.houses.Add(new Footprint{center=center,radiusAware=court||grove||whitney||junction||ridge||east||bend,
+                             half=new Vector2((float)item[2],(float)item[3])*.5f,cos=Mathf.Cos((float)item[4]),
+                             sin=Mathf.Sin((float)item[4]),poly=outline});
+                     }

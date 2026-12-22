@@ -1,0 +1,47 @@
+[
+  {
+    "root": "output/drive-before-3515",
+    "csv": "scripts/exit-court/3515.csv",
+    "cameraHash": "559eeb2c31df86b5617e54bb0baf85814eb611837d9fe0714cb16f2be711463f",
+    "shots": {
+      "exit-walk": "ab75c692261255f0d84996945d2e42d94f2268f0a020b036c6c984e6bed7376e",
+      "from-3528": "ba92686f794386b1acc59f6f45132cd7b43e2fabd4d54d621b31b790fbc09bd1",
+      "exit-doors": "3c9244dc1c7f34e240fe93cc990c7299d93689a3a3f3c9068b495312c247c68a",
+      "door-3321": "d40b5a4594f3324ce8ee94518aa17ba4500d87716ad13818e1ee9ac27f5e7ae7",
+      "door-3322": "a3892c7dabaaf3b901ddc1bc1cf282220b2e068e58fd20a46a2c7f831314f50b",
+      "door-3255": "6a82dadc52082955cec3be36267c43e55a9281bf53f7e3ddb7e14b0f47869913",
+      "cross-entry": "98575daf902239e28e045db8a27a160cdfa0b2e84a1fe5f80e3b6a0a0da57835",
+      "cross-tie": "dbf3ce5db41e80724a9ccaad83e8dc278fb5a4c9ae4bb2f56d399a959dcfdfc7",
+      "exit-pad": "cfbbb720639eeefa2ede7e02c8b1daa57106187e37c8c9b9bd14b24a3d9081e0",
+      "exit-rear": "aae049f08ce9780a9f83553953e7d8a2ccd349c8e50d69135ac280c2abd7005a",
+      "deck-3835": "87e8a899b3e294f7b45d9ab3ac4be9ceb6b66c604570e0977e9adc68abc37b24",
+      "deck-3833": "19c7d6c3ce80697c7da2127e6a12eafb90ace17e3d3e1df73bf5be16bd3e71b6",
+      "deck-3831": "ea3f44d4669bc9255067ab03601946b9c8c622d9442a33221029783199cf1751",
+      "deck-3828": "9984b171a4f16011007d669a51712b20dbc306a8aa0c728eb91c668d974b7605",
+      "deck-3824": "772786b5aea220eb017be6c012be0b5ed163174d698342177dcd5693d340716b",
+      "deck-3820": "17e5382ae99836c43014cdfd337f76931a9b44778857a2ae4b8ddc26aecbb373",
+      "boundary-w": "f9afe0a792c690bdebb8f5d2534a9856082b4fcd0e3ee90039bd49249cad1cdc",
+      "register-w": "e3561ac91c603e46eef6d5c8817fd490bfecf96d03500276bc70da7ab7ad6206",
+      "boundary-e": "d9592fec31b1368bbfb65d91b4c36ac549b6043d71114fcec8763b9cc921f677",
+      "register-e": "b1276d7a994920a731e2d543bd158370e80c120b07e24733953920edfe56df94",
+      "exit-plan": "02b490f618f96ddb93bc8af065144b3d042b317163eefeeeb04f9514a9a3435b",
+      "exit-roof": "711d605926685e8f4e6e84385e07947dad5f6efcf96d23feb855462badafb2c7",
+      "roof-bc": "004f1ef4353c7f443fd9180cdd3d5cb0610f4503a0dc0e68ed76a41e0161cec2",
+      "roof-cd": "9e0531c6630a19ad87c9257911f8fe8d67b448875cc8f51b2a737dbaa2bde604",
+      "exit-near": "56b570a70a225fce46bc03c6aa01bbe0151615bbdb7ef8096dee210eed81ce88",
+      "exit-far": "e4d22dc4643d4754aef893d859f0bc670bf5418298899e6f30670600c14c5600",
+      "exit-return": "568628a0fa92de1b43e8dee9deef9c4c294846bec390fcbb35c38b9590174a97"
+    }
+  },
+  {
+    "root": "output/drive-before-extra",
+    "csv": "scripts/exit-court/3515-extra.csv",
+    "cameraHash": "c79cb96ecceb793a8343aeba65bca939dce8b8918a2a3272cb6d30d53ff3ad68",
+    "shots": {
+      "roof-cd-east": "da5160e1d5456843c601c8e8c860a0db880ee5394b8b4f6148bb28a8fc03e033",
+      "deck-3828-angle": "2d7679f540b3142ba9b49d3f877f5c97ddb77f46ec02e02e3b6f9d0b5d1086bb",
+      "deck-3828-path": "9af83ff47e2bf69f8a9fea087c81914425533fe01d7efd08670236d5f79b9014",
+      "roof-bc-east": "855c4464688a6a1f47471bdc037678033681ce3af83f1a218043a27f59df323b"
+    }
+  }
+]

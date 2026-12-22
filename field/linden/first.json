@@ -1,0 +1,22 @@
+{
+  "Unity/Assets/Amherst/CarSurfaces.cs": "0c7f2a95db991833e002a3bb120d3435943aa859f8697281c13b6748b518b8b0",
+  "Unity/Assets/Amherst/CarSurfaces.cs.meta": "e7e4d04c3c28a8c4d49e9e838a4a1c529d9c911d1ee447abb315a8047390ab59",
+  "Unity/Assets/Amherst/CastCheck.cs": "f03f5194a2153809e545c1e4ece96f123aeb5ae577ffdd4b9263803a13903b0d",
+  "Unity/Assets/Amherst/Dashboard.cs": "2f2a26d17cd0b588b9dc9298ecd7d2486b8a39204960a6c1d069278a514e3468",
+  "Unity/Assets/Amherst/GablesGarden.cs": "6ed9a1928335e3f5d070c36a8808e26f4be6761c8f9d90fe2e938d3d87c2405d",
+  "Unity/Assets/Amherst/Handling.cs": "723cf9cc3138e2732eed44468fd7d7d7113683464e09fcd1337d2b73a584a34b",
+  "Unity/Assets/Amherst/HawthornSole.cs": "8e87fe87536eaf569a0b8bc0e0df76db12c788e508687b95669576d3f78156ba",
+  "Unity/Assets/Amherst/HawthornSole.cs.meta": "932551ce0e419fccf53c1b3bf3ed3df4bffd1d433571ee07e4579df1db70c06a",
+  "Unity/Assets/Amherst/HawthornWalk.cs": "b56babe6ccfa81e51e5cf9f6107ba87c3639961552220a9e33c258ed555f3626",
+  "Unity/Assets/Amherst/Journeys.cs": "a232ef18a9c9b72fb30f97665899e6e1d662b5fcbdad846546f37b9a9cbac043",
+  "Unity/Assets/Amherst/Menus.cs": "03ae565620e95da11e8bf8b1c323111020eba7b24ddd45d10fdf3b147ac2c378",
+  "Unity/Assets/Amherst/MotorPool.cs": "4179db5052ff8413a48b2084e59d102babbdbad1e835a348de66d08466664d23",
+  "Unity/Assets/Amherst/PlayCheck.cs": "8474bd493fef6bd9f2ddb077678b6b43f62418135ca2955c1524bc31dd5cb300",
+  "Unity/Assets/Amherst/PondSkips.cs": "df1e80191b3acb2a99d07e2f63e530cf6f4f67ff4fb76c5395c1f2b5fa13ec68",
+  "Unity/Assets/Amherst/PondSkips.cs.meta": "421da12afb4399729f66de46e6cac627fae0d22e78b7ce1ce8a346fd7a5c4672",
+  "Unity/Assets/Amherst/Roadster.cs": "ce739bfb152d9b0b8dbc381afcb69697a260fa202d6f1b48761544de0df10dcb",
+  "Unity/Assets/Amherst/Traffic.cs": "457aedfefa250105e52f5adc215359bbbd81fde47c138e2d89ad1a1a7d208f83",
+  "Unity/Assets/Amherst/TrafficCheck.cs": "bf38ff17fe55539e25e19d867bd8155b20d278408e4c36b37071527c7bbe2019",
+  "Unity/Assets/Amherst/TrafficCheck.cs.meta": "bdf0dd0dca4eb94f621aa6645528c8704b34c8ceb78acab7a408c5752b3f0c5d",
+  "Unity/Assets/Amherst/Travelers.cs": "cae1a74997c2e24a2c40286056cc0046930672a4c9ec6d2bfc6342ca2115553e"
+}

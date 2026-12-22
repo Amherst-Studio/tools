@@ -1,0 +1,33 @@
+--- a/scripts/field/bend/house.mjs
++++ b/scripts/field/bend/house.mjs
+@@ -61,18 +61,21 @@
+  }
+ }
+ function roof(m,detail){
+- // The roof pitch runs down V except on the cross gables. Keep courses
+- // level across both slopes and continuous through each concealed lap.
++ // Sample the slate courses only. The bright end cap on the atlas
++ // should not tile across a roof. Keep one scale on each connected
++ // slope pair, including concealed aprons and the shared step.
++ const sheets=[...Object.values(sections),...tucks]
+  function uv(key){
+-   const [a,b]=plane[key],cross=!!a
++   const [a,b]=plane[key],cross=!!a,axis=cross?0:2
+    const stem=key.split('.')[0],fold=edges.find(e=>e.kind==='ridge'&&e.face.split('.')[0]===stem)
+-   const origin=fold?fold.start[cross?0:2]:0
+-   // The lower projection shares the exact same left pitch as the tall
+-   // gable. Take its texture phase across the seam, then over the ridge.
+-   const phase=stem==='step'?uv('mainCross.left')(fold.start)[1]:0
+-   return ([u,,v])=>[(cross?-v:u)/5.68,phase+((cross?u:v)-origin)*Math.hypot(1,a||b)/6.42]
++   const high=fold?.start??sheets.filter(p=>p.plane===key).flatMap(p=>p.positions).reduce((l,r)=>l[1]>=r[1]?l:r)
++   // Longest measured rake divided by the 0.87 usable atlas height,
++   // rounded up. Shorter roofs retain the original 6.42 m scale.
++   const span=({main:8.56,garage:8.10,garageCross:6.71})[stem]??6.42
++   const phase=stem==='step'?uv('mainCross.left')(fold.start)[1]:.9
++   return p=>[(cross?-p[2]:p[0])/5.68,phase-Math.abs(p[axis]-high[axis])*Math.hypot(1,a||b)/span]
+  }
+- for(const p of [...Object.values(sections),...tucks]){
++ for(const p of sheets){
+    const map=uv(p.plane)
+    for(const indices of p.triangles){
+      const face=indices.map(i=>p.positions[i])

@@ -1,0 +1,14 @@
+{
+ "site":"Wildwood west drive, approach to station 33+64",
+ "frame":"Meters east, south in the local map. Each row is south, west edge, east edge. Null retains the mouth of the bus loop or side street.",
+ "sources":["../../../src/wildwood-drive-registration.json","target.json","../../wildwood/walk-west.json"],
+ "limits":"Registered 2009 edges, 2015 lidar intensity transitions and the spring 2025 seven-bar opening. The south bend follows the 2009 west curb, fitted to 2015 ground intensity and checked against 2025 imagery. Edge position, tie lengths and verge material are approximate. The grid samples at 0.5 m spacing.",
+ "rows":[
+  [288,39,null], [292.4,38.04,null], [300,37.32,null],
+  [302.5,37.10,55.5], [303,37.05,51.5], [305,36.96,47.8],
+  [306.1,36.87,45.88], [306.68,36.83,45.39],
+  [308.49,36.69,45.25],[309.12,36.52,45.21],[310,36.20,45.05],
+  [314,35.8,44.89],[320,35.4,44.30],[322.9,35.63,44.77],[326,37.0,46.3],
+  [328,38.01,null],[330,39.23,null],[332,40.35,null],[333,40.85,null],[335,41.50,null]
+ ]
+}

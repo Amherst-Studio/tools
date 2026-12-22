@@ -1,0 +1,12 @@
+--- a/Unity/Assets/Amherst/PlayCheck.cs
++++ b/Unity/Assets/Amherst/PlayCheck.cs
+@@ -1107,6 +1107,9 @@
+             if(Array.IndexOf(Environment.GetCommandLineArgs(),"-ridgeWalk")>=0){
+                 yield return RidgeWalk();Application.Quit();yield break;
+             }
++            if(Array.IndexOf(Environment.GetCommandLineArgs(),"-hawthornWalk")>=0){
++                yield return HawthornWalk();Application.Quit();yield break;
++            }
+             if(Array.IndexOf(Environment.GetCommandLineArgs(),"-strollWalk")>=0){
+                 yield return StrollWalk();Application.Quit();yield break;
+             }

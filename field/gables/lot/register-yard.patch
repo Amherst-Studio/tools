@@ -1,0 +1,156 @@
+--- a/scripts/loop-sites.mjs
++++ b/scripts/loop-sites.mjs
+@@ -1,5 +1,7 @@
++import {record as bend,solids4591} from './field/bend/house.mjs'
+ // Fitted driveway polygons and guide curves for vehicles and door walks.
+ // Geometry is clipped from Amherst's 2009 landbase in loopfront.py.
++import {guide4591,grain4591,lot4591} from './field/bend/entry.mjs'
+ import {guide4571,grain4571} from './field/east/house.mjs'
+ import home from '../src/cherry-home.json' with {type:'json'}
+ import survey from '../src/loopfront.json' with {type:'json'}
+@@ -32,12 +34,15 @@
+  return {...source,grain:prepareSurface(source),ring:[a,t,d,...rest],triangles:[...source.triangles,...tie]}
+ }
+ function makeDrive(h){
+- const surface=apron(h,survey[h.x]),{u,v,width,side}=surface,wing=h.parts[1]
++ const surface=h.townStructure===4591?lot4591:apron(h,survey[h.x]),{u,v,width,side}=surface,wing=h.parts[1]
+  for(const shape of [surface,surface.walk].filter(Boolean)){
+    prepareSurface(shape)
+  }
+  if(h.townStructure===4571)surface.grain=grain4571()
+- const wall=h.townStructure===4571?guide4571:d=>side===3?h.world(-v-d,u):h.world(u,v+d)
++ // For 1090 only the landcover margin uses the previous perimeter.
++ // Chips, verge grass and repairs belong to the actual refitted paving.
++ if(h.townStructure===4591)surface.landcover=grain4591()
++ const wall=h.townStructure===4591?guide4591:h.townStructure===4571?guide4571:d=>side===3?h.world(-v-d,u):h.world(u,v+d)
+  let path=[wall(-.18),wall(2.51),...paths[h.x]]
+  for(let k=0;k<3;k++){
+   const smooth=[path[0]]
+@@ -78,7 +83,12 @@
+ }
+ export const loopSites=new Map(),loopCells=new Set()
+ for(const [i,record] of data.homes.entries()){
+- const h=plot({...record,id:80+i,loop:true,hip:record.x===616.1})
++ const owner=record.record===bend.record
++ const h=plot({...record,...(owner?{townStructure:bend.townStructure,yaw:bend.yaw,outline:bend.outline,worldRing:bend.worldRing}:{}),id:80+i,loop:true,hip:record.x===616.1})
++ if(owner){
++   if(h.id!==87||h.x!==bend.x||h.z!==bend.z||h.base!==bend.base)throw Error('4591 house registry')
++   h.rects=solids4591()
++ }
+  h.drive=makeDrive(h)
+  loopSites.set([h.x,h.z].join(),h)
+  loopCells.add([Math.floor(h.x/144),Math.floor(h.z/144)].join())
+@@ -89,7 +99,7 @@
+   if(Math.abs(x-h.x)>45||Math.abs(z-h.z)>48)continue
+   // Keep the original RGB turf at the 5 m planting margin of 1078.
+   // CurbMargins, collision and visible paving use the surveyed revision.
+-  const ground=h.townStructure===4571?h.drive.surface.grain:h.drive.surface
++  const ground=h.townStructure===4571?h.drive.surface.grain:(h.drive.surface.landcover||h.drive.surface)
+   if(Math.hypot(x-h.x,z-h.z)<14||driveGap(ground,x,z)<5)return true
+  }
+  return false
+--- a/scripts/door-yard.mjs
++++ b/scripts/door-yard.mjs
+@@ -192,7 +192,10 @@
+  const {world,drive,parts,yaw}=h
+  // Foundation shadow, road apron and the slight depression where grass
+  // meets asphalt. RGB channels carry contact, bare soil and yard character.
+- for(const [l,t,r,b] of parts){
++ // The old two-box shadow extended into the yard at the garage.
++ // Stamp only the surveyed perimeter, closing the edge from 21 to 0.
++ if(h.townStructure===4591)stamp([...h.worldRing,h.worldRing[0]],.73,255,110,40,1.89)
++ else for(const [l,t,r,b] of parts){
+    const ring=[[l,t],[r,t],[r,b],[l,b],[l,t]].map(p=>world(...p))
+    stamp(ring,.73,255,110,40,1.89)
+  }
+@@ -222,7 +225,7 @@
+      if(curbGap(x,z)<.52||sidewalk(x,z,.17)||driveGap(grain,x,z)<.02||
+         walk&&driveGap(walk,x,z)<.08)continue
+      let X=x,Z=z
+-     if(!east&&grain!==drive.surface){
++     if(drive.surface.id===1077&&grain!==drive.surface){
+         const gap=driveGap(drive.surface,x,z)
+         if(gap<.23&&gap<driveGap(grain,x,z)-.001){
+           const [u]=h.local(x,z)
+--- a/scripts/hillside.mjs
++++ b/scripts/hillside.mjs
+@@ -1,3 +1,7 @@
++import {record as bendRecord,home4591} from './field/bend/house.mjs'
++import {sash as bendSash} from './field/bend/sash.mjs'
++import {approach4591,entry4591,frontage4591} from './field/bend/entry.mjs'
++import {bendHedge} from './field/bend/hedge.mjs'
+ import {home4571,frontage4571,entry4571,record as eastRecord,openings as eastOpenings} from './field/east/house.mjs'
+ import {trim4571} from './field/east/trim.mjs'
+ import {eastHedge} from './field/east/garden.mjs'
+@@ -34,6 +38,15 @@
+  const rnd=random(Math.imul(2654435761,id+119)),pick=arr=>arr[Math.floor(rnd()*arr.length)]
+  const paint=h.loop?[2,10,3,1,15,11,9,0,15][id-80]:pick([1,2,3,5,6,7,9,10,11,12,13,15,15]),tile=[paint%4,3-(paint>>2)]
+  const accent=pick(shutters),wood=pick(doors),trim=pick([ivory,ivory,'#d9d5c6','#eadfc5','#dedbd0'])
++ if(h.townStructure===4591){
++   if(h.record!==bendRecord.record||id!==87||drive.surface.id!==1090||paint!==0)throw Error('4591 Cherry Lane lot')
++   if(h.resolveEntrance)return {entry:entry4591}
++   home4591(m,true)
++   bendSash(m,true)
++   approach4591(m,true)
++   frontYard(m,frontage4591(h),entry4591,rnd,accent,plantings,lot)
++   return {entry:entry4591,solid:parts,paint}
++ }
+  if(h.townStructure===4571){
+    if(h.record!==eastRecord.record||id!==86||drive.surface.id!==1078)throw Error('East Cherry lot changed')
+    if(h.resolveEntrance)return {entry:entry4571}
+@@ -624,6 +637,7 @@
+     }
+   }
+  }
++ if(h.townStructure===4591)return bendHedge(m,h,plantings,lot)
+  if(h.townStructure===4571)return eastHedge(m,h,plantings,lot)
+  // Keep front hedges as instanced plants so they can use the same fine
+  // alpha edges and contact shading as understory outside the lot.
+--- a/scripts/field/east/garden.mjs
++++ b/scripts/field/east/garden.mjs
+@@ -1,3 +1,4 @@
++import {garden4591} from '../bend/hedge.mjs'
+ import {eastFlowers} from './flowers.mjs'
+ // Cherry Lane 4571. Preserve legacy border seeds, detached beds, mailbox and
+ // all neighbouring plantings. Only the clumps on 1078 and 2427 move.
+@@ -6,6 +7,7 @@
+ import {random} from '../../../src/geo.js'
+ 
+ export function detachedGarden(h){
++ if(h.townStructure===4591)return garden4591(h)
+  if(h.townStructure!==4571)return h
+  const old=frontage4571(h)
+  return {...old,drive:{...old.drive,surface:old.drive.surface.grain}}
+--- a/scripts/orchard-garden.mjs
++++ b/scripts/orchard-garden.mjs
+@@ -7,7 +7,7 @@
+ import {plantingKit} from './bed-plants.mjs'
+ import {curbGap} from './house-sites.mjs'
+ import {sidewalk} from './path-clearance.mjs'
+-import {driveGap} from './frontage-surfaces.mjs'
++import {driveGap,prepareSurface} from './frontage-surfaces.mjs'
+ import {court} from './orchard-court.mjs'
+ 
+ export function yardKit(m,sites,lots,stamp){
+@@ -124,6 +124,7 @@
+       callback(j*w+i,(i-a)/4,(j-b)/4)
+  }
+  for(const h of sites.values()){
++   const wall=h.townStructure===4591?prepareSurface({ring:h.worldRing}):null
+    const mowing=detachedGarden(h).yaw, c=Math.cos(mowing),s=Math.sin(mowing)
+    const offset=[-.029,.063,-.038,-.078,.08,.023,-.062,.03,-.053][h.id-80]
+    const axis=h.id%2?.39:-.18
+@@ -135,6 +136,13 @@
+       const line=Math.cos((u+v*axis+.09*Math.sin(v*.25)+.078*Math.sin(u*.83))*(2.53+.14*(h.id%4)))
+       turf[i]+=a*(offset+Math.tanh(1.7*line)*.065)
+       weight[i]+=a
++      // Keep lawn stripes on the established heading. Only the contact
++      // shadow follows the 22 wall vertices and measured setbacks.
++      if(wall){
++         const k=Math.max(0,driveGap(wall,h.x+x,h.z+z))
++         if(k<4.5)shade[i]=Math.max(shade[i],.708*Math.exp(-k*.83))
++         return
++      }
+       const [su,sv]=h.townStructure===4571?h.local(h.x+x,h.z+z):[u,v]
+       for(let [l,t,r,b] of h.parts){
+          const k=Math.hypot(Math.max(l-su,0,su-r),Math.max(t-sv,0,sv-b))

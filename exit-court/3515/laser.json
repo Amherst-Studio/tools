@@ -1,0 +1,79 @@
+{
+ "project": "USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018",
+ "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/",
+ "blocks": [
+  [
+   "0-0-0-0.laz",
+   31932,
+   "43ce6ff11279e630c2d32c594f88742095af23eb4e0ddf505e0fcf5606c39b79",
+   0
+  ],
+  [
+   "1-1-1-0.laz",
+   37688,
+   "b56832872800693bf4cb3fe27ec8a3a228d97ee18214eb0a5d17af3dae7c77f8",
+   0
+  ],
+  [
+   "2-2-2-1.laz",
+   80755,
+   "02ec00cfa347e6b80db613ccfec14b719ad302baff34e32e20a62aee35f4dfdd",
+   1
+  ],
+  [
+   "3-5-4-3.laz",
+   73847,
+   "7f1dc508aa9cead4a7441b92561ba316db4cb1b8ce3b589095b27a936da7404b",
+   0
+  ],
+  [
+   "4-11-8-7.laz",
+   108937,
+   "1a9fc9110cfbd5f302571628c1aa13b2002b29ba0a81b7831c4263cc358b5be3",
+   0
+  ],
+  [
+   "5-22-16-15.laz",
+   141408,
+   "e41b65f2b2b1b849a673d2bf83f23588b3294fda1b23c6986f91c4a8c4670972",
+   7
+  ],
+  [
+   "6-45-33-31.laz",
+   211091,
+   "80927c0effa462b3b6bd11db2035cb4379780ee70de1de6f7fb77ba8532e6612",
+   46
+  ],
+  [
+   "7-90-66-63.laz",
+   296543,
+   "0187f932c3610f9a9f8f94879669893ed59afac50b624c86a01149acef6d1a10",
+   176
+  ],
+  [
+   "8-181-133-127.laz",
+   315180,
+   "6fbb76e7aaf496235e0df33d5f9e5a631fbac719e1ace415fdc78736629b4a56",
+   643
+  ],
+  [
+   "9-362-266-254.laz",
+   177749,
+   "85f2a2009a52b7b81d384c4eb87060c6ec963a523eefec303d3233b6fb929e2d",
+   5
+  ],
+  [
+   "9-362-267-254.laz",
+   146929,
+   "b484c1159cdf4bca18dc810549864f841b2f90ba78212b907fcd5d1e0fe57adc",
+   1700
+  ]
+ ],
+ "points": 2578,
+ "bounds": [
+  124,
+  -432,
+  163,
+  -379
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id":"MA-606229/33+64",
+ "source":"https://www.amherstma.gov/DocumentCenter/View/4985#page=16",
+ "designYear":2011,
+ "surfaceSurvey":"USGS 2015 QL1 ground returns",
+ "paintRegistration":"MassGIS spring 2025, see target.json",
+ "nominalRiseM":0.0762,
+ "nominalCrestM":3.048,
+ "nominalRampM":1.8288,
+ "limits":"A historical profile registered to newer paint. The shared 3 m terrain grid approximates this as a 3 m crest with gentler 3 m transitions. Width extends across the tire tracks, blending out beneath the two sidewalk approaches.",
+ "vertexFields":["eastM","southM","existingGridM","addedMm"],
+ "vertices":[
+  [36,306,5.771,76],[39,306,5.765,76],[42,306,5.752,76],[45,306,5.712,76],[48,306,5.620,52],
+  [36,309,5.708,76],[39,309,5.7055,76],[42,309,5.701,76],[45,309,5.679,76],[48,309,5.612,52]
+ ]
+}

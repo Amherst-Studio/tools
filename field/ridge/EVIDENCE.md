@@ -1,0 +1,30 @@
+# Cherry Lane 116928_906223, lot 63
+
+This memo records the measurements against the Hearth baseline before the rebuild. “Current” and “old” below refer to that baseline. [setback.json](setback.json) contains the original measurements. At the existing origin (485.9, −1345.3), the house frontage has heading 1.304207 rad. This corrects a 5.023° discrepancy. The centerline endpoint at (478.573, −1340.472) belongs at the broad flat face before the angled bay, 11.30 m from the current step.
+
+## Why the walk disappears
+
+The five current rectangles bury 14.577 m² of the 43.415 m² walk and block 5.217 m of its 19.052 m centerline. Their endpoint penetration is 2.231 m. The packed and source measurements agree. Of 64 laser returns over the disagreement, 42 are ground class and 52 are below 1 m above site datum. All 12 higher samples are within 198 mm of the 2009 outline, consistent with eaves.
+
+The formerly straight front has three distinct depths. In the new frame, +v faces Cherry. The garage flank reaches v=4.850, the entrance eave reaches v=8.340 from u=−0.708 to 5.915 and the angled bay reaches v=10.975 only between u=7.457 and 10.632. Use all historic corners, including the rear extension, for the shell envelope. The measured centerline ends at u=2.727 on the entrance frontage. The outline intersects the walk by 1.34 cm² and clears its centerline entirely. Rotating the same rectangular masses would still erase the recess.
+
+## Proposed work in the next release
+
+1. Preserve site 63, the origin, datum and 3,−10 tile. Rebuild near and distant masses from BLDG 4623. Use independent ground-floor collision, preserving both angled projections and the entrance opening. Low laser returns extend under the front eave. The footprint alone does not locate a closed door. Keep the rear deck 6032, stairs 7761 and 7764 and retaining wall 1014 as separate contacts.
+2. Use the house end of PWALK centerline 2893 for the entrance axis. The nearest-point fallback in scripts/valley-lots.py lines 164–165 selected the driveway corner after a polygon overlap. Update entry selection and step verification in scripts/hillside.mjs together. Restore PWALK 2047 and evaluate the first riser near (478.227, −1340.372), 36 cm outward along the centerline. Median low hits from approach inward are +0.380, +0.570, +0.695 and +0.815 m over site datum, with counts 13, 2, 8 and 6. Use relative rises against the actual walk grade. The rise succession supports a landing but cannot establish exact tread counts, widths, column spacing or door depth.
+3. Retain drive 989 at the curb. The old garage clipped a 7.194 m² wedge from this driveway. Restore only plan.garage.restoreOnly from the original polygon. An estimated 4.90 m opening preserving the old door center projected onto the new side wall has all 4.90 m of its +23 cm sill test unsupported today. With this wedge the entire line is covered. Opening width and placement are design assumptions. Verify near ground materials, masks and collisions against the same contact polygon. The house-site rectangle builder in scripts/house-sites.mjs will need an explicit footprint for the two bays.
+4. Fit separate crossing gables and shallow projections. y = slope × local coordinate + intercept. Ridges meet their own fitted planes at v=−1.370 and +8.362 m in the garage and u=5.775 and +10.411 m for the larger gable. Two visible shallower runs on the garage are consistent with dormers. The front bay slopes by −0.220 per metre in v. Its low roof should remain distinct from the tall main roof. Fitted windows are samples, not authoritative polygon cuts. Every fifth 50 cm band along the slope was withheld during robust least squares. Held-out median errors are 25–63 mm on primary planes. The south face has a 2.46 m 90th percentile error. Check raised features and transitions independently before implementing an uninterrupted pitch there.
+5. Recheck the release geometry, door access, player movement, grade and contacts in game. The survey-only planar test has at least 296 mm clearance to the walk boundary and 300 mm to the envelope over the centerline excluding 30 cm at each end. This allows a 240 mm radius, with no claim about stairs, foliage or an installed game. Recheck lot 63 plus other property signatures separately.
+
+## Sources and reproducibility
+
+* [2009 landbase](https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39), © Town of Amherst, University of Massachusetts Amherst and Infotech Enterprises Ltd., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). TOA09 features were projected from EPSG 2249 using scripts/amherst_2009.py. Full coordinates are for deterministic joins. Their decimal precision exceeds survey certainty.
+* USGS 3DEP 2015 LAS project named in setback.json, queried from the local orchard.npy cache as in scripts/neighborhood-survey.py. Fit class 1 last returns. Keep all classes for the disputed footprint count. Building baseline from the MassGIS state record uses 2011 imagery.
+* Commonwealth of Massachusetts, [2025 spring MassGIS imagery](https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery), [level 19 source](https://www.arcgis.com/home/item.html?id=a3bbd504c80746ac9aedc7b5ca4e0d00). Four hash-pinned tiles were sampled at native pixel centers. The entrance band v=8.80–9.24 has median brightness 44 versus 114 under the roof and 140 in front. The projecting bay reads 188 over the same interval. These support a shadowed recess. At about 22 cm per pixel, with roof parallax, seasonal shadows and source offsets, these contrasts cannot locate an exact door or justify shifting town data. No imagery included.
+
+From the game root, both commands independently reproduced the saved JSON on 15 December 2026.
+
+~~~sh
+.cache/alignment/tools/bin/python -IB scripts/field/ridge/measure.py .source-versions/hearth-release-01/src | cmp - scripts/field/ridge/setback.json
+.cache/alignment/tools/bin/python -IB scripts/field/ridge/candidate.py .source-versions/hearth-release-01/src | cmp - scripts/field/ridge/plan.json
+~~~

@@ -1,0 +1,485 @@
+{
+ "axes": {
+  "origin": [
+   155.9,
+   253.65,
+   -0.675
+  ],
+  "formula": "east=155.9+cos(a)u-sin(a)v, south=253.65+sin(a)u+cos(a)v, a=-0.675 rad. Local [u,v] meters. Unity Z=-south."
+ },
+ "controls": {
+  "plan": {
+   "source": "MassDOT 606229, Wildwood Elementary School Safe Routes to School, drawn June 2011. Proposal, not an as-built survey.",
+   "url": "https://www.amherstma.gov/DocumentCenter/View/4985#page=6",
+   "sha256": "84615a6350690216d0e0344c9b576996753511a7689a5b4ddb4a492cabdac9dd",
+   "detail": "https://www.amherstma.gov/DocumentCenter/View/4985#page=16",
+   "townPage": "https://www.amherstma.gov/1351/Wildwood-Elementary-School",
+   "interpretation": "Survey station, bearing, radius, scale and counts from plan. Pad outlines and center symbols read to about one pixel at the stated raster scale. No image or vector artwork included.",
+   "station3420FeetEN": [
+    382097.42,
+    2967708.3962
+   ],
+   "station3398_95FeetEN": [
+    382094.76619,
+    2967729.0853
+   ],
+   "curveRadiusFeet": 45,
+   "axis": "S06°05′29″W (Massachusetts mainland State Plane feet), 20 ft per inch on 36 inch wide sheet, west continuation panel.",
+   "anchorPageCrop": {
+    "cropOrigin": [
+     320,
+     1220
+    ],
+    "pageWidthPx": 3550,
+    "PC": [
+     671.7,
+     980
+    ]
+   },
+   "padPageCrop": {
+    "cropOrigin": [
+     1610,
+     3950
+    ],
+    "pageWidthPx": 10650,
+    "corners": [
+     [
+      168.5,
+      246.5
+     ],
+     [
+      332.5,
+      94.5
+     ],
+     [
+      635.5,
+      419
+     ],
+     [
+      450,
+      593
+     ]
+    ],
+    "anchors": [
+     [
+      287.5,
+      146.5
+     ],
+     [
+      379,
+      244
+     ],
+     [
+      389,
+      254.5
+     ],
+     [
+      480,
+      352.5
+     ],
+     [
+      489,
+      363
+     ],
+     [
+      580,
+      461
+     ]
+    ],
+    "retainedBush": [
+     531,
+     570
+    ]
+   },
+   "rawPad": [
+    [
+     -78.54879,
+     -4.51114
+    ],
+    [
+     -78.65019,
+     0.09589
+    ],
+    [
+     -87.79801,
+     -0.07116
+    ],
+    [
+     -87.71401,
+     -5.31189
+    ]
+   ],
+   "rawAnchors": [
+    [
+     -78.77472,
+     -1.3158
+    ],
+    [
+     -81.52989,
+     -1.35919
+    ],
+    [
+     -81.8287,
+     -1.3617
+    ],
+    [
+     -84.5841,
+     -1.41965
+    ],
+    [
+     -84.86857,
+     -1.43696
+    ],
+    [
+     -87.62397,
+     -1.49492
+    ]
+   ],
+   "rawBush": [
+    -88.53491,
+    -3.78305
+   ],
+   "anchorMeterSpans": [
+    2.75551,
+    2.75601,
+    2.75601
+   ],
+   "detailConflict": "Plan anchor symbols imply about 2.76 m. The sheet 16 illustrated product width range is 72 to 90 in (1.83 to 2.29 m). Use plan centers plus detail width. Actual make and count not field checked."
+  },
+  "town": {
+   "dataset": "2009 TOA09 land base, Town of Amherst, University of Massachusetts Amherst and Infotech Enterprises Ltd.",
+   "url": "https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39",
+   "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+   "sha256": "dbdfffcfd5fcc1ce58caefc97fc2507ff32768a7c45d53a5861395543f1a68ff",
+   "changes": "Subset reprojected EPSG:2249 to WGS84, east/south project metres, then local Wildwood axes. Coordinates rounded to 5 decimal places for numerical stability, not physical accuracy."
+  },
+  "photo": {
+   "source": "Kurt Bahneman, Wildwood pictures in The Amherst Current, 1 November 2024 article about 9 October event. Visual context only, no photo copied or packaged. Table placement is not measurable here.",
+   "url": "https://theamherstcurrent.org/2024/11/01/amherst-elementary-students-pedaled-to-school-to-celebrate-walk-bike-roll-day/"
+  },
+  "ortho": {
+   "source": {
+    "dataset": "MassGIS spring 2025 aerial imagery",
+    "url": "https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery",
+    "id": "a3bbd504c80746ac9aedc7b5ca4e0d00",
+    "use": "Survey alignment and independent visual QA. No source imagery included."
+   },
+   "localProjection": {
+    "west": -109,
+    "north": -18,
+    "east": -54,
+    "south": 16,
+    "ppm": 20,
+    "w": 1100,
+    "h": 680,
+    "map": "pixels=(u+109,v+18)*20 from top left. Source z19 xyz via exact Mercator and schoolFrame. Bilinear at pixel centres. No tuned offset, north-up is NOT implied. First raw.rgb row starts at v=-17.975, uncompressed RGBA.",
+    "hash": {
+     "156537-193863": "e68a547a6e4dfe637352fe697d3d63084bf0225414814c23a85ddb226473c162",
+     "156537-193862": "e7af14e3ec0254c209403646437c19ae04bf57c2fed1e7bc03ed65f381cf95e4",
+     "156538-193862": "1f9b399877af6a459ecd17afb1f661814650243bb8defa36c1afc583b8fe832c",
+     "156538-193863": "d6fb90673015639d14791f2d3c435e574616bd1a627013e2ae80ec40354e1fa7"
+    }
+   }
+  },
+  "lidar": {
+   "project": "USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018",
+   "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/",
+   "blocks": [
+    [
+     "0-0-0-0.laz",
+     31932,
+     "43ce6ff11279e630c2d32c594f88742095af23eb4e0ddf505e0fcf5606c39b79",
+     0
+    ],
+    [
+     "1-1-1-0.laz",
+     37688,
+     "b56832872800693bf4cb3fe27ec8a3a228d97ee18214eb0a5d17af3dae7c77f8",
+     1
+    ],
+    [
+     "2-2-2-1.laz",
+     80755,
+     "02ec00cfa347e6b80db613ccfec14b719ad302baff34e32e20a62aee35f4dfdd",
+     1
+    ],
+    [
+     "3-5-4-3.laz",
+     73847,
+     "7f1dc508aa9cead4a7441b92561ba316db4cb1b8ce3b589095b27a936da7404b",
+     9
+    ],
+    [
+     "4-11-8-7.laz",
+     108937,
+     "1a9fc9110cfbd5f302571628c1aa13b2002b29ba0a81b7831c4263cc358b5be3",
+     60
+    ],
+    [
+     "5-22-16-15.laz",
+     141408,
+     "e41b65f2b2b1b849a673d2bf83f23588b3294fda1b23c6986f91c4a8c4670972",
+     241
+    ],
+    [
+     "6-45-32-31.laz",
+     193105,
+     "f52d20067dc446282f8eba43b719fe71f928313aa2f5f2fc6e10eb6f57cdc00b",
+     897
+    ],
+    [
+     "7-90-65-63.laz",
+     226671,
+     "d6911ec1e488a96ea5b933d4573d120593be90c93f3ecc3782dd1d3d1b1d448f",
+     3793
+    ],
+    [
+     "8-180-131-127.laz",
+     222648,
+     "2dd8bb852077b0588935e716349e8d77e2dcdbf9bcdb76ef9c4b64657ee62766",
+     11336
+    ],
+    [
+     "8-181-131-127.laz",
+     255803,
+     "866f463b6fba69135cb57b290988a30b9f8a57a2311f7ad66f83384610ebd579",
+     2909
+    ],
+    [
+     "9-361-262-254.laz",
+     121844,
+     "a7880426fd2d6c07a4d4d344255934b9a44f437ab1a5648623ba478dead23ed6",
+     33131
+    ],
+    [
+     "9-361-263-254.laz",
+     136795,
+     "071fb77d72c9b87e8dafa2c8956c784d222653bf8d86d83f68a8a98549eeac9f",
+     628
+    ],
+    [
+     "9-362-262-254.laz",
+     77336,
+     "cc55e4c43d446b92e199256c986460d2a0f2dcd93983ba7798b3ec41a36120ca",
+     9773
+    ],
+    [
+     "9-362-263-254.laz",
+     152563,
+     "4952a0ddf525c8216ae3f58c19b04616b4f3ae129af11cccd692684521a1bd7b",
+     182
+    ]
+   ],
+   "points": 62961,
+   "bounds": [
+    31,
+    255,
+    148,
+    365
+   ]
+  }
+ },
+ "fit": {
+  "output": "pad.json",
+  "sha256": "384114664fbbc0ba8c7e6bc9733838e0245fda25627a751692ea1ca9bd58828a",
+  "offset2011to2025": [
+   0,
+   -0.66
+  ],
+  "offset2009to2025": [
+   0.7124,
+   -0.5714
+  ],
+  "measuredEndpointDV": [
+   -0.67381,
+   -0.66376
+  ],
+  "description": "Apply the 2011 control separately from the 2009 local registration. Adjacent 7330 pavement ends give −.674 and −.664 m V. Shift design centers −.66 m, retain U, fit the front to the registered 7330 edge. Do not translate the finished pad again.",
+  "areaSqM": 44.06241,
+  "uncertainty": "Treat installed placement as an estimate subject to roughly 0.5 to 1 m local source disagreement. Offset transfer from the loop to the neighboring west walk is an inference. 2015 intensity transition is nearer V −4.7 than fitted edge about V −5.4. The 2025 pale surface supports a pad, with much of the perimeter obscured by canopy. No curb height or finish is measured."
+ },
+ "trees": {
+  "basis": "The two game trees are explicit artistic placements in school-gardens.mjs. No TOA09 TREE record in the local search rectangle. Keep both. A suggestion for tree 18 keeps it under a known canopy and away from the concrete. Not a surveyed trunk.",
+  "searchBoundsUV": [
+   -89.0,
+   -9.0,
+   -68.0,
+   14.0
+  ],
+  "oldTree18InsideM": 0.41118,
+  "newTree18ClearM": 2.14122,
+  "gradePlaneUVIntercept": [
+   -0.0188,
+   -0.00948,
+   97.40835
+  ],
+  "groundSamples": 2528,
+  "gradeRmsM": 0.11623,
+  "samples": [
+   {
+    "center": [
+     -80,
+     -1
+    ],
+    "radius": 0.7,
+    "n": 9,
+    "heightQuartiles": [
+     -0.01275,
+     0.00858,
+     4.56013,
+     5.15112,
+     5.9353
+    ],
+    "word": "2015 return heights above the neighborhood fitted grade, no trunk inference from the canopy alone.",
+    "low": 0,
+    "middle": 0,
+    "canopy": 5
+   },
+   {
+    "center": [
+     -78.38,
+     1.56
+    ],
+    "radius": 0.7,
+    "n": 20,
+    "heightQuartiles": [
+     -0.07409,
+     1.64598,
+     7.7351,
+     8.76055,
+     10.96094
+    ],
+    "word": "2015 return heights above the neighborhood fitted grade, no trunk inference from the canopy alone.",
+    "low": 0,
+    "middle": 4,
+    "canopy": 11
+   },
+   {
+    "center": [
+     -73,
+     -2
+    ],
+    "radius": 0.7,
+    "n": 16,
+    "heightQuartiles": [
+     -0.03743,
+     -0.00455,
+     5.22614,
+     6.43251,
+     10.033
+    ],
+    "word": "2015 return heights above the neighborhood fitted grade, no trunk inference from the canopy alone.",
+    "low": 0,
+    "middle": 0,
+    "canopy": 11
+   },
+   {
+    "center": [
+     -88.53491,
+     -4.44305
+    ],
+    "radius": 0.7,
+    "n": 6,
+    "heightQuartiles": [
+     0.93627,
+     0.98281,
+     1.01323,
+     1.0188,
+     1.02306
+    ],
+    "word": "2015 return heights above the neighborhood fitted grade, no trunk inference from the canopy alone.",
+    "low": 6,
+    "middle": 0,
+    "canopy": 0
+   }
+  ],
+  "nearbyActualTrees": [
+   {
+    "dataset": "TREE",
+    "id": 16933,
+    "type": "TREE",
+    "rawLocal": [
+     -99.67023,
+     -2.89005
+    ]
+   },
+   {
+    "dataset": "TREE",
+    "id": 16934,
+    "type": "TREE",
+    "rawLocal": [
+     -105.3443,
+     -5.05923
+    ]
+   }
+  ]
+ },
+ "tables": {
+  "finding": "No TOA09 PICNIC_TABLE at this west front location. Historical table points 7770–7776 are in the rear grounds. Do not transplant those IDs. No reliable front count, rotation or dates.",
+  "rawRearRecords": [
+   {
+    "dataset": "INFRA",
+    "id": 7770,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -77.42898,
+     110.2458
+    ]
+   },
+   {
+    "dataset": "INFRA",
+    "id": 7771,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -60.55074,
+     124.24123
+    ]
+   },
+   {
+    "dataset": "INFRA",
+    "id": 7772,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -66.76137,
+     101.94365
+    ]
+   },
+   {
+    "dataset": "INFRA",
+    "id": 7773,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -84.33047,
+     80.4117
+    ]
+   },
+   {
+    "dataset": "INFRA",
+    "id": 7774,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -86.94767,
+     75.90286
+    ]
+   },
+   {
+    "dataset": "INFRA",
+    "id": 7775,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -64.90262,
+     76.26331
+    ]
+   },
+   {
+    "dataset": "INFRA",
+    "id": 7776,
+    "type": "PICNIC_TABLE",
+    "rawLocal": [
+     -61.66752,
+     76.27009
+    ]
+   }
+  ]
+ }
+}

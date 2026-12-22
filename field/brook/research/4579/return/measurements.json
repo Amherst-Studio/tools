@@ -1,0 +1,160 @@
+{
+  "profiles": {
+    "signed": {
+      "footprintOnWalkM2": 1.0701848289123679,
+      "blocked3999M": 0.9492074076650101,
+      "blocked3999EnvelopeM": 2.8518181515775756,
+      "distanceToSideSash": 0.0,
+      "distanceToLeader": 0.058647224018165967,
+      "clearanceToBodyAxis": 0.0,
+      "blockedBodyUntil320mm": 2.531818151577575,
+      "aperturePointGap": 0.0,
+      "footprintOn2436": 0.13442566532418831
+    },
+    "registerReturn": {
+      "footprintOnWalkM2": 0.05264175833797336,
+      "blocked3999M": 0.0,
+      "blocked3999EnvelopeM": 0.8627811099780469,
+      "distanceToSideSash": 0.2370450691344181,
+      "distanceToLeader": 0.058647224018165967,
+      "clearanceToBodyAxis": 0.1399484921370796,
+      "blockedBodyUntil320mm": 0.5675432541582273,
+      "aperturePointGap": 0.043974490703188485,
+      "footprintOn2436": 0.13442566532418904
+    },
+    "shiftLeaders": {
+      "footprintOnWalkM2": 0.05264175833797336,
+      "blocked3999M": 0.0,
+      "blocked3999EnvelopeM": 0.4212014206204905,
+      "distanceToSideSash": 0.2370450691344181,
+      "distanceToLeader": 0.5476952937657337,
+      "clearanceToBodyAxis": 0.2370450691344181,
+      "blockedBodyUntil320mm": 0.1305368324895702,
+      "aperturePointGap": 0.043974490703188485,
+      "footprintOn2436": 0.13442566532418904
+    },
+    "recessSash": {
+      "footprintOnWalkM2": 0.05264175833797336,
+      "blocked3999M": 0.0,
+      "blocked3999EnvelopeM": 0.2906645881309203,
+      "distanceToSideSash": 0.2620312638709858,
+      "distanceToLeader": 0.5476952937657337,
+      "clearanceToBodyAxis": 0.2620312638709858,
+      "blockedBodyUntil320mm": 0.0,
+      "aperturePointGap": 0.043974490703188485,
+      "footprintOn2436": 0.13442566532418904
+    }
+  },
+  "details": {
+    "garageMeasuredVsSignedBearingDegrees": 0.5987379788636346,
+    "newSideWallUAtExistingRearFront": [
+      -2.3417252061499187,
+      -2.3684294440349682
+    ],
+    "surveyReturnOldUV": [
+      [
+        -2.342223602969585,
+        3.6677787781789015
+      ],
+      [
+        -2.366856036984879,
+        6.029165437127751
+      ]
+    ],
+    "oldServiceAngleYaw": 1.52837,
+    "mappedYaw": 1.5388117458076107,
+    "oldCornerU": -2.76,
+    "vertexChanges": 444,
+    "triangleRanges": [
+      [
+        716,
+        736
+      ],
+      [
+        1888,
+        1908
+      ],
+      [
+        1952,
+        1962
+      ],
+      [
+        1964,
+        1980
+      ],
+      [
+        2460,
+        2530
+      ],
+      [
+        2654,
+        2674
+      ]
+    ],
+    "unchangedHouseTriangles": 2582,
+    "garageLampToRelocatedLeader": 0.3411393443579235,
+    "frontLeftSashToRelocatedLeader": 0.18863808770691667,
+    "frontLeftTrimToRelocatedLeader": 1.7466327356730107,
+    "leaderFootClearOf2437": [
+      0.18488462594370725,
+      0.13840471340143276,
+      1.5283241726060635
+    ],
+    "heightOfSideSashAboveDatum": [
+      1.122933120727538,
+      2.2929331970214832
+    ],
+    "surveyReturnLength": 2.3615151301372443,
+    "residualForwardExtensionAtCorner": 0.15083456287224895,
+    "verticalEaveGapIfSimplyShortened": 0.06335051640634455,
+    "garageOpeningCurrentCenterToMeasuredM": 0.4592809553065453,
+    "unchangedRoofAndGarageFixings": true,
+    "proposedMainLeaderFootInsidePorchM2": 0.007194511592388099,
+    "signedMainLeaderFootInsidePorchM2": 0.007194511592388148,
+    "proposedGarageLeaderInsideSurveyDriveM2": 0.007000040768820229,
+    "proposedFootprintOverlapWithDriveM2": 0.03471532577565832
+  },
+  "frontFootprintOnly": {
+    "oldFrontEndEastV": 6.18,
+    "newFrontEndEastV": 6.166109982657851,
+    "newFrontEndWestV": 6.029165437127751,
+    "footprintOverlap2437": 0.00011807562997626433,
+    "footprintOverlap2436": 9.057755446904592e-06,
+    "driveOverlapM2": 0.03471532577565832,
+    "surveyWallOverlapDriveM2": 0.0002397024604501985,
+    "surveyOverlap2437": 0.00013454581934957887,
+    "surveyOverlap2436": 9.057755448018122e-06,
+    "residualWalkCoverageConflictM2": 0.05264175833797336,
+    "clippedWalkMissingM2": 1.109540121040081,
+    "signedOverhangBeyondRecess": 0.6637318989459926
+  },
+  "las": {
+    "samples": 6,
+    "underExistingWallOnWalk": [
+      [
+        -2.4427,
+        4.0262,
+        0.55,
+        2.0,
+        1.0
+      ],
+      [
+        -2.5364,
+        5.5702,
+        0.39,
+        2.0,
+        1.0
+      ]
+    ],
+    "underRegisteredReturnOnWalk": [],
+    "outsideWalkTouchingMappedHouse": [
+      [
+        -2.9786,
+        3.491,
+        0.56,
+        2.0,
+        1.0
+      ]
+    ]
+  }
+}

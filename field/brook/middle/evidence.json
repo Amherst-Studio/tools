@@ -1,0 +1,384 @@
+{
+  "description": "Amherst Regional Middle School bus turning loop, three surviving directional arrow outlines",
+  "reference_paint": "Town of Amherst 2009 landbase TOA09_PAVE_MARK TYPE=DIRECTIONAL, original rings",
+  "crs": "EPSG 2249 to 4326, local east and south metres",
+  "reference_registration": "MassGIS Massachusetts 2025 Aerial Imagery 19/156541/193868. Coordinates measured relative to north-west tile corner, east right and south down.",
+  "item": "a3bbd504c80746ac9aedc7b5ca4e0d00",
+  "corridor": "OpenStreetMap contributors, ODbL. 2026-12-12T21:21:21Z",
+  "inputs": {
+    ".cache/alignment/Amherst_MA_Basemap_2009.lpk": "dbdfffcfd5fcc1ce58caefc97fc2507ff32768a7c45d53a5861395543f1a68ff",
+    ".cache/road-survey/156541-193868.jpg": "58276dcb04d93ad42f277d088f69acb4fb058e96dfd61df13cbdb0d4cf77036c",
+    "Unity/Assets/Resources/RoadRules.json": "99ce4b6bc2d246eb2df9bb69b9f80f8ec74006e62d5a5dcbb9a07b6b7e5e2523",
+    "Unity/Assets/StreamingAssets/Amherst/routes.bin": "36cff454286846640e2201806bde2fb07b122c92d0150a68442910a30e5ce12d",
+    "Unity/Assets/Resources/Places.bytes": "e93df120a09233bc43b2ffa2491dda726969eb28760861bcd566699f6389eb38",
+    "Unity/Assets/StreamingAssets/Amherst/index.bin": "66d4d902da055ca10ed2239557939ac093cd0f0779ad0415af17db6ee11adddb"
+  },
+  "translation_pixel": [
+    1.25,
+    -4.25
+  ],
+  "translation_m": [
+    0.2761,
+    -0.93537
+  ],
+  "qualification": "One shared translation across all outlines. 0.22 m/px. Width, exact pigment, edge wear and residual sub-pixel registration are uncertain. Rendering only. No new travel direction or legal rule is inferred.",
+  "marks": [
+    {
+      "id": 20246,
+      "road": [
+        {
+          "road": 2643,
+          "from_xz": [
+            314.9,
+            610.6
+          ],
+          "to_xz": [
+            305.7,
+            591.5
+          ],
+          "distance": 0.0
+        },
+        {
+          "road": 2645,
+          "from_xz": [
+            305.7,
+            591.5
+          ],
+          "to_xz": [
+            287.8,
+            554.1
+          ],
+          "distance": 2.4526
+        }
+      ],
+      "before": [
+        [
+          306.95506,
+          594.35126
+        ],
+        [
+          308.10924,
+          595.5716
+        ],
+        [
+          307.73529,
+          595.66325
+        ],
+        [
+          308.83002,
+          597.73976
+        ],
+        [
+          308.58776,
+          597.86315
+        ],
+        [
+          308.41515,
+          597.53504
+        ],
+        [
+          308.20259,
+          597.28711
+        ],
+        [
+          307.93947,
+          597.0937
+        ],
+        [
+          307.63931,
+          596.96483
+        ],
+        [
+          307.3178,
+          596.90723
+        ],
+        [
+          306.99176,
+          596.924
+        ],
+        [
+          307.24538,
+          597.40418
+        ],
+        [
+          305.99118,
+          597.00168
+        ],
+        [
+          306.65473,
+          596.03033
+        ],
+        [
+          306.84343,
+          596.50058
+        ],
+        [
+          307.21399,
+          596.47718
+        ],
+        [
+          307.58071,
+          596.53525
+        ],
+        [
+          307.92577,
+          596.67208
+        ],
+        [
+          307.50844,
+          595.76216
+        ],
+        [
+          307.21185,
+          596.01042
+        ],
+        [
+          306.95506,
+          594.35126
+        ]
+      ],
+      "center_xz": [
+        307.6808,
+        595.4269
+      ],
+      "individual_response_pixel": [
+        1.0,
+        -4.75
+      ],
+      "mean_rgb_unregistered": 155.0,
+      "mean_rgb_registered": 183.1,
+      "mean_rgb_individual": 184.0,
+      "vertices": 30,
+      "triangles": 28,
+      "min_triangle_m2": 0.0001945,
+      "mask_count": 44,
+      "world_clearance_to_8m": 6.936,
+      "campus_clearance_to_8m": 2.988,
+      "paint_clearance_to_8m": 8,
+      "packed_area_m2": 2.6313072,
+      "symmetric_difference_m2": 0.0003089
+    },
+    {
+      "id": 20247,
+      "road": [
+        {
+          "road": 2643,
+          "from_xz": [
+            277.9,
+            594
+          ],
+          "to_xz": [
+            249.2,
+            596.6
+          ],
+          "distance": 1.1613
+        }
+      ],
+      "before": [
+        [
+          263.9099,
+          594.03135
+        ],
+        [
+          262.48215,
+          594.56259
+        ],
+        [
+          263.92891,
+          595.01001
+        ],
+        [
+          263.88302,
+          594.96094
+        ],
+        [
+          263.84208,
+          594.90732
+        ],
+        [
+          263.8065,
+          594.84983
+        ],
+        [
+          263.77657,
+          594.78887
+        ],
+        [
+          263.75271,
+          594.72524
+        ],
+        [
+          263.74047,
+          594.67928
+        ],
+        [
+          265.31867,
+          594.66646
+        ],
+        [
+          265.31623,
+          594.37583
+        ],
+        [
+          263.72981,
+          594.38825
+        ],
+        [
+          263.74483,
+          594.32186
+        ],
+        [
+          263.76626,
+          594.2574
+        ],
+        [
+          263.79373,
+          594.19546
+        ],
+        [
+          263.82704,
+          594.13685
+        ],
+        [
+          263.86589,
+          594.08188
+        ],
+        [
+          263.9099,
+          594.03135
+        ]
+      ],
+      "center_xz": [
+        264.1494,
+        593.5977
+      ],
+      "individual_response_pixel": [
+        1.25,
+        -4.25
+      ],
+      "mean_rgb_unregistered": 147.5,
+      "mean_rgb_registered": 196.9,
+      "mean_rgb_individual": 196.9,
+      "vertices": 26,
+      "triangles": 25,
+      "min_triangle_m2": 4.83e-05,
+      "mask_count": 20,
+      "world_clearance_to_8m": 8,
+      "campus_clearance_to_8m": 8,
+      "paint_clearance_to_8m": 8,
+      "packed_area_m2": 1.03214,
+      "symmetric_difference_m2": 0.0001501
+    },
+    {
+      "id": 20248,
+      "road": [
+        {
+          "road": 2644,
+          "from_xz": [
+            277.9,
+            594
+          ],
+          "to_xz": [
+            269.7,
+            620.5
+          ],
+          "distance": 0.0
+        }
+      ],
+      "before": [
+        [
+          275.8909,
+          602.95999
+        ],
+        [
+          275.63494,
+          602.8223
+        ],
+        [
+          274.88293,
+          604.21938
+        ],
+        [
+          274.83199,
+          604.17427
+        ],
+        [
+          274.7858,
+          604.12451
+        ],
+        [
+          274.74475,
+          604.07069
+        ],
+        [
+          274.70927,
+          604.0132
+        ],
+        [
+          274.67985,
+          603.95274
+        ],
+        [
+          274.6566,
+          603.8899
+        ],
+        [
+          274.43596,
+          605.39719
+        ],
+        [
+          275.52377,
+          604.3437
+        ],
+        [
+          275.45876,
+          604.36037
+        ],
+        [
+          275.39208,
+          604.37057
+        ],
+        [
+          275.32451,
+          604.37417
+        ],
+        [
+          275.25677,
+          604.37107
+        ],
+        [
+          275.18945,
+          604.36137
+        ],
+        [
+          275.14321,
+          604.35001
+        ],
+        [
+          275.8909,
+          602.95999
+        ]
+      ],
+      "center_xz": [
+        275.355,
+        603.2277
+      ],
+      "individual_response_pixel": [
+        0.75,
+        -3.5
+      ],
+      "mean_rgb_unregistered": 158.8,
+      "mean_rgb_registered": 165.0,
+      "mean_rgb_individual": 165.4,
+      "vertices": 25,
+      "triangles": 23,
+      "min_triangle_m2": 0.0002044,
+      "mask_count": 26,
+      "world_clearance_to_8m": 8,
+      "campus_clearance_to_8m": 8,
+      "paint_clearance_to_8m": 8,
+      "packed_area_m2": 1.0322739,
+      "symmetric_difference_m2": 0.0001389
+    }
+  ]
+}

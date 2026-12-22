@@ -1,0 +1,87 @@
+--- a/scripts/orchard-decks.mjs
++++ b/scripts/orchard-decks.mjs
+@@ -1,6 +1,7 @@
+ // Rear landings in the wall frames of the measured Cherry Lane houses.
+ // Depth follows the town polygon. Reconcile the shared edge with the newer
+ // roof survey, including the two rear additions on the westernmost lot.
++import {record as bend,stairs4591,world as bendWorld} from './field/bend/house.mjs'
+ import {deck6009,deckBeam6009} from './field/east/deck.mjs'
+ import records from '../src/orchard-records.json' with {type:'json'}
+ import {height} from './graded-height.mjs'
+@@ -14,7 +15,12 @@
+ export function landing(h){
+  const link=Object.entries(records.links).find(([,row])=>row[1]===h.x)
+  if(h.x===662)return // The gallery and rear terrace belong to return-home.
+- const id=link?Number(link[0]):7741
++ if(h.townStructure===4591){
++   if(link||h.record!==bend.record||h.x!==bend.x||h.z!==bend.z)throw Error('Unexpected 7741 location')
++   return null // 7741 is a surveyed service stair, already drawn by home4591.
++ }
++ if(!link)throw Error('Unregistered rear landing '+h.record)
++ const id=Number(link[0])
+  if(id===6009)return deck6009(h)
+  const poly=records.STRUCTURES[id][1].map(p=>h.local(...p))
+  let [l,r]=extent(poly,0),[a,b]=extent(poly,1)
+@@ -25,7 +31,7 @@
+  if(id===6015)l=-2.58
+  if(id===6023){l=1.51;r=7.17}
+  if(id===6022)r=1.988
+- const depth=id===7741?1.53:id===6014?4.61:id===6015?3.61:id===6023?3.34:b-a
++ const depth=id===6014?4.61:id===6015?3.61:id===6023?3.34:b-a
+  const door=id===6022?.48:(l+r)/2
+  const stair=link?.[1][2][0],side=id===6022?1:[6014,6015,6021,6023].includes(id)?-1:0
+  const center=stair?records.STRUCTURES[stair][1].map(p=>h.local(...p)):poly
+@@ -41,7 +47,31 @@
+  return {id,l,r,back:t-depth,t,depth,door,i,anchor,deck,side}
+ }
+ 
++// 7741 has ten visible cap polygons and two rails in the surveyed wall
++// packet. Register only the test route here. The old rotated rectangles
++// would block its toe and lift the lower six treads.
++function service7741(){
++ const probes=stairs4591.map(row=>{
++   const u=row.reduce((s,q)=>s+q[0],0)/4,v=row.reduce((s,q)=>s+q[2],0)/4
++   return [...bendWorld(u,v),bend.base+row[0][1]]
++ }).reverse()
++ // Extend the line from the first tread center to its outer edge and
++ // another 16 cm onto grass. Always sample the actual final ground there.
++ const foot=stairs4591[0], [a,b]=foot
++ const [x,z]=bendWorld((a[0]+b[0])/2,(a[2]+b[2])/2)
++ const [u,v]=probes.at(-1),k=.16/Math.hypot(x-u,z-v)
++ const toe=[x+(x-u)*k,z+(z-v)*k]
++ const drop=probes[0][2]-probes[1][2]
++ probes.push([...toe,height(...toe)])
++ return {id:7741,steps:probes.length-2,drop,probes}
++}
++
+ export function boards(m,site,p,info,stamp){
++ if(site.townStructure===4591){
++   if(p!==null||site.record!==bend.record)throw Error('Unexpected 7741 landing')
++   info.stairs.push(service7741())
++   return
++ }
+  const {id,l,r,back,t,depth,door,anchor,deck,side}=p
+  const rng=random(id*100003),palette=[cedar,ash,walnut][id%3]
+  const wood=()=>palette[Math.floor(rng()*5)]
+@@ -106,7 +136,7 @@
+     }
+  }
+  // Expose diagonal bracing only on the high downhill decks.
+- if([6023,6021,6022,6015,7741].includes(id)){
++ if([6023,6021,6022,6015].includes(id)){
+    const top=deck-.21
+    for(const s of [-1,1]){
+      const u=s<0?l+.08:r-.08
+@@ -188,10 +218,8 @@
+     }
+     guard(x,z,.19,.19)
+  }
+- if(id!==7741){
+-    pot(corner,back+.439,.314)
+-    if(span>4.4)pot(corner+sign*.556,back+.48,.42)
+- }
++ pot(corner,back+.439,.314)
++ if(span>4.4)pot(corner+sign*.556,back+.48,.42)
+  if(id===6022||id===6023||id===6014||id===6015){
+     const U=corner,V=t-.983
+     const board=id===6022||id===6015?'#415959':'#8a4537'

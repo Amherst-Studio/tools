@@ -1,0 +1,100 @@
+--- a/scripts/check-orchard.mjs
++++ b/scripts/check-orchard.mjs
+@@ -1,10 +1,11 @@
+ // Exercise the exported stair heights against the actual planks and the
+ // colliders of the shipped houses. No imported landing or deck generator.
+ import {readFileSync as read} from 'node:fs'
++import {createHash} from 'node:crypto'
+ import {inflateSync} from 'node:zlib'
+ import assert from 'node:assert/strict'
+ import {height} from './graded-height.mjs'
+-import {inside} from '../src/geo.js'
++import {inside,project} from '../src/geo.js'
+ import records from '../src/orchard-records.json' with {type:'json'}
+ import {curbGap} from './house-sites.mjs'
+ 
+@@ -12,10 +13,24 @@
+ const {lots,orchard}=JSON.parse(read(dir+'LoopPlants.json'))
+ const mesh=read(dir+'Cherry.bytes'),start=mesh.readUInt32LE()*8+4,end=(mesh.length+start)/2
+ const plan=JSON.parse(read(base+'index.bin')),world=read(base+'world.bin')
+-const solids=lots.rails.slice()
++// Original Bend array order and content, excluding the superseded 7741
++// stairs. The other deck, yard and court contacts must stay byte-identical.
++const sha=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex')
++assert.equal(sha(lots.floors),'8718357d2372c5e1cd4bbb625457dc79df2b2543670567115cc5d43137b4f3c5')
++assert.equal(sha(lots.rails),'becb45602a0c7ecb0ba607c756b825430d0ebf6acea9241cf040dd689e3d65a1')
++assert.equal(sha(lots.stairs.filter(s=>s.id!==7741)),'4a363ccf1aab6d48b00cfd4c10b1d256f350f79ce3faa876d1ed18fe35242363')
++const solids=lots.rails.slice(),caps=[]
+ for(let i=3;i<=5;i++)for(let j=-9;j<=-7;j++){
+    const [off,size]=plan[[i,j]],buf=inflateSync(world.subarray(off,off+size))
+-   for(const [x,z,w,d,a] of JSON.parse(buf.subarray(4,4+buf.readUInt32LE()))[1])solids.push([x,z,w/2,d/2,a])
++   const rows=JSON.parse(buf.subarray(4,4+buf.readUInt32LE()))[1]
++   const bend=i===5&&j===-8
++   if(bend){
++      // The 22-corner wall, both measured rail runs and path lamp.
++      assert.equal(rows.length,8)
++      assert.equal(sha(rows.slice(4).map(b=>b.flat().map(x=>Math.round(x*1e5)))),
++        '8df80a3e36ecf65878c026b5e0d40042e35781d9ce0e8820f56cf0dcbf760a8b')
++   }
++   for(const [n,[x,z,w,d,a,p]] of rows.entries())solids.push([x,z,w/2,d/2,a,bend&&n===4?p:null])
+ }
+ const layer=new Map()
+ for(let j=start;j<end;j+=36){
+@@ -23,19 +38,37 @@
+    if(mesh.readFloatLE(j+16)!==y||mesh.readFloatLE(j+28)!==y)continue
+    const key=Math.round(y*1000)
+    if(!layer.has(key))layer.set(key,[])
+-   layer.get(key).push([0,8,12,20,24,32].map(n=>mesh.readFloatLE(j+n)))
++   const tri=[0,8,12,20,24,32].map(n=>mesh.readFloatLE(j+n))
++   layer.get(key).push(tri)
++   if(tri[0]>731&&tri[0]<735&&tri[1]>-1132&&tri[1]<-1128&&mesh.readFloatLE(end+j-start)===-30){
++      const [a,b,c,d,e,f]=tri
++      assert((b-d)*(e-a)+(c-a)*(f-b)<0,'7741 winding')
++      caps.push([tri,y])
++   }
+ }
++assert.equal(caps.length,20)
++for(const [x,z] of records.STRUCTURES[7741][1])
++ assert(caps.some(([p])=>[0,2,4].some(i=>Math.hypot(p[i]-x,p[i+1]-z)<.0002)),'7741 survey')
+ function plank(x,z,y){
+  const k=Math.round(y*1000)
+  return [k-1,k,k+1].some(h=>layer.get(h)?.some(t=>inside(x,z,t)))
+ }
+-function dist(x,z,[a,b,w,d,t]){
++function dist(x,z,[a,b,w,d,t,poly]){
++ if(Array.isArray(poly)){
++   if(inside(x,z,poly))return 0
++   let closest=Infinity
++   for(let i=0,j=poly.length-2;i<poly.length;j=i,i+=2)
++      closest=Math.min(closest,project(x,z,{x:poly[i],z:poly[i+1]},{x:poly[j],z:poly[j+1]}).d)
++   return closest
++ }
+  const u=(x-a)*Math.cos(t)+(z-b)*Math.sin(t),v=(z-b)*Math.cos(t)-(x-a)*Math.sin(t)
+  return Math.max(Math.abs(u)-w,Math.abs(v)-d)
+ }
+ function sample(x,z){
+  let level=height(x,z)
+  for(const b of lots.floors)if(dist(x,z,b)<.007)level=Math.max(level,b[5])
++ // The 7741 contact is the visible tread cap, not a rotated platform.
++ for(const [tri,y] of caps)if(inside(x,z,tri))level=Math.max(level,y)
+  return level
+ }
+ const trace=[]
+@@ -44,6 +77,17 @@
+ for(const {id,steps,probes} of lots.stairs){
+  assert(records.STRUCTURES[id])
+  assert.equal(steps+2,probes.length)
++ if(id===7741){
++    assert.equal(steps,9)
++    for(let i=0;i<10;i++){
++       const [x,z,y]=probes[i]
++       assert(Math.abs(y-(-19.63-i*.186))<.0001)
++       assert(caps.some(([p,h])=>Math.abs(h-y)<.0001&&inside(x+.002,z+.003,p)))
++    }
++    const [a,b,toe]=probes[10]
++    assert(Math.hypot(a-731.787285,b+1131.052357)<.001)
++    assert(Math.abs(toe-height(a,b))<.00001&&Math.abs(toe-sample(a,b))<.00001)
++ }
+  let previous=probes[0][2]
+  for(let i=0;i<=steps;i++){
+    const [x,z,y]=probes[i],[a,b,h]=probes[i+1]

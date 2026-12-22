@@ -1,0 +1,638 @@
+{
+ "source": "MassGIS spring 2025 aerial imagery, ArcGIS a3bbd504c80746ac9aedc7b5ca4e0d00. West and east fitted separately and clipped inside Town of Amherst TOA09 PARKING 111 (CC BY 4.0, ArcGIS 8ac63f8b93674729b2c7c0a3bb53ac39). Metres east/south.",
+ "registration": "Pixel centres on .cache/exit-ref/aerial.png computed as x=130+(i+0.5)/14, z=-462+(j+0.5)/14. Review under source imagery and retain separate 2009 and 2025 layers. Approximate appearance, not legal certification.",
+ "limits": "Continuation south of 3528. The 2025 separator at z approximately -440.4 is already in next-court/paint.json. Newer northern stalls cross the 2009 island and are omitted. West 0 and east 0\u20135 are partly obscured, especially east 1\u20132. The hatch boundary and diagonal ends are approximate. No readable sign or identified glyph. Assume 0.3\u20130.5 m photo registration uncertainty. No occupancy included.",
+ "originalGridSignsUnclassified": [
+  3894,
+  3895,
+  3896,
+  3897,
+  3898,
+  3899,
+  3900,
+  3905
+ ],
+ "lines": [
+  {
+   "side": "west",
+   "index": 0,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4276,
+   "line2009": [
+    [
+     158.72316,
+     -423.93993
+    ],
+    [
+     154.07434,
+     -424.80518
+    ]
+   ],
+   "rawFit2025": [
+    [
+     154.82142857142858,
+     -426.4642857142857
+    ],
+    [
+     159.67857142857142,
+     -425.75
+    ]
+   ],
+   "use": [
+    [
+     154.8214,
+     -426.4643
+    ],
+    [
+     159.6786,
+     -425.75
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.8512,
+    -1.7346
+   ],
+   "clippedTotalM": -0.0,
+   "basis": "Fitted through short visible ends between two dark vehicles"
+  },
+  {
+   "side": "west",
+   "index": 1,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4275,
+   "line2009": [
+    [
+     153.65166,
+     -422.15128
+    ],
+    [
+     158.35687,
+     -421.2876
+    ]
+   ],
+   "rawFit2025": [
+    [
+     153.964,
+     -423.505
+    ],
+    [
+     159.179,
+     -422.525
+    ]
+   ],
+   "use": [
+    [
+     153.964,
+     -423.505
+    ],
+    [
+     159.179,
+     -422.525
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.5672,
+    -1.2956
+   ],
+   "clippedTotalM": 0.0,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "west",
+   "index": 2,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4274,
+   "line2009": [
+    [
+     153.29753,
+     -419.51029
+    ],
+    [
+     157.84554,
+     -418.66115
+    ]
+   ],
+   "rawFit2025": [
+    [
+     153.607,
+     -420.75
+    ],
+    [
+     158.75,
+     -419.763
+    ]
+   ],
+   "use": [
+    [
+     153.607,
+     -420.75
+    ],
+    [
+     158.75,
+     -419.763
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.607,
+    -1.1708
+   ],
+   "clippedTotalM": 0.0,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "west",
+   "index": 3,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4273,
+   "line2009": [
+    [
+     152.90402,
+     -416.60669
+    ],
+    [
+     157.25981,
+     -415.99911
+    ]
+   ],
+   "rawFit2025": [
+    [
+     153.107,
+     -418.077
+    ],
+    [
+     158.321,
+     -417.139
+    ]
+   ],
+   "use": [
+    [
+     153.1905,
+     -418.062
+    ],
+    [
+     158.321,
+     -417.139
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.6321,
+    -1.3051
+   ],
+   "clippedTotalM": 0.085,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "west",
+   "index": 4,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4272,
+   "line2009": [
+    [
+     156.97157,
+     -413.3104
+    ],
+    [
+     152.53094,
+     -413.97008
+    ]
+   ],
+   "rawFit2025": [
+    [
+     152.607,
+     -415.3
+    ],
+    [
+     157.964,
+     -414.486
+    ]
+   ],
+   "use": [
+    [
+     152.7998,
+     -415.2707
+    ],
+    [
+     157.964,
+     -414.486
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.5342,
+    -1.2528
+   ],
+   "clippedTotalM": 0.195,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "west",
+   "index": 5,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4271,
+   "line2009": [
+    [
+     156.50048,
+     -410.61371
+    ],
+    [
+     152.13012,
+     -411.28594
+    ]
+   ],
+   "rawFit2025": [
+    [
+     152.179,
+     -412.605
+    ],
+    [
+     157.321,
+     -411.761
+    ]
+   ],
+   "use": [
+    [
+     152.4045,
+     -412.568
+    ],
+    [
+     157.321,
+     -411.761
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.4347,
+    -1.2332
+   ],
+   "clippedTotalM": 0.229,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "west",
+   "index": 6,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4270,
+   "line2009": [
+    [
+     156.16716,
+     -408.03148
+    ],
+    [
+     151.70272,
+     -408.55736
+    ]
+   ],
+   "rawFit2025": [
+    [
+     151.821,
+     -409.876
+    ],
+    [
+     156.964,
+     -409.012
+    ]
+   ],
+   "use": [
+    [
+     151.9905,
+     -409.8475
+    ],
+    [
+     156.964,
+     -409.012
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.4576,
+    -1.1496
+   ],
+   "clippedTotalM": 0.172,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "west",
+   "index": 7,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4269,
+   "line2009": [
+    [
+     155.9203,
+     -405.39567
+    ],
+    [
+     151.28788,
+     -406.00127
+    ]
+   ],
+   "rawFit2025": [
+    [
+     151.536,
+     -406.881
+    ],
+    [
+     156.536,
+     -406.081
+    ]
+   ],
+   "use": [
+    [
+     151.536,
+     -406.881
+    ],
+    [
+     156.536,
+     -406.081
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.4319,
+    -0.7825
+   ],
+   "clippedTotalM": 0.0,
+   "basis": "Visible ridge, constrained by paving edge"
+  },
+  {
+   "side": "east",
+   "index": 0,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4263,
+   "line2009": [
+    [
+     173.04665,
+     -419.06772
+    ],
+    [
+     167.31672,
+     -419.54107
+    ]
+   ],
+   "rawFit2025": [
+    [
+     167.82142857142856,
+     -420.73571428571427
+    ],
+    [
+     173.32142857142856,
+     -420.12142857142857
+    ]
+   ],
+   "use": [
+    [
+     167.8214,
+     -420.7357
+    ],
+    [
+     173.0742,
+     -420.149
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.3897,
+    -1.1242
+   ],
+   "clippedTotalM": 0.249,
+   "basis": "Exposed lane-side end, otherwise white roof glare"
+  },
+  {
+   "side": "east",
+   "index": 1,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4264,
+   "line2009": [
+    [
+     172.765,
+     -416.29507
+    ],
+    [
+     166.92145,
+     -416.75087
+    ]
+   ],
+   "rawFit2025": [
+    [
+     167.32142857142856,
+     -417.92857142857144
+    ],
+    [
+     173.10714285714286,
+     -417.2857142857143
+    ]
+   ],
+   "use": [
+    [
+     167.3214,
+     -417.9286
+    ],
+    [
+     172.7868,
+     -417.3213
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.3711,
+    -1.0842
+   ],
+   "clippedTotalM": 0.322,
+   "basis": "Inferred partly from 2009 spacing between closely parked cars"
+  },
+  {
+   "side": "east",
+   "index": 2,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4265,
+   "line2009": [
+    [
+     172.46888,
+     -413.48624
+    ],
+    [
+     166.72725,
+     -414.03527
+    ]
+   ],
+   "rawFit2025": [
+    [
+     167.03571428571428,
+     -415.1642857142857
+    ],
+    [
+     172.75,
+     -414.50714285714287
+    ]
+   ],
+   "use": [
+    [
+     167.0357,
+     -415.1643
+    ],
+    [
+     172.5012,
+     -414.5358
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.2948,
+    -1.075
+   ],
+   "clippedTotalM": 0.25,
+   "basis": "Exposed short end beside cars, partly inferred under canopy"
+  },
+  {
+   "side": "east",
+   "index": 3,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4266,
+   "line2009": [
+    [
+     172.16987,
+     -410.7521
+    ],
+    [
+     166.54176,
+     -411.31867
+    ]
+   ],
+   "rawFit2025": [
+    [
+     166.96428571428572,
+     -412.25
+    ],
+    [
+     172.39285714285714,
+     -411.64285714285717
+    ]
+   ],
+   "use": [
+    [
+     166.9643,
+     -412.25
+    ],
+    [
+     172.1873,
+     -411.6658
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.3228,
+    -0.911
+   ],
+   "clippedTotalM": 0.207,
+   "basis": "Two visible runs separated by shadow"
+  },
+  {
+   "side": "east",
+   "index": 4,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4267,
+   "line2009": [
+    [
+     171.85562,
+     -407.92845
+    ],
+    [
+     166.26536,
+     -408.50078
+    ]
+   ],
+   "rawFit2025": [
+    [
+     166.60714285714286,
+     -409.50714285714287
+    ],
+    [
+     172.17857142857144,
+     -408.87142857142857
+    ]
+   ],
+   "use": [
+    [
+     166.6071,
+     -409.5071
+    ],
+    [
+     171.8854,
+     -408.9049
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.3324,
+    -0.9747
+   ],
+   "clippedTotalM": 0.295,
+   "basis": "Interrupted by small tree shadow and pale car"
+  },
+  {
+   "side": "east",
+   "index": 5,
+   "type": "separator",
+   "TOA09_PAVE_MARK": 4268,
+   "line2009": [
+    [
+     171.53194,
+     -405.16601
+    ],
+    [
+     165.94753,
+     -405.7005
+    ]
+   ],
+   "rawFit2025": [
+    [
+     166.46428571428572,
+     -406.8142857142857
+    ],
+    [
+     171.75,
+     -406.20714285714286
+    ]
+   ],
+   "use": [
+    [
+     166.4643,
+     -406.8143
+    ],
+    [
+     171.5737,
+     -406.2274
+    ]
+   ],
+   "preclipCentroidDeltaM": [
+    0.3674,
+    -1.0775
+   ],
+   "clippedTotalM": 0.177,
+   "basis": "Faint continuous under tree shadow, plausible south limit"
+  }
+ ],
+ "hatch": {
+  "basis": "Bright diagonal marks between a vehicle and the aisle around photo col 375..427 row 440..464. Western and southern ends partially hidden. Neither the glyph nor wording can be reliably identified.",
+  "northOf": 4276,
+  "nearby2009": [
+   4277,
+   4278,
+   4503
+  ],
+  "actual": [
+   [
+    156.8571,
+    -430.5214
+   ],
+   [
+    160.5,
+    -430.05
+   ],
+   [
+    160.3286,
+    -428.85
+   ],
+   [
+    156.6857,
+    -429.3214
+   ]
+  ]
+ },
+ "omissions": [
+  "Duplicated west separator at \u2212440.4 already belongs to 3528",
+  "Isolated short marks north-west of hatch blocked by adjacent cars, 2009 SWALK and 3899 peninsula",
+  "Ambiguous bright areas near 4537 and tree shadows at south end",
+  "No restrictions or symbol faces inferred."
+ ]
+}

@@ -1,0 +1,41 @@
+--- a/scripts/hillside.mjs
++++ b/scripts/hillside.mjs
+@@ -1,3 +1,4 @@
++import {bendHedge} from './field/bend/hedge.mjs'
+ import {home4571,frontage4571,entry4571,record as eastRecord,openings as eastOpenings} from './field/east/house.mjs'
+ import {trim4571} from './field/east/trim.mjs'
+ import {eastHedge} from './field/east/garden.mjs'
+@@ -624,6 +625,7 @@
+     }
+   }
+  }
++ if(h.townStructure===4591)return bendHedge(m,h,plantings,lot)
+  if(h.townStructure===4571)return eastHedge(m,h,plantings,lot)
+  // Keep front hedges as instanced plants so they can use the same fine
+  // alpha edges and contact shading as understory outside the lot.
+--- a/scripts/field/east/garden.mjs
++++ b/scripts/field/east/garden.mjs
+@@ -1,3 +1,4 @@
++import {garden4591} from '../bend/hedge.mjs'
+ import {eastFlowers} from './flowers.mjs'
+ // Cherry Lane 4571. Preserve legacy border seeds, detached beds, mailbox and
+ // all neighbouring plantings. Only the clumps on 1078 and 2427 move.
+@@ -6,6 +7,7 @@
+ import {random} from '../../../src/geo.js'
+ 
+ export function detachedGarden(h){
++ if(h.townStructure===4591)return garden4591(h)
+  if(h.townStructure!==4571)return h
+  const old=frontage4571(h)
+  return {...old,drive:{...old.drive,surface:old.drive.surface.grain}}
+--- a/scripts/orchard-garden.mjs
++++ b/scripts/orchard-garden.mjs
+@@ -135,7 +135,7 @@
+       const line=Math.cos((u+v*axis+.09*Math.sin(v*.25)+.078*Math.sin(u*.83))*(2.53+.14*(h.id%4)))
+       turf[i]+=a*(offset+Math.tanh(1.7*line)*.065)
+       weight[i]+=a
+-      const [su,sv]=h.townStructure===4571?h.local(h.x+x,h.z+z):[u,v]
++      const [su,sv]=h.townStructure===4571||h.townStructure===4591?h.local(h.x+x,h.z+z):[u,v]
+       for(let [l,t,r,b] of h.parts){
+          const k=Math.hypot(Math.max(l-su,0,su-r),Math.max(t-sv,0,sv-b))
+          if(k<4.5)shade[i]=Math.max(shade[i],.708*Math.exp(-k*.83))

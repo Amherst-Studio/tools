@@ -1,0 +1,17 @@
+# Strong Street at Wildwood Driveway · evidence only
+
+Run `node scripts/field/strong/check-evidence.mjs` from the project root. The check also works from another directory when given an absolute script path. It reads [evidence.json](evidence.json), the project's OSM extract and the local caches. It works offline, keeps the samples in memory and writes no outputs. It does not test the shipped game.
+
+## What the sources support
+
+- [MassDOT project 606229, June 1, 2011, sheet 12](https://www.amherstma.gov/DocumentCenter/View/4985#page=12) shows a diagonal 8 ft crossing across the driveway, R1-1 and one oblique stop line. The earlier line carries a removal callout. The check verifies the PDF hash. Reading those annotations was a visual review.
+- [MassGIS spring 2025 imagery](https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery) from the [state tile service](https://www.arcgis.com/home/item.html?id=a3bbd504c80746ac9aedc7b5ca4e0d00) resolves twelve bright bars between (41.79, 206.86) and (55.19, 200.98), roughly 1.33 m apart. The oblique stripe runs from (49.13, 206.27) to (55.81, 203.82). No second stripe is apparent near z210. The script fits the stripe and two rails from brightness peaks. It uses estimated endpoints and does not independently establish the absence of worn paint.
+- [Amherst 2009 landbase](https://www.arcgis.com/home/item.html?id=8ac63f8b93674729b2c7c0a3bb53ac39) © Town of Amherst, University of Massachusetts Amherst and Infotech Enterprises Ltd., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Six features projected from EPSG 2249 identify earlier crossing edges, walk ends, sign 11671 and light pole 11672. The survey predates the 2011 plan.
+- [2015 USGS lidar](https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/ept.json) places four non-ground samples near the historical sign at a mean (57.48, 205.92), rising 1.93–2.14 m above nearby median ground. Six samples within 0.31 m of the historical light pole at (60.96, 201.07) rise 1.67–9.80 m. These returns support upright objects. They cannot establish the sign face, fixture design or current position.
+- [Way 9058438](https://www.openstreetmap.org/way/9058438) and [node 6304679630](https://www.openstreetmap.org/node/6304679630) © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. The December 12, 2026 project extract labels the pedestrian crossing uncontrolled. The outbound vehicle stop comes from separate plan evidence.
+
+Positions are metres east and south in the game. Allow roughly 0.15–0.30 m within each paint run, 0.4–0.7 m near each landing and at least 0.5–1 m across survey dates. The numerical comparisons enforce repeatable calculations. They do not imply millimetre field accuracy, current legal compliance or a raised crossing at this location.
+
+## Local inputs
+
+[check-evidence.mjs](check-evidence.mjs) needs the project's Node environment, `@napi-rs/canvas`, `src/road-survey.json`, `.cache/farmroad/plans.pdf` and the four pinned `.cache/road-survey/{column}-{row}.jpg` files. [read-evidence.py](read-evidence.py) runs under the existing `.cache/alignment/tools` and `.cache/roof-scan/venv` Python environments. It checks `.cache/alignment/Amherst_MA_Basemap_2009.lpk`, then the USGS project folder under `.cache/roof-scan`, including `ept.json` and ten `ept-data` blocks. Each block entry records the file name, source count, SHA-256 and retained count. All referenced archives and images remain outside this directory.

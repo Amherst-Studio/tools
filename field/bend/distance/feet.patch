@@ -1,0 +1,55 @@
+--- a/Unity/Assets/Amherst/BendHouses.cs
++++ b/Unity/Assets/Amherst/BendHouses.cs
+@@ -38,8 +38,21 @@
+             // Selected [0,a), [b,c) become one static mesh. Preserve every
+             // remaining vertex, even unindexed triplets left by the earlier
+             // paving transfers. In particular, never recreate an erased face.
+-            var dst=new SurfaceBuffers{vertexCount=n,vertices=new Vector3[n],
+-                normals=new Vector3[n],uv=new Vector2[n],groups=new List<int>[src.groupCount]};
++            // Offsets from the start of boards() in each pack, audited
++            // from the authored posts and stair toes. Omit old 7741 for 4591.
++            int[] feet=packet switch{
++                1=>new[]{572,620,668,716,1208,1256,1400,1448,1568,1616,1664,2160,2356},
++                3=>new[]{596,644,692,740,788,1460,1508,1556,1892,1940,2108,2156,2520,2764},
++                4=>new[]{700,748,796,844,892,1516,1564,1744,1792,2032,2080,2128,2176,2732,2856},
++                5=>new[]{608,656,704,752,1304,1352,1532,1580,1712,1760,1808,2304,2476},
++                6=>new[]{604,652,700,976,1024,1132,1180,1228,1588,1636,1684},
++                7=>new[]{632,680,728,776,1340,1388,1640,1688,1736,2184,2284},
++                8=>new[]{464,512,644,692,836,884,1088,1136,1548,1768},
++                _=>System.Array.Empty<int>()
++            };
++            int size=n+24*feet.Length;
++            var dst=new SurfaceBuffers{vertexCount=size,vertices=new Vector3[size],
++                normals=new Vector3[size],uv=new Vector2[size],groups=new List<int>[src.groupCount]};
+             CopyBendLeafRange(src,0,dst,0,a);
+             if(c>b)CopyBendLeafRange(src,b,dst,a,c-b);
+             var materials=new List<Material>();
+@@ -68,6 +81,28 @@
+                 materials.Add(i==14?hearthGlass:fronts[i]);
+             }
+             if(selected!=n)throw new InvalidDataException("Incomplete Bend house "+packet);
++            // Preserve the signed mesh. Four vertical faces continue each
++            // post below its base, at least 91 mm below the close terrain.
++            // Retain the existing 021 winding, normals and swatch UVs.
++            int next=n,first=0;
++            foreach(int foot in feet)for(int side=4;side<12;side+=2){
++                int begin=b+3*(foot+side);
++                var swatch=dst.groups[0];
++                int q=begin-b+a;
++                while(first<swatch.Count&&swatch[first]<q)first+=3;
++                if(begin+6>c||first+6>swatch.Count||swatch[first]!=q||swatch[first+3]!=q+3)
++                    throw new InvalidDataException("Bend footing tag "+packet);
++                float baseY=src.vertices[begin].y;
++                if(src.vertices[begin+1].y!=baseY||src.vertices[begin+2].y<=baseY||
++                   src.vertices[begin+5].y!=baseY||Mathf.Abs(src.normals[begin].y)>.0001f)
++                    throw new InvalidDataException("Bend footing shape "+packet);
++                CopyBendLeafRange(src,begin,dst,next,6);
++                for(int v=0;v<6;v++){
++                    dst.vertices[next+v].y=v==0||v==1||v==5?baseY-1.66f:baseY;
++                    dst.groups[0].Add(FlipIndex(next+3*(v/3),next+v));
++                }
++                next+=6;
++            }
+             // Array.Copy in CopyBendLeafRange handles overlapping spans.
+             if(b>a)CopyBendLeafRange(src,a,src,0,b-a);
+             CopyBendLeafRange(src,c,src,b-a,src.vertexCount-c);

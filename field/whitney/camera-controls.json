@@ -1,0 +1,33 @@
+{
+  "player": "Amherst Strong",
+  "evidence": "cffecf86778db36d9e60bbe3cf2e3e5ad867aecec517ed8cbd5d9eb5131d29f7",
+  "views": {
+    "source": "output/whitney-before",
+    "sha": "f7d4bfb1ed1c20936c270cc5f8fce3772acdb66e6c82a498d72eb84e19ec837d",
+    "hashes": {
+      "harvard-eastbound": "57cdd510287bbe1d0c44ed19b8aa8205a2985b5d9449eef9f900c73506ccb073",
+      "harvard-westbound": "55ab7492561918f25c15b59696fbf16f800eb83abd68491bac144980f9678158",
+      "whitney-northbound": "80b08315af6b1810a005592e11de01021cd2034dbbce43f67aaf5522dbcb85fd",
+      "whitney-southbound": "1e2e88d53aa5a91893f8f8038efc681aaadf028dda12b78711c8c4aa293043de",
+      "harvard-west-sign": "f9f0f5aa283181fd06cf4b5e346f3e9ed441b0d699713c38b9344a23bd9a49f7",
+      "harvard-east-sign": "6bb5323ba2b6d4ecbf1e16bb74da482b17828d34f968b7e54147c3ae248a4afb",
+      "whitney-walk-north": "d21b876ba32432229ab959cb4a212586adb4173415aa3d905ca5143f19a4eb3e",
+      "whitney-walk-south": "47cf4a837c3341f20f8d7fca8e70a2381e981e426435894aaabde6758dd35957",
+      "whitney-curve": "0fa44752880b936105a68cd6831bd272efb7929e0577f7755a57c9a389efff8e",
+      "whitney-houses": "3b45eed442ad40221f956697c8fb34b2b422c027939cc49fab4a1b8eecd90095",
+      "whitney-oblique": "c03266a5c85ead99b2fa41b3d2e5aaf661ba7cbd6019e2d65c6d0200aef55545",
+      "whitney-plan": "f8f732582d01c0df8a101e8ee968a281295e32a2771375eff53f6ddc43dc9695"
+    }
+  },
+  "extra": {
+    "source": "output/whitney-before-extra",
+    "sha": "61fde797abbb6f9a1dac4dd2629e6695f5baf2a7202a7158eaaf0747d0c6d30d",
+    "hashes": {
+      "whitney-north-lip": "5ca73561847e7405c16b64936dda5d8c43e3833b8dbcc7039a11ea49e0a7647d",
+      "whitney-south-lip": "89770da73e3dbcc1ed573af0ce052fdf6b156050a8db9f015e4f960db1bc51d9",
+      "whitney-street-name": "c8092bbd877f4d790cb450023cd7b00bdc2bdd165318c8d84fb421640c16e44f",
+      "harvard-leave-east": "907d92e74ea11b5d46b675db2f3f48b5dd0e43f7a69f653bbd211a36a2a76682",
+      "harvard-leave-west": "9327ae181db52f328fb5dc917afadf248c8c8160e21e80bea53d9d0fbbaff9a1"
+    }
+  }
+}

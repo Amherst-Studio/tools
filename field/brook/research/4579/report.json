@@ -1,0 +1,112 @@
+{
+  "baseline": ".source-versions/linden-pond-01",
+  "record": "117181_905945",
+  "packet": 7,
+  "cell": "5,-8",
+  "surveyedLineLength": 6.181876740425473,
+  "surveyIntrusion": 1.5110847427207785e-05,
+  "collisionRow3": 0.9492074076633212,
+  "blockedWithRadius024": 2.757617407079066,
+  "surveyWalkArea": 24.90749406602065,
+  "coveredByWalk": 23.797953944980563,
+  "underCollision": 1.0701848289122196,
+  "shapeOnlyProbe": {
+    "startXZ": [
+      733.1513287363698,
+      -1070.9469843651523
+    ],
+    "endXZ": [
+      738.1909794985435,
+      -1072.5057386069914
+    ],
+    "width": 0.48,
+    "stopsShort": 0.52,
+    "length": 5.40883485242273,
+    "clearance": {
+      "packedTopBoundary": 0.26965,
+      "walkBoundary": 0.26850808000000015,
+      "models": 0.267907029996894,
+      "solid": 0.3859483459053676
+    },
+    "liftRange": [
+      0.035996417032826855,
+      0.03600226087266378
+    ],
+    "maxStep": 0.0022541130605304716,
+    "samples": 85
+  },
+  "hostas": [
+    {
+      "span": [
+        166072,
+        166186
+      ],
+      "before": [
+        734.1348266601562,
+        -1071.306884765625
+      ],
+      "proposal": [
+        735.4803118001604,
+        -1070.2630122935154
+      ],
+      "beforeOverlapWalk": 0.2825155296722301,
+      "beforeOverlapLine": 0.12336593578235748,
+      "beforeY": -18.704179763793945,
+      "adjustedY": -18.607140221337072,
+      "resampleY": 0.09703954245687285,
+      "rootDepth": 0.06
+    },
+    {
+      "span": [
+        166186,
+        166300
+      ],
+      "before": [
+        734.1344604492188,
+        -1070.946533203125
+      ],
+      "proposal": [
+        735.4799455892229,
+        -1069.9026607310154
+      ],
+      "beforeOverlapWalk": 0.1829454077466861,
+      "beforeOverlapLine": 0.0,
+      "beforeY": -18.687068939208984,
+      "adjustedY": -18.589134850243322,
+      "resampleY": 0.09793408896566191,
+      "rootDepth": 0.06
+    }
+  ],
+  "proposedHullClearances": {
+    "walk": 0.56458,
+    "surveyWalk": 0.5656,
+    "adjacent": 1.19196,
+    "stairs": 1.1838,
+    "surveyWall": 0.36298,
+    "drive": 2.18789,
+    "asphalt": 2.1879,
+    "walls": 0.4608,
+    "building": 0.59461,
+    "actual": 0.0948,
+    "route": 1.48197
+  },
+  "closestInstancedOrigin": [
+    0.6094269397265785,
+    54
+  ],
+  "closestFullCardEnvelope": [
+    0.08747844804074069,
+    54
+  ],
+  "stagedGate": [
+    [
+      88,
+      0,
+      1,
+      4,
+      -1.06,
+      -1.3
+    ]
+  ],
+  "note": "Geometry-only replay. Probe excludes last 52 cm. House, route and parked collision are unchanged. Crown translations inferred within 0.2 mm from Float32 roots and source yaw. Full card envelopes include transparent corners. Coat, camera, door, and runtime contact have not been tested."
+}

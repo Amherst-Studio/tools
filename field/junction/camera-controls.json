@@ -1,0 +1,54 @@
+{
+  "player": "Amherst Whitney",
+  "views": {
+    "source": "output/junction-before",
+    "sha": "7b4d0e88069aa8ec064c447b46ce21dc85d6115b47e5cf57aa543255ca17bec7",
+    "hashes": {
+      "junction-from-north": "eae9b949a8635f797fb34397bf508d8ccca19b191324f7f4540021ce66e4138b",
+      "junction-from-south": "67d8e8c009f7c461c2c3186cae988403529b05ce837faa824f641f0d69bba35c",
+      "junction-main-east": "1db45f793b52c139d392842f8949996d8c76286c62b8f538a3de3b908dce3d20",
+      "junction-main-west": "c08328569c1f37121a5f021337576298c81d2c8b6096e849955aad66733f6290",
+      "junction-leave-north": "672fbdb1bf27a5231744aa5f56e53181adeb3d3782e09ba340ca8ee7ba44db3a",
+      "junction-leave-south": "3905548e9369dee93f7ebdbecc5cf24b1086b331111e876fc1dd71ca06588da5",
+      "junction-walk-ne": "e7803e6b00a5f0364d636dbcbd73a85215779ee7aeaf4d8cacb142add3ea9557",
+      "junction-walk-nw": "77020eb3cdcdf0cbb3da158bf9d61db057262931bcb4e595360d6a0bc97467e8",
+      "junction-walk-se": "f11040ed74c600bf89ee45bb213a81c3a22d058130224b679df6c7904d011036",
+      "junction-walk-sw": "7742ec9ca1a4df2cd2ce59311da6048e6e253d817bdc76c3400b08e812233385",
+      "junction-oblique": "1b14f2b2152d5ec45b9f36f3d734f9d8aa439628de89a20604f5c4d3472b5a5b",
+      "junction-plan": "e5c3fb9e0bbf1a868d76e0299d9231c48a5f74354b806793faaab6ad4266b6d9"
+    }
+  },
+  "extra": {
+    "source": "output/junction-before-extra",
+    "sha": "885319edb52b4059abfb71c551fcbfe299402342378f881305780abe23d1a240",
+    "hashes": {
+      "junction-sign-north": "f036b47f19ba3c4d6fa5a09d4bb7e30ba147575aee237a360be6be1ffd2c2bc7",
+      "junction-sign-south": "f6548ea46a8aca4f493f99b84d82d6008a9c6fa08c4ed14ff1a713ad257380a8",
+      "junction-lip-ne": "7736b20fe9eb72290bddd650c1fd2b255c5ad4f9a8909e4fa0f48ea7c96734ee",
+      "junction-lip-sw": "57fa37a5159f7d6bc99da272171c3e658439b21f387856eae3c4b92b4525a204",
+      "junction-blade": "693a0ba499681e0ed52e00aecc8ee197a46382febc0b41a2e50c266559b344c6",
+      "junction-roofs-north": "4195c339166f579f3c15b99ec4f9315173b9472f74bffcace74a143a9fe1ce53",
+      "junction-roofs-south": "c8c39a29638675f335cde4f74d12952691dda7dea61cb6fd5e6c21a0b9d87c72"
+    }
+  },
+  "landmarks": {
+    "source": "output/junction-before-landmarks",
+    "sha": "2ecc0cd83397478acb3ae2b8b55e684eca020aba41dedc387b008acf9a12b95e",
+    "hashes": {
+      "junction-toward-east": "1ae1da1e017823a97ad2e7014fbc03fbe31a309281ba933586acddf9de8decae",
+      "junction-toward-west": "45789f1d949d7e30fd183179ab21a3e7e86e01290de5ec14732c763ac17b8025",
+      "junction-west-main": "8ff990f60ba6b7ab43726a7fe487558f178bf8c16972cb372708ebc07ee2584a",
+      "junction-east-main": "a2970bd9615f65dbfd0d85546d1906d4c68be9471b76e6e8c9a1a2fdbb3f3669",
+      "junction-west-door": "e472a51fa81d0fac59962c53988bd07d2c719f3fb892b400ffdd7d6a5c72d484",
+      "junction-east-door": "95357468ee8b517b99a88279a7cdb785a0545ec01e4d9cf74caa6725344e9148",
+      "junction-west-drive": "2445fb56c5e2a44a24e43c3a2bbe5ef66463d33dbd4a4784de8050444cdf1572",
+      "junction-east-drive": "a618a1465959c245f8f025cf0b6eea01db164c8868e932cb8a18758a039f7f5e",
+      "junction-west-side": "ed25d3af6df982c86366876340be4e2eab074eb42a26ac4da1bc6c6428aa8e37",
+      "junction-east-side": "b8aef11728852dfb14d77492c0d19a068d3a970a268d46a746aa6f9673ad8d37",
+      "junction-west-corner": "7e5ef676a0cee89607fd136363787cd88263168afdbde62e05026f461ca73d11",
+      "junction-east-corner": "6b83711f6624a9e3ef3eaf44ccb882a1883f7a2cd06854f360a073c75e4c8a5f",
+      "junction-west-roof": "1279da6f7ab2d530ce9e838235ff30fae5cda44f4cd47f9247e62a05e8909968",
+      "junction-east-roof": "1b27500ecb2229afcf754b40082d26a4083837646b3148aeb7d59733e225b506"
+    }
+  }
+}

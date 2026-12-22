@@ -1,0 +1,113 @@
+--- a/scripts/check-loop.mjs
++++ b/scripts/check-loop.mjs
+@@ -10,6 +10,8 @@
+ import {height} from './graded-height.mjs'
+ import survey from '../src/loop-roofs.json' with {type:'json'}
+ import trees from '../src/loop-trees.json' with {type:'json'}
++import bend from './field/stroll/next/roof/candidate.json' with {type:'json'}
++import lot from './field/bend/lot.json' with {type:'json'}
+ const assets='Unity/Assets/Resources/'
+ const path='Unity/Assets/StreamingAssets/Amherst/'
+ const mesh=read(assets+'Cherry.bytes')
+@@ -24,11 +26,14 @@
+ }
+ const dir=JSON.parse(read(path+'index.bin')),pack=read(path+'world.bin')
+ const boxes=[]
++let eastBoxes
+ for(const key of ['4,-8','5,-8']){
+  const [off,n]=dir[key],raw=inflateSync(pack.subarray(off,off+n))
+- boxes.push(...JSON.parse(raw.subarray(4,4+raw.readUInt32LE()))[1])
+-}
+-let wings=0,registered4571=0
++ const rows=JSON.parse(raw.subarray(4,4+raw.readUInt32LE()))[1]
++ if(key==='5,-8')eastBoxes=rows
++ boxes.push(...rows)
++}
++let wings=0,registered4591=0,registered4571=0
+ for(const h of survey.homes){
+  if(h.x===662)continue // Hand-made porch, steps and rail at Home.
+  if(h.record==='117144_905893'){
+@@ -46,6 +51,37 @@
+   registered4571++
+   continue
+  }
++ if(h.record==='117164_906002'){
++  // Preserve the old address, datum and original two-part record. Only
++  // collision rows 4 and 5 on 5,-8 become one wall, two rails and a lamp.
++  assert.deepEqual([h.record,h.x,h.z,h.base],[bend.record,...bend.origin,bend.datum])
++  assert.deepEqual([h.yaw,h.parts],[lot.prior.yaw,lot.prior.parts])
++  assert.equal(bend.townStructure,4591)
++  assert.equal(bend.outline.length,22)
++  assert.equal(eastBoxes.length,8)
++  const [[cx,cz,width,depth,yaw,ring],left,right,lamp]=eastBoxes.slice(4)
++  assert.equal(yaw,bend.yaw)
++  assert.equal(ring.length,44)
++  const c=Math.cos(yaw),s=Math.sin(yaw)
++  const U=bend.outline.map(q=>q[0]),V=bend.outline.map(q=>q[1])
++  const size=a=>Math.max(...a)-Math.min(...a)
++  assert(Math.abs(width-size(U)-.004)<1e-9&&Math.abs(depth-size(V)-.004)<1e-9)
++  for(const [i,[u,v]]of bend.outline.entries()){
++   const x=h.x+c*u-s*v,z=h.z+s*u+c*v
++   assert(Math.hypot(x-ring[i*2],z-ring[i*2+1])<1e-8,'4591 lost surveyed corner '+i)
++   assert(Math.abs((x-cx)*c+(z-cz)*s)<=width/2-.00199&&Math.abs((z-cz)*c-(x-cx)*s)<=depth/2-.00199,'4591 broad-phase bounds')
++  }
++  // Endpoints of the fitted handrails on measured stair 7741.
++  for(const [actual,expected] of [[left,[733.27996711,-1130.55296901,2.59549696,.104,.685555175]],
++                                   [right,[732.57824437,-1129.68400451,2.60963619,.104,.685540539]]]){
++   assert.equal(actual.length,6)
++   assert.deepEqual(actual[5],[])
++   assert(expected.every((value,i)=>Math.abs(actual[i]-value)<1e-8),'7741 handrail placement')
++  }
++  assert.deepEqual(lamp,[...lot.light,.17,.17,bend.yaw,[]])
++  registered4591++
++  continue
++ }
+  for(const [l,t,r,b] of h.parts){
+   const x=h.x+Math.cos(h.yaw)*(l+r)/2-Math.sin(h.yaw)*(t+b)/2
+   const z=h.z+Math.sin(h.yaw)*(l+r)/2+Math.cos(h.yaw)*(t+b)/2
+@@ -54,8 +90,9 @@
+  }
+ }
+ assert.equal(registered4571,1)
++assert.equal(registered4591,1)
+ const half=(mesh.length-76)/2
+-let area=0,windows=0,drive=0,maxOffset=0,overlap=0
++let area=0,drive1090=0,windows=0,drive=0,maxOffset=0,overlap=0
+ const near=[],pavement=[]
+ for(let i=76;i<76+half;i+=36){
+  const layer=mesh.readFloatLE(i+half)
+@@ -63,8 +100,11 @@
+  if(layer!==-2)continue
+  drive++
+  const x=mesh.readFloatLE(i),z=mesh.readFloatLE(i+8)
+- area+=Math.abs((mesh.readFloatLE(i+12)-x)*(mesh.readFloatLE(i+32)-z)-
++ const patchArea=Math.abs((mesh.readFloatLE(i+12)-x)*(mesh.readFloatLE(i+32)-z)-
+                 (mesh.readFloatLE(i+24)-x)*(mesh.readFloatLE(i+20)-z))/2
++ area+=patchArea
++ const a=(x+mesh.readFloatLE(i+12)+mesh.readFloatLE(i+24))/3,b=(z+mesh.readFloatLE(i+20)+mesh.readFloatLE(i+32))/3
++ if(inside(a,b,lot.lot.ring.flat()))drive1090+=patchArea
+  for(let j=i;j<i+36;j+=12){
+   const x=mesh.readFloatLE(j),y=mesh.readFloatLE(j+4),z=mesh.readFloatLE(j+8)
+   const gap=curbGap(x,z)
+@@ -122,7 +162,20 @@
+ },0))*.5
+ const delta1078=garageArea-92.21317501
+ assert(Math.abs(delta1078-4.80468338)<.001,'Review 1078 garage tie')
+-assert(windows>240&&Math.abs((area-tieArea-delta1078)-1400.53)<.12&&maxOffset<.0003&&overlap<.12)
++// Driveway 1090 retains the original throat. Derive its adjustment from
++// both source polygons and independently check the paved face coverage.
++const original1090=fronts['723.7']
++assert.equal(original1090.id,1090)
++assert.equal(lot.lot.id,1090)
++assert.deepEqual(original1090.ring,lot.prior.ring)
++const signedArea=r=>Math.abs(r.reduce((n,[x,z],i)=>{
++ const [u,v]=r[(i+1)%r.length]
++ return n+x*v-z*u
++},0))*.5
++const delta1090=signedArea(lot.lot.ring)-signedArea(original1090.ring)
++assert(Math.abs(delta1090-6.69833585)<.00001,'Review 1090 garage tie')
++assert(Math.abs(drive1090-signedArea(lot.lot.ring))<.001,'1090 private drive surface')
++assert(windows>240&&Math.abs((area-tieArea-delta1078-delta1090)-1400.53)<.12&&maxOffset<.0003&&overlap<.12)
+ // Inspect final serialized surfaces, independent of the lot generator.
+ const field=read(assets+'YardSurface.bytes')
+ assert.equal(field.length,864*768*4)
