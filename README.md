@@ -2,7 +2,7 @@
 
 Map generation, asset preparation, browser builds and playtest checks for The Long Way Home.
 
-Clone the organization’s **workspace** repository with submodules. It pins this repository
+Clone the organization’s [workspace](https://github.com/Amherst-Studio/workspace) repository with submodules. It pins this repository
 at `scripts/` alongside the game in `Unity/`. Run commands at the **workspace root**.
 
 - Run `python3 assets.py` and `npm ci` to restore inputs and Node dependencies.
