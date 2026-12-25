@@ -239,8 +239,27 @@ function main(){
    options[arg]=args.shift()
  }
  const gold=json(new URL('property-signatures.json',import.meta.url))
+ // Eastbank replaced both 4571 wing boxes with the surveyed footprint
+ // and two front rails (field/east/pack.mjs). Keep the dated reference
+ // intact for --before and the Homeward and Hearth comparisons.
+ const east='117144_905893'
+ if(!options['--before']){
+    const yaw=2.967129565121529
+    const solids=ordered([
+      [706.5440394320095,-1015.9284927679344,21.3890545,9.1886755,yaw,[
+        717.8713816,-1013.2619066,708.2003037,-1011.5573311,704.0892989,-1010.832708,
+        704.0185383,-1011.2342454,696.7406772,-1009.9514602,695.3212196,-1018.0020615,
+        702.5528696,-1019.2767014,702.448339,-1019.8696749,716.2765581,-1022.3070222
+      ]],
+      [709.6162928833223,-1021.6637296306229,.138,1.01,yaw,[]],
+      [708.4542054277168,-1021.4589059368657,.138,1.01,yaw,[]]
+    ])
+    gold.records.find(r=>r.id===east).boxes=solids.length
+    gold.result.properties[east].colliders=solids
+ }
  const {result,files}=compare(gold.records,options['--after']||'Unity/Assets',options['--before'])
  const expected=gold.result
+ assert.deepEqual(result.properties[east].colliders,expected.properties[east].colliders,east+' colliders')
  if(!options['--before'])for(const k of Object.keys(expected.packets)){
     const {index,packed}=expected.packets[k]
     expected.packets[k]={index,packed}
