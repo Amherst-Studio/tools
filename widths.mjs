@@ -180,6 +180,20 @@ for(const [id,osm,values]of [[809,9058438,[9.144,9.144,9.144]],[808,9058435,west
  if(t!==0||p.length!==values.length*2||survey.wayIds[id]!==osm||roadProfiles.has(p))throw Error('Review Wildwood drive')
  roadProfiles.set(p,values)
 }
+// The real pavement of every other street: the town's 2009 survey, else the state's road list (geo/out/widths/profiles.py).
+// Places fitted by hand above keep their own edges. STANDARD_WIDTHS=1 builds with the old class widths, for comparison.
+import libraryCrossings from '../src/library-crossings.json' with {type:'json'}
+import streets from '../src/street-widths.json' with {type:'json'}
+export const fittedByHand=new Set([...Object.keys(registration.profiles).map(Number),...evidence.filter(e=>e.loop).map(e=>e.id),565,871,2529,477,4863,
+ 553,473,963, // Harvard Avenue at Whitney and Whitney at Main, stop lines set from the 2025 ortho
+ 923,637,600,4879, // Amity and Pleasant Street signal, stop lines set from the 2025 ortho
+ ...roads.flatMap(([,t,p],i)=>t>0&&libraryCrossings.some(q=>p.some((x,k)=>k%2===0&&Math.hypot(x-q.anchor[0],p[k+1]-q.anchor[1])<.1))?[i]:[])])
+for(const [id,osm,,values] of process.env.STANDARD_WIDTHS?[]:streets.streets){
+ const p=roads[id][2],own=roadProfiles.get(p)
+ if(survey.wayIds[id]!==osm||values.length*2!==p.length)throw Error('Review street width '+id)
+ if(own&&!evidence.some(e=>e.p===p)||fittedByHand.has(id))continue
+ if(own)own.splice(0,own.length,...values);else roadProfiles.set(p,values)
+}
 export const width=(t,name,p)=>roadProfiles.get(p)||roadWidth(t)
 export function edgeWidth(t,p,k,ratio=.5){
  const a=roadProfiles.get(p)
