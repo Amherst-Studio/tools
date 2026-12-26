@@ -93,7 +93,7 @@ import {siteMesh,blueWall,marketCar,marketGround} from './village.mjs'
 import {paveSouthReturn} from './cherry-throat.mjs'
 import {sweepCorners} from './cherry-corners.mjs'
 import hedges from './hillside-verges.mjs'
-import map from './map-native.mjs'
+import map,{centredRoutes} from './map-native.mjs'
 import mill from '../Unity/Assets/Resources/MillSurvey.json' with {type:'json'}
 globalThis.document={createElement:()=>createCanvas(32,32)}
 const src='native/data/',dest='Unity/Assets/StreamingAssets/Amherst/'
@@ -371,7 +371,7 @@ for(let j=0;j<14;j++){
  items.push(u32(body.length),body)
 }
 write(dest+'world.bin',Buffer.concat(slices));write(dest+'index.bin',JSON.stringify(index))
-write(dest+'routes.bin',JSON.stringify(schoolStops(JSON.parse(read(src+'routes.bin')),region)))
+write(dest+'routes.bin',JSON.stringify(schoolStops(centredRoutes(JSON.parse(read(src+'routes.bin'))),region)))
 write(dest+'kit.bin',Buffer.concat(items))
 await import('./native-houses.mjs')
 write('Unity/Assets/Resources/Hadley.bytes',hadley.skyline)

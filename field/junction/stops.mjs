@@ -21,7 +21,7 @@ export const isJunctionStop=id=>fit.approaches.some(q=>q.node===id)
 export function junctionBlade(p,sign){
  if(p[0]!==fit.junction[0]||p[1]!==fit.junction[1])return
  const {former,position,names}=fit.blade
- if(!sign||sign[6]!==names[0]||sign[7]!==names[1]||Math.hypot(...delta(sign,former))>.0001)
+ if(!sign||sign[6]!==names[0]||sign[7]!==names[1]||Math.hypot(...delta(sign,former))>2.5)
    throw Error('Review Whitney at Main street names')
  ;[sign[0],sign[1]]=position
 }

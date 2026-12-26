@@ -1,3 +1,4 @@
+import lines from '../src/street-lines.json' with {type:'json'}
 import drive from '../src/wildwood-drive-registration.json' with {type:'json'}
 import wildwood from '../src/wildwood-registration.json' with {type:'json'}
 import grantwood from '../src/grantwood-registration.json' with {type:'json'}
@@ -48,6 +49,23 @@ const roads=raw.roads.map(row=>{
 if(hits.size!==steps.size||updated.size!==affected.size||driveTies.size!==drives.size)throw Error('Registration does not match source topology')
 // Move tagged features with their node. This includes the marked
 // crossings west of East Pleasant and east of Pine Hollow.
-export const survey={...roadSurvey,points:roadSurvey.points.map(([id,x,z,tag])=>
- [id,...(steps.get(x+','+z)??[x,z]),tag])}
-export default {...raw,roads}
+// Then every other street of Amherst moves onto the middle of its surveyed pavement (geo/out/widths/lines.py).
+// STANDARD_WIDTHS=1 leaves them where they were, for comparison.
+const middle=new Map(process.env.STANDARD_WIDTHS?[]:lines.steps.map(([x,z,u,v])=>[x+','+z,[u,v]]))
+function centred(pts){
+ let out
+ for(let i=0;i<pts.length;i+=2){
+   const q=middle.get(pts[i]+','+pts[i+1])
+   if(q){out??=pts.slice();out[i]=q[0];out[i+1]=q[1]}
+ }
+ return out||pts
+}
+export function centredRoutes(routes){
+ for(const r of routes.roads)r[2]=centred(r[2])
+ for(const n of routes.nodes){const q=middle.get(n[0]+','+n[1]);if(q)[n[0],n[1]]=q}
+ return routes
+}
+export const survey={...roadSurvey,points:roadSurvey.points.map(([id,x,z,tag])=>{
+ const q=steps.get(x+','+z)??[x,z]
+ return [id,...(middle.get(q.join())??q),tag]})}
+export default {...raw,roads:roads.map(r=>{const p=centred(r[2]);return p===r[2]?r:[r[0],r[1],p]})}

@@ -373,7 +373,7 @@ for(const n of junctions){
    fitBlade(n.p,sign)
    junctionBlade(n.p,sign)
    if(n.p[0]===blade.junction[0]&&n.p[1]===blade.junction[1]){
-     if(!sign||sign[6]!==blade.name[0]||sign[7]!==blade.name[1]||len(sign,blade.former)>.0001)
+     if(!sign||sign[6]!==blade.name[0]||sign[7]!==blade.name[1]||len(sign,blade.former)>2.5)
        throw Error('Review the surveyed Harvard and Whitney street-name corner')
      ;[sign[0],sign[1]]=blade.position
    }
