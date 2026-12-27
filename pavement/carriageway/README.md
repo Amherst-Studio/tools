@@ -15,3 +15,18 @@ One place groups witnesses of the same kind within five metres, transitively. Ju
 Replacement graphics reuse existing 13-byte records in the same packets. Keep paint.bin together with paintfix.bin. The edgefix list, packet offsets, world metadata, traffic paths and ground pages are unchanged. The diagnostic plates use material colors, the ground distance pages, terrain, triangle heights, Kerb17 lift, and the two active paint suppression lists. They omit dynamic objects, shaders and traffic.
 
 The junction test preserves two-leg changes of name or width. For three legs, check directions, route identity and outward tangents. The paired legs must be within 50 degrees of each other and within 35 degrees of the continuation. Keep junction clearance at mapped signals and crossings within six metres, at circles and on short rotary connectors. The University taper uses the original quantized caps on road 4839. Bake from the original matched inputs because an already suppressed packet cannot supply the missing stripes.
+
+## Flat mouth check
+
+With the same GAME and SOURCE, run python -B flat5.py STAGE to reject
+flat conflicts, or append --repair to update a round-four staging copy
+and read it back. The normal complete3.py bake and check include this gate.
+The repair collapses suppressed triangles in place as PaintClean does.
+Retain both lists and always use original source packets for a fresh bake.
+
+Use the asphalt distance pages at the triangle centroid and twelve points
+0.92 m away around it. Check shoulder pairs at real junctions and service
+entrances. At service roads only interrupt a parallel white edge stripe
+over a transverse branch. Retain through paint near divided transitions.
+The existing scan3 gate handles general junction lane paint. Survey-specific
+cuts cover the University throat and the Russell crosswalk returns.

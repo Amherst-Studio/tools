@@ -1,7 +1,7 @@
 """Reject open islands, orphan walks, paint shoulders and stripe conflicts on readback."""
 from stripe3 import *
 from verify3 import *
-import shutil
+import shutil,flat5
 def groups(events):
  result=[]
  bykind=defaultdict(list)
@@ -46,6 +46,10 @@ def check(src):
 def pass3(src,dst,only=False,views=False):
  src=Path(src).resolve();dst=Path(dst).resolve()
  args,mesh,paint,special=check(src)
+ if only:
+  flat,graphics=flat5.audit_flat(src)
+  paint.extend(flat)
+  special.extend(graphics)
  rows=record_places(mesh+paint+special,'places-before.csv' if not only else 'places-check.csv')
  if only:
   if rows:raise SystemExit(f'Rejected {len(rows)} places')
@@ -64,7 +68,9 @@ def pass3(src,dst,only=False,views=False):
   paint=list(scan3(dst))
   if not paint:break
   if i<3:replace_paint(dst,dst,paint,[])
- residual=record_places(mesh+paint+list(focal(dst)),'places-after.csv')
+ flat5.finish_flat(dst)
+ flat,graphics=flat5.audit_flat(dst)
+ residual=record_places(mesh+paint+list(focal(dst))+flat+graphics,'places-after.csv')
  if residual:raise SystemExit('Unresolved carriageway details')
  protect()
  if src!=dst:verify_stage(src,dst)
