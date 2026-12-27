@@ -100,3 +100,8 @@ for(let z=-59;z<91;z++)for(let x=-72;x<146;x++){
 console.log({blocks,masks,measured,wood,pine,size:out.length})
 assert(measured>5000&&wood>1000000)
 write(root+'ValleyTrees.bytes',out)
+
+// Final bake pass, after roads, structures, furniture and name posts.
+import {execFileSync as runCarriageway} from 'node:child_process'
+runCarriageway(process.env.PYTHON || (process.platform==='win32'?'python':'python3'),
+ ['-B','scripts/pavement/carriageway/finish.py','--install'],{stdio:'inherit'})
