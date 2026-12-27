@@ -1,5 +1,6 @@
 from fabric3 import *
 from roads3 import circle
+from fixtures import edge as roadside
 from collections import defaultdict
 def rotaries():
  # Collect complete directed cycles even where a ring crosses many way IDs.
@@ -38,6 +39,9 @@ def debris(t,keys,ix,mat,p):
   # A small cut-off top or a strip too narrow to form a usable path.
   length=np.linalg.norm(np.ptp(pos,axis=(0,1)))
   if area[subset].sum()<=5 or (area[subset].sum()<=18 and area[subset].sum()<length*1.26):
+   # What a cut leaves over lies beside the street. A strip that reaches
+   # further is the edging of a terrace and stays, also with a cut end.
+   if max(roadside(q,4)[0] for q in pos.reshape(-1,2))>4:continue
    yield 'shard',pos.mean((0,1)),subset
 def ends(t,sel,curb=False):
  v=t[0,sel];uv=t[1,sel,:,1:]

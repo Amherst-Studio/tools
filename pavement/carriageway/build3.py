@@ -1,5 +1,6 @@
 """Plan mesh changes from measured components, then repack only touched tiles."""
 from panels3 import *
+from fixtures import edge as roadside
 from markings import lanes,line
 median=dict(surveyholes())['3.273'].buffer(-.47,5).buffer(.47,5)
 assert 36<median.area<36.3
@@ -92,7 +93,7 @@ def checkworld(args):
   x,y,a,b=q.bounds
   return any(line(np.array([l,r])).distance(q)<.25 for (i,j),(u,v),pts in blocked if i<a+.25 and j<b+.25 and u>x-.25 and v>y-.25 for l,r in zip(pts,pts[1:]))
  active0=mat.copy();active0[omit0]=0
- walk=[]
+ walk=[];opened=[]
  for curb in [False,True]:
   c=p.mean(1);idx=np.flatnonzero(active0==(-14 if curb else -6))
   grid0=defaultdict(list)
@@ -100,7 +101,8 @@ def checkworld(args):
   for kind,pt,e in gaps(t,keys,ix,active0,p,curb):
    if curb and np.linalg.norm(e[1]-e[0],axis=1).mean()>2.15 and not any(math.dist(pt,m0)<3.7 for m0 in walk):continue
    q=poly(e[[0,0,1,1],[0,1,1,0]][:,[0,2]])
-   if drive(q):continue
+   if drive(q) or any(math.dist(pt,m0)<3.7 for m0 in opened):continue
+   if not curb and mouth(e):opened.append(pt);continue
    # Reject false matches on overlapping panels and duplicate top layers.
    a,b=np.floor(pt/12).astype(int)
    rows=np.array([j for i in range(a-1,a+2)for k in range(b-1,b+2) for j in grid0[i,k]],int)
@@ -109,6 +111,29 @@ def checkworld(args):
    if sum((poly(p[j])&q).area for j in rows if abs(np.linalg.det(p[j,1:]-p[j,0]))>1e-7)>.08*q.area:continue
    if not curb:walk.append(pt)
    yield kind,pt,e
+def mouth(e):
+ # Most drives are in no road list, only in the asphalt of the ground pages.
+ # Leave a straight sidewalk gap open where 1.75 m of it or more is paved
+ # for 3 m on the side away from the street.
+ from flat5 import asphalt
+ xy=e[:,:,[0,2]];a,b=xy.mean(1);u,v=xy[:,1]-xy[:,0]
+ length=math.dist(a,b)
+ if length<1.75 or u@v<.95*np.linalg.norm(u)*np.linalg.norm(v):return False
+ d=(b-a)/length;out=d[::-1]*[-1,1]
+ if roadside((a+b)/2-4*out,12)[0]>roadside((a+b)/2+4*out,12)[0]:out=-out
+ n=int(length/.25)+1
+ q=a+np.linspace(0,length,n)[:,None,None]*d+np.arange(0,3.25,.5)[:,None]*out
+ cell=np.floor(q/144).astype(int);i,j=np.floor((q-cell*144)*2).astype(int).transpose(2,0,1)
+ good=np.zeros(i.shape,bool)
+ for key in {tuple(c) for c in cell.reshape(-1,2)}:
+  page=asphalt(*key)
+  if page is None:continue
+  sel=(cell==key).all(2)
+  good[sel]=(page[j[sel]+1,i[sel]+1][:,[3,0]]>=[128,130]).all(1)
+ run=best=0
+ for ok in good.all(1):
+  run=run+1 if ok else 0;best=max(best,run)
+ return (best-1)*length/(n-1)>=1.75
 def cut3(p):
  # Terrain planes change at multiples of 3 in east, south and east+south.
  for d in [[1,0],[0,1],[1,1]]:
