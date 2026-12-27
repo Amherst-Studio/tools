@@ -95,13 +95,15 @@ function shade(m,u,y,w,a,col){
  const striped=a===2||a===3,cover=a===4?'#2c455e':striped?'#dfd4b9':col
  const d=a===5?.89:1.21,drop=a===5?.33:.593
  const l=u-w/2,r=u+w/2,f=.32+d,b=y-drop
- for(const x of [l,r]){
-   m.tri([x,y,.32],[x,b,.32],[x,b,f],cover)
-   m.tri([x,y,.32],[x,b,f],[x,b,.32],cover)
+ const thickness=.02
+ // The first triangle faces left, the second faces right. Inset only the inside face.
+ for(const [x,lo,hi] of [[l,l,l+thickness],[r,r-thickness,r]]){
+   m.tri([lo,y,.32],[lo,b,.32],[lo,b,f],cover)
+   m.tri([hi,y,.32],[hi,b,f],[hi,b,.32],cover)
    m.rod([x,b-.36,.235],[x,b,f],.024,.024,iron,5)
  }
  m.quad([l,b,f],[r,b,f],[r,y,.32],[l,y,.32],cover)
- m.quad([l,b,f],[l,y,.32],[r,y,.32],[r,b,f],ash)
+ m.quad([l,b-thickness,f],[l,y-thickness,.32],[r,y-thickness,.32],[r,b-thickness,f],ash)
  flat(m,u,b-.079,f,w,.164,cover)
  if(!striped)return
  const n=Math.ceil(w/.268),gap=w/n
