@@ -41,7 +41,8 @@ function arch(m,u,y,v,r,d,col,scale=1){
 }
 function cornice(m,w,t,style){
  const tall=['cook','return','cutler','savings','williams','hunt','holland','bank','thompson','lincoln'].includes(style)
- const color=style==='thompson'?iron:style==='bookshop'?deep:style==='marsh'?ash:stone
+ const color=style==='hunt'?'#8d99a7':style==='cutler'?'#e7e5dc':
+  style==='williams'||style==='savings'?'#bfc7c9':style==='thompson'?iron:style==='bookshop'?deep:style==='marsh'?ash:stone
  m.box(0,t-.057,.06,w+.09,.13,.35,color)
  if(!style)return
  m.box(0,t-.2,.055,w+.17,.087,.47,style==='marsh'?bronze:shadow)
@@ -50,7 +51,7 @@ function cornice(m,w,t,style){
  m.box(0,t-.725,.089,w,.08,.25,ash)
  m.box(0,t-.334,.155,w+.079,.185,.46,color)
  m.box(0,t-.195,.22,w+.149,.066,.54,cream)
- const count=Math.max(2,Math.round(w/(style==='williams'?.74:1.11)))
+ const count=Math.max(2,Math.round(w/(style==='williams'||style==='hunt'?.74:1.11)))
  for(let k=0;k<count;k++){
    const u=w*((k+.5)/count-.5)
    m.box(u,t-.528,.233,.175,.177,.36,color)
@@ -68,7 +69,8 @@ function cornice(m,w,t,style){
  }
 }
 function sash(m,u,y,w,h,id,kind,row){
- const c=kind==='marsh'||kind==='lincoln'||kind==='thompson'?iron:cream
+ const c=kind==='hunt'||kind==='bookshop'?'#eeeae2':kind==='cutler'?'#64685f':
+  kind==='marsh'||kind==='lincoln'||kind==='thompson'?iron:cream
  const archTop=kind==='savings'||(kind==='williams'&&row===2)||kind==='meeting'
  const H=h-(archTop?w*.32:0),Y=y-(h-H)*.5
  const b=Y-H*.5,t=Y+H*.5
@@ -83,7 +85,8 @@ function sash(m,u,y,w,h,id,kind,row){
  m.box(u,b-.068,.071,w+.33,.128,.245,kind==='bookshop'?iron:stone)
  if(archTop)arch(m,u,t+.052,.126,w*.51,.164,stone)
  else if(kind==='cutler'||kind==='hood'||kind==='cook'||kind==='return'){
-   if(kind==='cutler')arch(m,u,t+.036,.111,w*.54,.202,cream,.43)
+   // The light-coloured block has rectangular sash and projecting hoods.
+   if(kind==='cutler')m.box(u,t+.12,.135,w+.41,.178,.205,'#e4e0d5')
    m.box(u,t+.094,.081,w+.306,.135,.23,ash)
    m.box(u,t+.193,.132,w+.43,.063,.293,cream)
    for(const s of [-1,1])m.box(u+s*(w*.5+.074),t+.006,.117,.096,.142,.145,stone)
@@ -216,13 +219,56 @@ function pharmacy(m,w,t){
  m.box(-4.95,t-.642,.114,6.36,1.16,.188,enamel)
  plaque(m,-4.95,t-.642,.31,6.17,1.062,name)
 }
+// South Pleasant looking north. The timber shop's blue quarter-round
+// canopy stops over the right-hand display. Depth and drop are inferred.
+function bookHood(m,l,r,y){
+ const blue='#214975',d=.51
+ const at=(x,i)=>[x,y-d*(1-Math.cos(i*pi/12)),.32+1.17*Math.sin(i*pi/12)]
+ for(let i=0;i<6;i++){
+   m.quad(at(l,i+1),at(r,i+1),at(r,i),at(l,i),blue)
+   m.quad(at(l,i),at(r,i),at(r,i+1),at(l,i+1),'#162d48')
+   m.tri([l,y-d,.32],at(l,i+1),at(l,i),blue)
+   m.tri([r,y-d,.32],at(r,i),at(r,i+1),blue)
+ }
+ flat(m,(l+r)/2,y-d-.057,1.49,r-l,.12,blue)
+ m.box((l+r)/2,y-d-.124,1.481,r-l,.025,.043,'#bfab76')
+}
+function huntFascia(m,l,r,band,high,name){
+ const u=(l+r)/2,w=r-l,blue='#415366',white='#eeece4'
+ // Set the panelled fascia forward of the structural piers.
+ m.box(u,band,.455,w-.016,.92,.284,white)
+ for(const y of [band-.37,band+.379])m.box(u,y,.584,w-.01,.111,.145,blue)
+ const n=Math.round(w/1.61),gap=(w-.19)/n
+ for(let i=0;i<n;i++){
+   const x=l+.095+gap*(i+.5)
+   flat(m,x,band,.602,gap-.111,.414,blue)
+   flat(m,x,band,.612,gap-.184,.336,white)
+ }
+ if(name==='Collective Copies'){
+   plaque(m,u,band-.432,.699,4.26,.445,name)
+   return
+ }
+ const end=r-.555,start=r-w*.564,center=(start+end)/2
+ // The canvas covers the restaurant only. Retain clearance at the uphill end.
+ const y=high+.074
+ shade(m,center,y,end-start,5,'#a52f39')
+ for(let k=1;k<6;k++){
+   const x=start+(end-start)*k/6
+   m.quad([x-.012,y-.325,1.21],[x+.012,y-.325,1.21],[x+.012,y+.005,.32],[x-.012,y+.005,.32],'#8f2830')
+ }
+ m.box(center,band,.661,4.47,.816,.127,'#283746')
+ plaque(m,center,band,.827,4.27,.635,name)
+ m.ball(center,band+.475,.787,.239,.294,.061,'#df8035')
+}
 function shop(m,u,w,H,name,kind){
- const {index,a,background}=swatch(name)
+ const print=kind==='hunt'&&name==='Collective Copies'
+ // Keep the packed window and entry IDs (also used to position the door).
+ const {index,a,background}=swatch(kind==='hunt'&&!print?'Laughing Dog':name)
  const base=ground(m,u),h=Math.max(2.94,Math.min(H-base,4.33))
  const small=h<3.42,band=base+h-.486
  const bright=['hunt','cutler','holland','cook','return'].includes(kind)
- const trim=bright?(kind==='cook'||kind==='return'?'#8e9896':cream):kind==='modern'?ash:background
- const line=kind==='hunt'?ash:kind==='cook'?iron:deep
+ const trim=kind==='hunt'?'#efeee9':kind==='bookshop'?'#302e2d':bright?(kind==='cook'||kind==='return'?'#8e9896':cream):kind==='modern'?ash:background
+ const line=kind==='hunt'?'#425366':kind==='cook'?iron:deep
  const l=u-w/2,r=u+w/2
  const high=band-.482
  const door=Math.min(w*.47,kind==='bank'||kind==='arcade'?2.13:1.29)
@@ -247,10 +293,21 @@ function shop(m,u,w,H,name,kind){
    glass(p,base+.504,high-.124,.303,gap-.128)
    flat(m,p,base+.262,.294,gap-.142,.29,line)
    flat(m,p,base+.26,.302,gap-.182,.245,trim)
-   if(kind==='hunt')for(let k=1;k<4;k++)flat(m,p+gap*(k*.25-.5),base+top*.5+.17,.313,.036,top-.51,cream)
+   if(print){
+     const y=base+.504,h=high-.124-y
+     for(let k=1;k<4;k++){
+       flat(m,p+gap*(k*.25-.5),y+h/2,.331,.035,h,trim)
+       flat(m,p,y+h*k/4,.339,gap-.109,.035,trim)
+     }
+     for(let k=0;k<4;k++){
+       const x=p+gap*((k+.5)/4-.5)
+       flat(m,x,y+.222,.317,gap/4-.107,.395,'#394262')
+       flat(m,x,y+.337,.323,gap/4-.172,.038,'#e0dbd4')
+     }
+   }
   }
   m.box(x,base+.46,.293,span,.081,.165,trim)
-  if(!small)m.box(x,high-.521,.299,span,.068,.087,trim)
+  if(!small&&!print)m.box(x,high-.521,.299,span,.068,.087,trim)
  }
  for(const p of [l+.068,r-.068]){
    m.box(p,base+top*.5-.484,.253,.136,top+1,.254,trim)
@@ -264,13 +321,18 @@ function shop(m,u,w,H,name,kind){
  flat(m,entry,base+1.511,.087,.255,.091,index%2?ash:copper)
  if(door>1.88)flat(m,entry,base+1.23,.074,.108,2.21,trim)
  m.box(entry+door*.247,base+1.052,.091,.038,.492,.073,bronze)
+ if(kind==='hunt'){
+   huntFascia(m,l,r,band,high,name)
+   return
+ }
  const limit=w-.124
  m.box(u,band,.13,w-.01,.956,.357,kind==='cook'||kind==='return'?'#955040':trim)
  m.box(u,band+.463,.231,w,.103,.425,bright?stone:iron)
  const signWidth=Math.min(limit,Math.max(2.52,Math.min(7.49,1.613+name.length*.321)))
  plaque(m,u,band+.012,.424,signWidth,Math.min(.698,Math.max(.47,signWidth*.158)),name)
  const canvas=a&&h>=3.55&&w>2.69&&kind!=='hunt'
- if(canvas)shade(m,u,high+.03,w-.16,a,background)
+ if(kind==='bookshop')bookHood(m,entry-.63,r-.084,high+.015)
+ else if(canvas)shade(m,u,high+.03,w-.16,a,background)
  if(!small&&w>3.8&&kind!=='modern'&&index%3!==0)
   for(let i of [-1,1])lamp(m,u+i*signWidth*.356,band+.397,.401)
 }
@@ -380,8 +442,9 @@ function upper(m,style,w,n,b,t,floors,seed){
    for(let i=0;i<6;i++){
      const x=bounds[i]*w
      m.box(x,(b+top)/2,.037,.398,top-b,.178,'#915143')
-     m.box(x,b-1.807,.278,.557,4.633,.563,cream)
-     m.box(x,b-.285,.354,.74,.263,.63,stone)
+     m.box(x,b-1.807,.278,.557,4.633,.563,'#efeee9')
+     m.box(x,b-3.767,.313,.636,.718,.599,'#e6e4dc')
+     m.box(x,b-.285,.354,.74,.263,.63,'#f1efe6')
      m.box(x,top-.397,.077,.316,.526,.239,cream)
      if(i===5)break
      const span=(bounds[i+1]-bounds[i])*w,count=i===0||i===4?3:2
@@ -413,13 +476,18 @@ function upper(m,style,w,n,b,t,floors,seed){
      const width=marsh?1.14:hunt?.933:style==='williams'?1.229:Math.min(w/n*.518,style==='cook'||style==='return'?1.019:1.242)
      const h=Math.min(step*.641,2.152)
      sash(m,x,b+step*(row-.508),width,h,seed+row*35+j,style,row)
+     if(hunt&&row<floors-1){
+       const y=b+step*row
+       flat(m,x,y,.017,width,.281,'#824031')
+       m.box(x,y+.163,.039,width+.047,.069,.094,'#9e5344')
+     }
    }
  }
 }
 function wall(m,w,b,t,brick){
  if(brick==='timber'||brick==='shingle'){
-   flat(m,0,(t+b)*.5,0,w,t-b,brick==='timber'?'#4b392e':'#c5bfb5')
-   for(let y=b;y<t;y+=.184)flat(m,0,y,.008,w,.022,brick==='timber'?'#241f1a':'#837d77')
+   flat(m,0,(t+b)*.5,0,w,t-b,brick==='timber'?'#302b2c':'#c5bfb5')
+   for(let y=b;y<t;y+=.184)flat(m,0,y,.008,w,.022,brick==='timber'?'#211f21':'#837d77')
  }else{
    const mat=brick==='milk'?-21:brick==='cherry'?-15:-22
    panel(m,0,(t+b)*.5,0,w,t-b,mat,0,w/1.79,b/2.24,t/2.24)
@@ -520,9 +588,10 @@ export function districtFront(m,b,t){
 
    if(kind==='bookshop'){
      const r=t+2.117
-     m.quad([-w/2,t,.31],[w/2,t,.31],[w/2,r,-2.3],[-w/2,r,-2.3],'#00ffff')
-     m.quad([-w/2,r,-2.3],[w/2,r,-2.3],[w/2,t,-5.33],[-w/2,t,-5.33],'#00ffff')
-     for(const u of [-w/2,w/2])m.tri([u,t,.31],[u,r,-2.3],[u,t,-5.33],shadow)
+     m.quad([-w/2,t,.31],[w/2,t,.31],[w/2,r,-2.3],[-w/2,r,-2.3],'#39404a')
+     m.quad([-w/2,r,-2.3],[w/2,r,-2.3],[w/2,t,-5.33],[-w/2,t,-5.33],'#39404a')
+     for(const u of [-w/2,w/2])m.tri([u,t,.31],[u,r,-2.3],[u,t,-5.33],'#302b2c')
+     m.box(0,t-.067,.299,w+.11,.136,.137,'#292932')
    }
    const band=levels===1?T0-.325:Math.min(g+4.167,g+(t-g)*1.115/levels)
    let l=-w*.5

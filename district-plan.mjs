@@ -38,7 +38,7 @@ export const blocks=[
  [-421.7,1645.2,null,3,'kiln',{1:['williams',10,['Fresh Side','35 Pleasant','31 Pleasant'],[.406,.29,.304]]}],
  [-433.1,1664.2,15.22,3,'milk',{1:['cutler',8,['A. J. Hastings']]}],
  [-422.1,1676.6,10.17,2,'timber',{0:['bookshop',4,['Jeffery Amherst Bookshop']]}],
- [-431.7,1696.3,16.14,4,'cherry',{5:['hunt',12,['Collective Copies','Laughing Dog'],[.43,.57]]}],
+ [-431.7,1696.3,16.14,4,'cherry',{5:['hunt',12,['Collective Copies','La Veracruzana'],[.43,.57]]}],
  [-459.5,1624,12.23,2,'kiln',{16:['cap',5,['Amherst Coffee']],18:['plain',1,['Cinema']]}],
  [-362.3,1361.1,3.81,1,'cherry',{2:['postSide',2,[]],4:['post',3,[]],6:['postSide',2,[]]}],
  [-361.6,1396.4,2.99,2,'shingle',{0:['meeting',3,[]]}]
@@ -59,7 +59,11 @@ export const styles={
  'Marsh Block':[2,0,0],'Hunt Block':[2,0,0],'Unitarian Meetinghouse':[2,0,0],
  'Amherst Cinema':[0,0,0],'Pleasant':[3,0,0]
 }
-export const signs=[...new Set([...blocks.flatMap(([, , , , ,faces])=>Object.values(faces).flatMap(([, ,names])=>names)),...Object.keys(styles)])]
+// Keep the baked atlas and door keys stable. The Hunt restaurant uses the
+// existing La Veracruzana lettering, leaving the old tenant's slot reserved.
+export const signs=[...new Set([...blocks.flatMap(([, , , , ,faces])=>Object.values(faces).flatMap(
+ ([kind,,names])=>kind==='hunt'?[names[0],'Laughing Dog']:names
+)),...Object.keys(styles)])]
 export const paint=[['#24201d','#ebd3a6'],['#762d29','#fff1cf'],['#e7d9bd','#26322b'],['#20453c','#ffefcf'],['#20334b','#f5deb3'],['#574534','#e9e0bd']]
 export function swatch(name){
  const index=signs.indexOf(name)
