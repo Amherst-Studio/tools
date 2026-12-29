@@ -125,11 +125,30 @@ export function market(blocks){
   [-419.39,1553.16,.122],[-419.36,1562.79,.122],[-423.1,1561.46,.122],[-430.04,1561.34,.122]])
  floor(tile(-411,1620),[[-412.73,1617.69,.123],[-406.3,1617.69,.123],
   [-406.36,1621.92,.123],[-412.93,1621.92,.123]])
- for(const [p,q,w]of crossings.values()){
+ for(const [id,[p,q,w]] of crossings){
    const m=tile(...p)
    const dx=q[0]-p[0],dz=q[1]-p[1],L=Math.hypot(dx,dz)
    const point=(s,u,y)=>[p[0]+dx*s-dz*u/L,p[1]+dz*s+dx*u/L,y]
-   const strip=(a,b,mat,h)=>floor(m,[point(0,a,h),point(0,b,h),point(1,b,h),point(1,a,h)],mat)
+   // At the north crossing the curb line bends inside the stone band.
+   // Follow each curb segment on both approaches, retaining the lip width.
+   const ends=id===6302552831?[corners[1].slice(2,6),corners[0].slice(3,7)]:null
+   const offset=([x,z])=>((z-p[1])*dx-(x-p[0])*dz)/L
+   function edge(row,u,h){
+      const i=row.findIndex(v=>offset(v)>=u)
+      if(i<1)throw Error('Check North Pleasant curb returns')
+      const A=row[i-1],B=row[i],t=(u-offset(A))/(offset(B)-offset(A))
+      return [A[0]+t*(B[0]-A[0]),A[1]+t*(B[1]-A[1]),h]
+   }
+   function strip(a,b,mat,h){
+      if(!ends)return floor(m,[point(0,a,h),point(0,b,h),point(1,b,h),point(1,a,h)],mat)
+      const cuts=[a,b,...ends.flat().map(offset).filter(u=>u>Math.min(a,b)&&u<Math.max(a,b))]
+      cuts.sort((x,y)=>(x-y)*(b-a))
+      const [west,east]=ends
+      for(let i=1;i<cuts.length;i++){
+         const s=cuts[i-1],t=cuts[i]
+         floor(m,[edge(west,s,h),edge(west,t,h),edge(east,t,h),edge(east,s,h)],mat)
+      }
+   }
    strip(.194-w/2,w/2-.194,-26,.019)
    for(const side of [-1,1]){
      const f=w/2*side

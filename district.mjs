@@ -120,6 +120,102 @@ function lamp(m,u,y,v){
  m.rod([u,y+.061,v+.46],[u,y-.071,v+.46],.041,.166,bronze,10)
  m.ball(u,y-.082,v+.46,.109,.042,.109,'#f2deb2')
 }
+// Downtown BID retail guide, CVS listing. The parapet, canopy, glazing and
+// sign follow the street photo. Bay widths and pier spacing are inferred.
+// Keep the surveyed shell and the Rooms19 entrance fixed in world space.
+function pharmacy(m,w,t){
+ const name='CVS Pharmacy',id=swatch(name).index,frame='#193933',enamel='#e3dcca'
+ const [x,,z]=m.point(0,0,0),[X,,Z]=m.point(1,0,0)
+ const dx=-422.366-x,dz=1453.8-z
+ const door=dx*(X-x)+dz*(Z-z),v=dz*(X-x)-dx*(Z-z)
+ const base=height(-422.366,1453.8)+.10,head=base+2.35,cap=t-1.44
+ const brick=(u,b,h,d,width)=>panel(m,u,b+h/2,d,width,h,-15,0,width/1.79,b/2.24,(b+h)/2.24)
+ // The pavement descends sharply to the north. Run the brick down
+ // past its lowest corner and return both ends into the survey wall.
+ const bottom=Math.min(ground(m,-w/2),ground(m,w/2))-.53
+ brick(0,bottom,t-bottom,.014,w)
+ for(const s of [-1,1]){
+   const end=s*(w/2-.25)
+   m.box(end,(cap+bottom)/2,.299,.5,cap-bottom,.571,'#763a2d')
+   brick(end,bottom,cap-bottom,.604,.5)
+ }
+ m.box(0,t-.045,.045,w+.06,.09,.19,iron)
+ // Continuous arcade. The second interaction just north of the door
+ // needs a separate clear route under the canopy.
+ m.box(0,cap+.13,1.07,w,.26,2.14,enamel)
+ m.box(0,cap+.258,1.08,w+.04,.054,2.21,ash)
+ m.box(0,cap+.016,2.15,w,.048,.05,cream)
+ for(const p of [-10.97,-3.86,2.68,10.97]){
+   const b=ground(m,p,1.78)-.5
+   // Carry the mortar courses around the entire shaft, including
+   // the narrow faces seen from underneath the canopy.
+   const ring=[[p-.255,2.035],[p+.255,2.035],[p+.255,1.525],[p-.255,1.525]]
+   for(let i=0;i<4;i++){
+     for(const [j,y] of [[0,b],[1,b],[1,cap],[1,cap],[0,cap],[0,b]]){
+       const [u,v]=ring[(i+j)%4]
+       m.pos.push(...m.point(u,y,v))
+       m.col.push(-15,(i+j)*.51/1.79,y/2.24)
+     }
+   }
+   m.box(p,cap-.052,1.78,.58,.104,.58,stone)
+ }
+ // Seams of the folded fascia and the recessed fixtures behind it.
+ for(let i=-4;i<=4;i++){
+   flat(m,2.42*i,cap+.14,2.147,.014,.184,ash)
+ }
+ for(let i=-5;i<=5;i++){
+   const u=i*2
+   m.box(u,cap-.008,1.26,.34,.023,.34,ash)
+   m.box(u,cap-.021,1.26,.276,.012,.276,'#fff5d6')
+ }
+ m.box(2.68,cap-.64,2.136,.085,.08,.24,iron)
+ m.ball(2.68,cap-.469,2.246,.175,.175,.175,'#fff9eb',true)
+ const left=door-1.125,right=door+1.125
+ for(const [l,r,n] of [[-w/2+.51,left,5],[right,w/2-.51,7]]){
+   const span=r-l,c=(l+r)/2,gap=span/n,sill=base+.52
+   m.box(c,(cap+bottom)/2,.301,span,cap-bottom,.56,frame)
+   brick(c,bottom,sill-.06-bottom,.59,span)
+   m.box(c,sill-.04,.54,span,.08,.23,stone)
+   for(let j=0;j<n;j++){
+     const p=l+gap*(j+.5)
+     panel(m,p,(sill+head)/2,.592,gap-.064,head-sill,-4,id+1000,id+1000,sill-base,head-base)
+     flat(m,p,(head+cap)/2,.592,gap-.064,cap-head-.094,enamel)
+     if(l<door&&(j===1||j===3)){
+       flat(m,p,sill+.397,.607,gap-.125,.68,'#ae242b')
+       // Original prescription cards, with a contrasting Rx mark.
+       const label=(a,b,w,h)=>flat(m,p+a,sill+b,.621,w,h,'#fff9ec')
+       label(-.477,.401,.049,.346)
+       label(-.38,.552,.186,.044)
+       label(-.38,.413,.186,.044)
+       label(-.284,.481,.042,.123)
+       for(const dir of [-1,1]){
+         const q=(a,b)=>[p-.268+dir*a,sill+.307+b,.622]
+         const pts=[q(-.104,-.09),q(-.047,-.09),q(.11,.09),q(.053,.09)]
+         m.quad(...(dir<0?pts.reverse():pts),cream)
+       }
+       label(.203,.469,.575,.046)
+       label(.13,.373,.43,.026)
+       label(.167,.318,.504,.026)
+     }
+   }
+   m.box(c,head,.59,span,.078,.085,frame)
+ }
+ // Glazed vestibule with two leaves, narrow stiles and a flush threshold.
+ m.box(door,(cap+base-.48)/2,v/2,2.25,cap-base+.48,v-.021,frame)
+ panel(m,door,base+1.175,v,2.13,2.35,-4,id+3000,id+3000,0,2.35)
+ flat(m,door,(cap+head)/2,v,2.13,cap-head-.12,enamel)
+ flat(m,door,base+1.175,v+.012,.06,2.35,frame)
+ for(const s of [-1,1]){
+   flat(m,door+s*.548,base+1.05,v+.016,1.03,.066,frame)
+   flat(m,door+s*.55,base+1.51,v+.016,.24,.136,'#ebd078')
+   flat(m,door+s*.55,base+1.51,v+.023,.161,.027,frame)
+   flat(m,door+s*.55,base+.099,v+.014,.994,.138,iron)
+   m.box(door+s*.118,base+1.125,v+.044,.031,.446,.043,stone)
+ }
+ m.box(door,base-.08,v-.01,2.26,.16,.175,ash)
+ m.box(-4.95,t-.642,.114,6.36,1.16,.188,enamel)
+ plaque(m,-4.95,t-.642,.31,6.17,1.062,name)
+}
 function shop(m,u,w,H,name,kind){
  const {index,a,background}=swatch(name)
  const base=ground(m,u),h=Math.max(2.94,Math.min(H-base,4.33))
@@ -406,6 +502,7 @@ export function districtFront(m,b,t){
    const levels=wing?1:site.levels
    const T0=wing?.y??(split&&project(mid)<split?lower:t)
    wall(m,w,low,T0,brick)
+   if(x===-449.5&&z===1455.8&&j===12){pharmacy(m,w,T0);continue}
    if(kind==='meeting'){meetingHouse(m,w,g);continue}
    if(x===-421.1&&z===1603&&j<=11){centerBank(m,w,g,T0,j,names?.[0]);continue}
    cornice(m,w,T0,kind)
