@@ -7,12 +7,20 @@ function frame(a,b){
  return [l,d,[-d[1],d[0]]]
 }
 export function trianglePaint(stripe,graphic){
- for(const [,a,b,w,n] of ladders){
+ for(const [id,a,b,w,n] of ladders){
     const [l,d,s]=frame(a,b)
-    for(const sign of [-1,1])stripe(step(a,s,sign*w/2),step(b,s,sign*w/2),.154)
+    // North arm of East Pleasant. Set the two rail ends back from
+    // the angled curb and refuge independently.
+    const skew=id===6744493020
+    for(const sign of [-1,1]){
+       const [lo,hi]=skew?(sign<0?[-.32,-.68]:[.09,.35]):[0,0]
+       stripe(step(step(a,s,sign*w/2),d,lo),
+              step(step(b,s,sign*w/2),d,hi),.154)
+    }
     for(let j=0;j<n;j++){
-       const p=step(a,d,.34+j*(l-.68)/(n-1))
-       stripe(step(p,s,-w/2),step(p,s,w/2),n>4?.32:.425)
+       const p=step(a,d,skew ? .40+j*(l-1.27)/(n-1) : .34+j*(l-.68)/(n-1))
+       const half=w/2-(skew ? .077 : 0)
+       stripe(step(p,s,-half),step(p,s,half),n>4?.32:.425)
     }
  }
  function line(path,c=0,w=.115){
@@ -21,9 +29,10 @@ export function trianglePaint(stripe,graphic){
  }
  // Diagonally hatched shoulders on the approach from UMass, splitter
  // noses, bypass lane returns and two-way yellow separation at the tails.
- line([[435,308],[480,299],[512,286],[545,250]])
- line([[443,309],[490,366],[518,364],[542,353],[563,320],[548,272]])
- for(const [a,b] of [[[467,304],[514,364]],[[491,296],[536,355]],[[513,286],[552,334]],[[530,270],[557,305]]])line([a,b])
+ // Return around the north curb, clear of both pedestrian ladders.
+ line([[450,308],[455,309],[482,308],[511,299],[529,285],[535,278],[548,289]])
+ line([[450,308],[490,366],[518,364],[542,353],[563,320],[548,289]])
+ for(const [a,b] of [[[467,308.56],[514,364]],[[490,305.52],[536,355]],[[513,297.44],[552,337.29]],[[531,282.67],[556,305.53]]])line([a,b])
  line([[593,322],[566,387],[601,394],[637,401],[631,339]],1)
  line([[642,294],[657,214],[667,96],[664,-26],[669,-44]],1)
  line([[601,272],[612,144],[635,28],[656,-33],[662,-44]],1)

@@ -1,5 +1,6 @@
-import map from './map-native.mjs'
+import map,{survey} from './map-native.mjs'
 import {parkGrade} from './park-grade.mjs'
+import {amityGrade} from './field/crossing/amity.mjs'
 import {tableGrade} from './field/crossing/table.mjs'
 import {buried} from './road-layers.mjs'
 import {verticalCurves} from './vertical-curves.mjs'
@@ -48,6 +49,7 @@ for(const [x,z,before,cut] of [
 }
 console.log('Village Park shoulder ties',parkGrade(vertices,grades,terrain))
 console.log('Wildwood 33+64 table',tableGrade(vertices,grades,terrain))
+console.log('Amity Street raised crossing',amityGrade(vertices,grades,terrain,map,survey))
 writeFileSync(root+'overpasses.bin',JSON.stringify({bridges,vertices,wedges,buried:[...buried]},(k,v)=>typeof v==='number'?+v.toFixed(7):v))
 writeFileSync(root+'girders.bin',Buffer.concat(out))
 console.log({bridges:spans.length,triangles,bytes,vertices:vertices.length/2})

@@ -23,6 +23,14 @@ for(const name of signs){
  const {index,f,letter,background}=swatch(name)
  g.save()
  g.translate(index%4*512,Math.floor(index/4)*100)
+ if(name==='CVS Pharmacy'){
+   // Typeset only this board. No photograph or downloaded artwork.
+   g.fillStyle='#eee8d5';g.fillRect(0,0,512,100)
+   g.fillStyle='#b12630'
+   g.font='800 84px Valley';g.fillText('CVS',19,74,145)
+   g.font='64px sans-serif';g.fillText('/pharmacy',162,70,330)
+   g.restore();continue
+ }
  g.fillStyle=background;g.fillRect(0,0,512,100)
  g.lineWidth=f===0?1.5:2.5;g.strokeStyle=letter
  g.globalAlpha=.72;g.strokeRect(14,12,484,76)

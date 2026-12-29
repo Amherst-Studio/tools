@@ -54,8 +54,15 @@ for(let i=from;i<from+size;i+=13)if(!paint[i]){
 }
 for(const [id,a,b,w,n] of ladders){
  const d=Math.hypot(b[0]-a[0],b[1]-a[1]),u=(b[0]-a[0])/d,v=(b[1]-a[1])/d
+ if(id===6744493020){
+    // Probe inside the refuge where the old rail and last bar ran on to it.
+    for(const q of [-w/2,-1.2]){
+       const t=d-.26
+       assert(!white.some(p=>inside(a[0]+u*t-v*q,a[1]+v*t+u*q,p)),'paint on refuge '+id)
+    }
+ }
  for(let k=0;k<n;k++){
-    const t=.34+k*(d-.68)/(n-1)
+    const t=id===6744493020?[.40,(d-.47)/2,d-.87][k]:.34+k*(d-.68)/(n-1)
     for(let q=-w*.45;q<w*.46;q+=.22)assert(white.some(p=>inside(a[0]+u*t-v*q,a[1]+v*t+u*q,p)),'missing bar '+id)
  }
 }
