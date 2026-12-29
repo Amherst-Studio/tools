@@ -1,3 +1,4 @@
+import {hasPorch,entranceAt,siding,porchFront} from './porch-10484.mjs'
 import {home4571,frontage4571,entry4571,record as eastRecord,openings as eastOpenings} from './field/east/house.mjs'
 import {trim4571} from './field/east/trim.mjs'
 import {eastHedge} from './field/east/garden.mjs'
@@ -32,8 +33,9 @@ const wallPoint=(s,u,v)=>s===3?[-v,u]:s===2?[-u,-v]:s===1?[v,-u]:[u,v]
 export function houseMesh(m,h,plantings,lot,features){
  const {id,x,z,yaw,base,parts,drive,world}=h
  const rnd=random(Math.imul(2654435761,id+119)),pick=arr=>arr[Math.floor(rnd()*arr.length)]
- const paint=h.loop?[2,10,3,1,15,11,9,0,15][id-80]:pick([1,2,3,5,6,7,9,10,11,12,13,15,15]),tile=[paint%4,3-(paint>>2)]
- const accent=pick(shutters),wood=pick(doors),trim=pick([ivory,ivory,'#d9d5c6','#eadfc5','#dedbd0'])
+ const porch=hasPorch(h)
+ const paint=porch?4:h.loop?[2,10,3,1,15,11,9,0,15][id-80]:pick([1,2,3,5,6,7,9,10,11,12,13,15,15]),tile=[paint%4,3-(paint>>2)]
+ const accent=pick(shutters),wood=pick(doors),trim=porch?'#786652':pick([ivory,ivory,'#d9d5c6','#eadfc5','#dedbd0'])
  if(h.townStructure===4571){
    if(h.record!==eastRecord.record||id!==86||drive.surface.id!==1078)throw Error('East Cherry lot changed')
    if(h.resolveEntrance)return {entry:entry4571}
@@ -127,7 +129,7 @@ export function houseMesh(m,h,plantings,lot,features){
    }
   }
  }
- const entry=frontSpaces.sort((a,b)=>b.score-a.score)[0]
+ const entry=porch?entranceAt(h):frontSpaces.sort((a,b)=>b.score-a.score)[0]
  if(!entry)throw Error('Entrance '+id)
  if(features){
    opening=features(h,entry,solid)
@@ -138,7 +140,7 @@ export function houseMesh(m,h,plantings,lot,features){
  const entryStep=atEntry(entry.u,entry.d+1.42)
  const entryBase=Math.max(atEntry(entry.u,entry.d)+.12,entryStep+.26)
  const porchStyle=pick([0,1,1,2,3])
- const shouldShutter=rnd()<.67
+ const shouldShutter=!porch&&rnd()<.67
  const shade=pick(['#c5bfb0','#9c9d98','#dfd7c1','#b6ae99'])
  function sash(u,v,w,y,h,s,decor){
    m.box(u,y,v+.043,w+.14,h+.15,.128,trim)
@@ -272,6 +274,10 @@ export function houseMesh(m,h,plantings,lot,features){
    m.box(u,roofY+.06,v+depth+.195,width+.48,.112,.153,accent)
  }
  for(let i=0;i<parts.length;i++){
+   if(porch&&i===3){
+     porchFront(m,h,entry,ground,surface)
+     continue
+   }
    const [l,t,r,b,axis,mid,peak,pitch]=solid[i]
    const width=r-l,depth=b-t
    const foot=clamp(Math.max(ground(l,b),ground(r,b),ground(l,t),ground(r,t))*.34+.29,-.19,.76)
@@ -293,9 +299,11 @@ export function houseMesh(m,h,plantings,lot,features){
      for(let j=1;j<cuts.length;j++){
        const start=cuts[j-1],end=cuts[j],depth=v-.006
        const mask=([u,y])=>[(tile[0]+.5+(u-center)/Math.max(18.1,e-a+.96))*.25,(tile[1]+.52+clamp(y-foot,0,10.22)*.045)*.25]
+       if(porch)siding(m,start,end,foot,v,elevation)
        surface(m,[[start,foot,depth],[end,foot,depth],[end,elevation(end),depth],[start,elevation(start),depth]],cladding,mask)
      }
      panel(m,center,(low+foot)/2,v-.004,e-a,foot-low,pick(['#847f78','#817a73','#a19a8e']))
+     if(porch&&side===0)continue
      // Keep upper windows on the main wall above a lower porch roof.
      const abovePorch=h.loop&&side===0&&i===0&&x===742.5
      const runs=abovePorch?[[a,e]]:spans

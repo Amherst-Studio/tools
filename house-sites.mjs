@@ -1,3 +1,4 @@
+import {hasPorch} from './porch-10484.mjs'
 import {solids4571} from './field/east/house.mjs'
 import {solids4623} from './field/ridge/house.mjs'
 import gables from '../src/gable-roofs.json' with {type:'json'}
@@ -47,6 +48,8 @@ export function plot(h){
  const world=(u,v)=>[x+c*u-s*v,z+s*u+c*v]
  const local=(a,b)=>[(a-x)*c+(b-z)*s,(b-z)*c-(a-x)*s]
  const rects=h.townStructure===4571?solids4571():h.townStructure===4623?solids4623():parts.map(([l,t,r,b])=>[...world((l+r)/2,(t+b)/2),r-l,b-t,yaw,[]])
+ // The low fourth roof covers an open porch, not a fourth room.
+ if(hasPorch(h))rects.pop()
  if(h.annex){
    const {part:[l,t,r,b],angle}=h.annex
    const a=(l+r)/2,d=(t+b)/2,c=Math.cos(angle),s=Math.sin(angle)
