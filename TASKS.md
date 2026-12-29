@@ -13,7 +13,6 @@ Status is one of `Todo`, `In progress`, `Blocked`, `Review` or `Done`. List exac
 
 | Task | Assigned Agent | Locked Files | Status |
 | --- | --- | --- | --- |
-| #520 surveyed entrance | Codex | hillside.mjs, house-sites.mjs, porch-10484.mjs, check-porch-10484.mjs | In progress |
 | Explain the property check failure | Codex | `pavement/property-check.mjs`, `pavement/property-signatures.json` | In progress |
 
 
