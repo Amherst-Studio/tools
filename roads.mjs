@@ -206,6 +206,21 @@ for(let [p,d,half,style,id] of xwalks){
     }
     cross.push([p,id]);continue
  }
+ // North Pleasant by the pharmacy. Town pavement markings 10658 and
+ // 10659 define the two limits. Preserve the in-game zebra pattern.
+ if(id===6302552462){
+    if(len(p,[-403,1465.6])>.01||d[1]<.9||style!=='yes')throw Error('Review pharmacy crossing')
+    const north=[[-412.25,1462.79],[-396.67,1464.13]]
+    const south=[[-412.26,1464.73],[-396.67,1466.16]]
+    const along=([a,b],t)=>plus(a,sub(b,a),t)
+    const halfBar=.235/len(...north)
+    for(let j=0;j<14;j++){
+       const t=(j+.5)/14,a=t-halfBar,b=t+halfBar
+       graphic([along(north,a),along(north,b),along(south,b),along(south,a)],0)
+    }
+    // End the lane stripes before the skewed west landing.
+    cross.push([p,id,1.5,3.1]);continue
+ }
  if(id===6304679630){
     strongPaint(graphic)
     cross.push([p,id]);continue
@@ -492,11 +507,11 @@ for(const [i,[name,type,p]] of roads.entries()){
    if(!dims)continue
    for(let b=0;b<2;b++)if(dims[b])gaps[b].push(s<0?[d-dims[b],d]:[d,d+dims[b]])
  }
- for(let [v,,clearance=1.5] of cross){
+ for(let [v,,before=1.5,after=before] of cross){
     if(v[0]<Math.min(p[0],p.at(-2))-80||v[0]>Math.max(p[0],p.at(-2))+80)continue
     let ref=points.find(q=>q.p[0]===v[0]&&q.p[1]===v[1])
     if(ref){
-        for(let g of gaps)g.push([ref.d-clearance,ref.d+clearance])
+        for(let g of gaps)g.push([ref.d-before,ref.d+after])
     }
  }
  const onRoad=(at,offset=0)=>{
