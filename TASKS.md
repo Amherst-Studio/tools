@@ -14,7 +14,6 @@ Status is one of `Todo`, `In progress`, `Blocked`, `Review` or `Done`. List exac
 | Task | Assigned Agent | Locked Files | Status |
 | --- | --- | --- | --- |
 | Explain the property check failure | Codex | `pavement/property-check.mjs`, `pavement/property-signatures.json` | In progress |
-| #9 downtown-tools | Codex | `bake-bridges.mjs`, `check-cvs-front.mjs`, `check-triangle.mjs`, `district-atlas.mjs`, `district.mjs`, `field/crossing/amity.mjs`, `field/crossing/check-amity.mjs`, `market.mjs`, `roads.mjs`, `triangle-paint.mjs` | In progress |
 
 
 ## Grok-Build
