@@ -13,7 +13,7 @@ Status is one of `Todo`, `In progress`, `Blocked`, `Review` or `Done`. List exac
 
 | Task | Assigned Agent | Locked Files | Status |
 | --- | --- | --- | --- |
-| Cherry Lane facade | Codex | hillside.mjs, field/brook/house.mjs, door-yard.mjs, field/brook/check-house.mjs | In progress |
+| Cherry Lane facade | Codex | hillside.mjs, field/brook/house.mjs, door-yard.mjs, field/brook/check-house.mjs, district.mjs, district-plan.mjs, photo-shops.mjs | In progress |
 
 ## Grok-Build
 
