@@ -77,7 +77,11 @@ def ends(t,sel,curb=False):
   yield np.array([start,end],float)
 def gaps(t,keys,ix,mat,p,curb=False):
  ends0=np.array(list(ends(t,np.flatnonzero(mat==(-14 if curb else -6)),curb)))
+ if not len(ends0):return
  xy=ends0[:,:,[0,2]];a,b=xy.transpose(1,0,2)
+ # A pair of stone ramps meeting the terrain at both ends is a level
+ # opening. Never infer this from distance alone or from just one end.
+ if curb:flush=np.max(np.abs(ends0[:,:,1]-height(xy,False)),axis=1)<.001
  length=np.linalg.norm(a-b,axis=1)
  m0=(a+b)*.5;dirs=(b-a)[:,::-1]*[-1,1]/length[:,None]
  grid0=defaultdict(list)
@@ -89,6 +93,7 @@ def gaps(t,keys,ix,mat,p,curb=False):
   if not seq:continue
   jj=np.array(seq);v=m0[jj]-m0[i];d=np.linalg.norm(v,axis=1)
   for j,dist in zip(jj[(d>.025)&(d<10.1)&(v@dirs[i]>.48*d)&(dirs[jj]@dirs[i]<.14)],d[(d>.025)&(d<10.1)&(v@dirs[i]>.48*d)&(dirs[jj]@dirs[i]<.14)]):
+   if curb and flush[i] and flush[j]:continue
    if abs(length[i]-length[j])>.45 or (m0[i]-m0[j])@dirs[j]<.48*dist:continue
    mid=(m0[i]+m0[j])*.5
    if dist>=8 and (dirs[i]-dirs[j])@(m0[j]-m0[i])<1.90*dist:continue

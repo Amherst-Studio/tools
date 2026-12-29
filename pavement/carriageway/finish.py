@@ -7,6 +7,7 @@ def main():
  parser.add_argument('--game',type=Path)
  parser.add_argument('--work',type=Path)
  parser.add_argument('--install',action='store_true')
+ parser.add_argument('--country-curbs',action='store_true',help='apply the road inventory to the repaired stage')
  parser.add_argument('--check-only',action='store_true')
  args=parser.parse_args()
  if not __debug__:raise RuntimeError('Run without Python -O')
@@ -38,11 +39,16 @@ def main():
  complete3.pass3(repair.fixed,repair.fixed)
  residual=(v for key,t,ids in complete3.streets(repair.fixed) for v in audit.checkmesh(key,t[:,t[1,:,0,0]<0],ids[t[1,:,0,0]<0]))
  if next(residual,None):raise SystemExit('Raised overlap introduced by finish pass')
+ selected=repair.fixed
+ if args.country_curbs:
+  import country_curbs
+  selected=work/'country'
+  country_curbs.stage(repair.fixed,selected,source)
  if args.install:
   for name in ['world.bin','index.bin','paint.bin','paintfix.bin','RoadRules.json','NightLamps.txt']:
    folder=audit.m if name.endswith('.bin') else audit.g/'Resources'
    staged=folder/(name+'.carriageway.tmp')
-   shutil.copyfile(repair.fixed/name,staged)
+   shutil.copyfile(selected/name,staged)
    os.replace(staged,folder/name)
  print('Carriageway checks passed',work)
 if __name__=='__main__':main()
