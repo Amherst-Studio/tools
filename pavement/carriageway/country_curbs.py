@@ -234,6 +234,18 @@ def blocks(p, ramp, side):
     return np.stack([pos, tex]).reshape(2, len(p), 8, 3)[:, :, triangles].astype('<f4')
 
 
+def fit_runs(j, p, footprint, ok, previous):
+    """Reserve the panels emitted on the first side before tapering the second."""
+    # A road can loop back into its own junction. Left and right are local
+    # to each segment, so their ribbons can meet even on the same route.
+    # Leave 1 cm for rounding when the mesh is packed to float32.
+    ok = ok & ~near(previous, footprint, .01)
+    a, b = sh.STRtree(footprint).query(footprint, predicate='intersects')
+    clash = (a < b) & ok[a] & ok[b] & ((b-a > 1) | (R[j[a]] != R[j[b]]))
+    ok[a[clash]] = ok[b[clash]] = False
+    return ramps(j, p, ok)
+
+
 def plan(stone, codes, sites, fixed, streets):
     road_tree = sh.STRtree(sh.linestrings(np.stack([A, B], 1)))
     delete, existing, add = remove_wrong(stone, codes, sites, fixed, road_tree)
@@ -249,6 +261,7 @@ def plan(stone, codes, sites, fixed, streets):
     drives = access(streets)
     crossings = sh.STRtree([sh.Point(x, z) for _, x, z, tags in survey['points']
                             if tags.get('highway') == 'crossing'])
+    previous = sh.STRtree([])
     for side, flag in [(-1, 1), (1, 2)]:
         selected = np.flatnonzero((codes[R] > 0) & ((codes[R] & flag) != 0) & ~fixed[R])
         if not len(selected):
@@ -261,13 +274,11 @@ def plan(stone, codes, sites, fixed, streets):
         for tree, distance in [(sites, .05), (old, .1), (terminals, RAMP), (drives, .18), (crossings, 2.)]:
             ok &= ~near(tree, footprint, distance)
         ok &= road_clear(j, p, road_tree, codes)
-        # Reject overlapping non-neighbouring panels at folds and divided roads.
-        a, b = sh.STRtree(footprint).query(footprint, predicate='intersects')
-        clash = (a < b) & ok[a] & ok[b] & ((b-a > 1) | (R[j[a]] != R[j[b]]))
-        ok[a[clash]] = ok[b[clash]] = False
-        ids, ramp = ramps(j, p, ok)
+        ids, ramp = fit_runs(j, p, footprint, ok, previous)
         if not len(ids):
             continue
+        if side == -1:
+            previous = sh.STRtree(footprint[ids])
         mesh = blocks(p[ids], ramp, side)
         cells = np.floor(p[ids].mean((1, 2))/144).astype(int)
         keys, which = np.unique(cells, axis=0, return_inverse=True)

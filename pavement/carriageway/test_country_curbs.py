@@ -51,6 +51,21 @@ class CurbTests(unittest.TestCase):
         self.assertEqual(taper[5, 0], 1.)
         self.assertTrue(np.all(np.diff(taper[:5, 0]) >= 0))
 
+    def test_opposite_side_at_return_tapers_before_emitted_stone(self):
+        p = np.array([[[[x, 0.], [x, .19]], [[x+1., 0.], [x+1., .19]]]
+                      for x in range(11)])
+        footprint = sh.polygons(p.reshape(-1, 4, 2)[:, [0, 2, 3, 1]])
+        previous = sh.STRtree([sh.box(5.1, .05, 5.9, .24)])
+        good = np.ones(len(p), bool)
+        j = np.zeros(len(p), int)
+        ids, taper = cc.fit_runs(j, p, footprint, good, previous)
+        np.testing.assert_array_equal(ids, [0, 1, 2, 3, 4, 6, 7, 8, 9, 10])
+        self.assertEqual(taper[4, 1], 0.)
+        self.assertEqual(taper[5, 0], 0.)
+        self.assertFalse(cc.near(previous, footprint[ids], 0.).any())
+        full, _ = cc.fit_runs(j, p, footprint, good, sh.STRtree([]))
+        np.testing.assert_array_equal(full, np.arange(len(p)))
+
     def test_triangle_above_grade_only_at_far_end(self):
         t = np.array([[[-1., 0.], [1., 0.], [-1., .2]]])
         edge = np.array([[0., 0.]])
