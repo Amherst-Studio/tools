@@ -13,6 +13,7 @@ Status is one of `Todo`, `In progress`, `Blocked`, `Review` or `Done`. List exac
 
 | Task | Assigned Agent | Locked Files | Status |
 | --- | --- | --- | --- |
+| Street evidence 1231 | Codex | `signs.mjs`, `sign-labels.mjs`, `sign-labels.test.mjs` | In progress |
 | Explain the property check failure | Codex | `pavement/property-check.mjs`, `pavement/property-signatures.json` | In progress |
 
 
