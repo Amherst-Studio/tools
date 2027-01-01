@@ -48,20 +48,33 @@ def copy(f,target):
  target.parent.mkdir(exist_ok=True,parents=True)
  subprocess.run(['/bin/cp','-cp',f,target],check=True)
  assert digest(f)==digest(target)
-code={}
-for f in sorted(args.source.iterdir()):
- assert re.fullmatch('[A-Z][a-zA-Z0-9]+[.]cs',f.name)
- p=Path('Unity/Assets/Amherst')/f.name
- copy(f,source/p)
- code[str(p)]=digest(f)
- if str(p) in base:assert code[str(p)]!=base[str(p)][1]
- else:
-  guid=uuid5(UUID('43bad441-be67-4de5-a378-501323205232'),p.name).hex
-  meta=str(p)+'.meta'
-  assert meta not in base
-  with (source/meta).open('x') as o:o.write('fileFormatVersion: 2\nguid: '+guid+'\n')
-  code[meta]=digest(source/meta)
-assert len(code)>5
+def stage_overlay(directory, destination, baseline):
+ files={f.name:f for f in directory.iterdir()}
+ expected=None
+ if directory.name=='first':
+  shared=directory.with_name({'linden':'pond','brook':'side'}[directory.parent.name])
+  assert shared.is_dir() and shared.resolve()==Path.cwd()/shared
+  expected=json.loads(directory.with_suffix('.json').read_bytes())
+  for target in expected:
+   name=Path(target).name
+   if name.endswith('.cs') and name not in files:files[name]=shared/name
+ code={}
+ for name,f in sorted(files.items()):
+  assert re.fullmatch('[A-Z][a-zA-Z0-9]+[.]cs',name)
+  p=Path('Unity/Assets/Amherst')/name
+  copy(f,destination/p)
+  code[str(p)]=digest(f)
+  if str(p) in baseline:assert code[str(p)]!=baseline[str(p)][1]
+  else:
+   guid=uuid5(UUID('43bad441-be67-4de5-a378-501323205232'),p.name).hex
+   meta=str(p)+'.meta'
+   assert meta not in baseline
+   with (destination/meta).open('x') as o:o.write('fileFormatVersion: 2\nguid: '+guid+'\n')
+   code[meta]=digest(destination/meta)
+ assert len(code)>5
+ if expected is not None:assert code==expected,'First release overlay does not match its manifest'
+ return code
+code=stage_overlay(args.source,source,base)
 with (root/'changes.json').open('x') as out:json.dump(code,out,indent=2,sort_keys=True)
 delta=dict(code)
 for k,v in project(base).items():

@@ -54,7 +54,7 @@ The timed runs each missed the strict budget once. The garden failed the mean im
 
 ### Source versions
 
-* `.source-versions/linden-brook-01` contains the first signed build's 2,458 inputs. The 13 C# files in [first](first/) plus two generated metadata files form its approved change set against LindenPond.
+* `.source-versions/linden-brook-01` contains the first signed build's 2,458 inputs. The approved change set against LindenPond contains 13 C# files and two generated metadata files. The [first overlay](first/) keeps the first-release variants. The builder takes the shared files from the [side overlay](side/) and checks the complete staged change set against [first.json](first.json).
 * `.source-versions/linden-brook-02` contains Brookside's 2,490 inputs. The 17 C# files under [side](side/) plus three metadata files form the full change set against LindenPond. The 72 embedded assets, 23 streams, 32,700 cells and UnityFS archive matched. The [asset credits](../../../CREDITS.md) still apply. Eric Chadwick and Darmstadt Graphics Group's CC BY 4.0 Car Concept supplies the caliper mesh, reshaped for the coupe and given a new finish.
 * The editor tree returns to Gables after each build. Use the frozen project for a release inspection. The local source version `brook-tools-01` holds the restored tree, test tools and notes. No Git remote is involved.
 
