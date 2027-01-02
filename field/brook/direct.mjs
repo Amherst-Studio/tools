@@ -166,7 +166,7 @@ for(const [key,M] of [...sets,data.has('all')?['all',data.get('all')]:null,['pet
  console.log(key,JSON.stringify(rows))
 }
 // Independent replay of 9 drapes against original source and exact stem offsets.
-const current=read(new URL('first/GablesGarden.cs',import.meta.url),'utf8')
+const current=read(new URL('side/GablesGarden.cs',import.meta.url),'utf8')
 const old=read(base+'/Unity/Assets/Amherst/GablesGarden.cs','utf8')
 const original=current.replace(/        \/\/ The 4591 far heads[\s\S]*?        \/\/ Called immediately/,'        // Called immediately').replace(/            if\(packet==8\)\{\n                if\(n!=2992\*3\)[\s\S]*?            \/\/ Preserve source colours/,'            // Preserve source colours').replace('                if(packet==8)FillHydrangeas4591(part,n);\n','')
 assert.equal(original,old,'Other source changed')

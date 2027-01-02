@@ -40,7 +40,7 @@ for x,fields in tiles.items():
         assert np.all(edge==[89,86,101,2]) if n=='tile' else not np.any(edge)
 rules=json.loads((R/'RoadRules.json').read_text())
 assert not any(z==6 and x in (1,2) for x,z,*rest in rules['index'])
-band=Path('scripts/field/brook/first/SchoolBand.cs').read_text()
+band=Path('scripts/field/brook/side/SchoolBand.cs').read_text()
 assert band.count('288f,974.4355f')==band.count('288f,974.6751f')==2
 assert 'band.grit[n]=(p-new Vector2(144,864))/WorldData.Size' in band
 assert 'm_Scale: {x: 21, y: 21}' in (R/'Weatherbed.mat').read_text()

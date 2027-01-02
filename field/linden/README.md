@@ -37,7 +37,7 @@ The four long updates had no collection and at most 0.04 ms of recorded streamin
 
 ## Repeatable checks
 
-The local Mac applications use ad hoc signatures. The matching complete Unity projects are in `.source-versions/linden-native-01` and `.source-versions/linden-pond-01`. The working Unity project returns to the Gables state after each isolated build. The two overlay folders in this directory contain only the changed source files above Hawthorn. Source versions, GIS inputs and local releases stay on the internal disk.
+The local Mac applications use ad hoc signatures. The matching complete Unity projects are in `.source-versions/linden-native-01` and `.source-versions/linden-pond-01`. The working Unity project returns to the Gables state after each isolated build. The [pond overlay](pond/) contains the LindenPond changes above Hawthorn. The [first overlay](first/) keeps the original PondSkips.cs. For a first-release rebuild, the builder takes the shared files from the pond overlay and checks the complete staged change set against [first.json](first.json). Source versions, GIS inputs and local releases stay on the internal disk.
 
 ```bash
 npm run check:linden
